@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – ARTSEC College of Engineering & Technology</title>
+  <style>
+    :root {
+      --primary: #4a90e2;
+      --success: #27ae60;
+      --danger: #e74c3c;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #2c3e50;
+      --muted: #6c757d;
+      --border: #dee2e6;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:var(--bg); color:var(--text); }
+
+    /* ── Header ── */
+    .site-header { background:var(--primary); color:#fff; padding:1.2rem 2rem; display:flex; align-items:center; justify-content:space-between; box-shadow:0 2px 8px rgba(0,0,0,.2); }
+    .site-header h1 { font-size:1.4rem; }
+    .site-header p { font-size:.85rem; opacity:.85; }
+    .header-links a { color:#fff; text-decoration:none; font-size:.9rem; margin-left:1rem; opacity:.85; }
+    .header-links a:hover { opacity:1; text-decoration:underline; }
+
+    /* ── Hero ── */
+    .hero { background:linear-gradient(135deg,#4a90e2 0%,#764ba2 100%); color:#fff; text-align:center; padding:3rem 2rem 2rem; }
+    .hero h2 { font-size:2rem; margin-bottom:.5rem; }
+    .hero p { opacity:.9; font-size:1.05rem; }
+
+    /* ── Layout ── */
+    .main { max-width:1100px; margin:2.5rem auto; padding:0 1.5rem 4rem; display:grid; grid-template-columns:1fr 1.4fr; gap:2rem; }
+    @media(max-width:768px) { .main { grid-template-columns:1fr; } }
+
+    /* ── Card ── */
+    .card { background:var(--card); border-radius:14px; box-shadow:0 2px 14px rgba(0,0,0,.08); padding:2rem; }
+    .card h3 { font-size:1.2rem; color:var(--primary); margin-bottom:1.2rem; border-bottom:2px solid var(--primary); padding-bottom:.5rem; }
+
+    /* ── Contact details ── */
+    .contact-item { display:flex; gap:1rem; align-items:flex-start; margin-bottom:1.3rem; padding:.8rem; border-radius:8px; background:#f8f9fa; border-left:3px solid var(--primary); }
+    .contact-icon { font-size:1.4rem; flex-shrink:0; }
+    .contact-detail strong { display:block; font-size:.85rem; color:var(--muted); text-transform:uppercase; letter-spacing:.5px; margin-bottom:.2rem; }
+    .contact-detail span, .contact-detail a { font-size:.95rem; color:var(--text); line-height:1.5; text-decoration:none; }
+    .contact-detail a:hover { color:var(--primary); text-decoration:underline; }
+
+    /* ── Office hours ── */
+    .hours-row { display:flex; justify-content:space-between; padding:.5rem 0; border-bottom:1px solid var(--border); font-size:.9rem; }
+    .hours-row:last-child { border-bottom:none; }
+    .hours-row .day { color:var(--muted); }
+    .hours-row .time { font-weight:600; color:var(--text); }
+
+    /* ── Map placeholder ── */
+    .map-placeholder { background:linear-gradient(135deg,#e0e6ed,#c8d6e5); border-radius:10px; height:200px; display:flex; flex-direction:column; align-items:center; justify-content:center; margin-bottom:1.5rem; color:var(--muted); }
+    .map-placeholder .map-icon { font-size:2.5rem; margin-bottom:.5rem; }
+    .map-placeholder a { color:var(--primary); text-decoration:none; font-size:.9rem; font-weight:600; margin-top:.3rem; }
+    .map-placeholder a:hover { text-decoration:underline; }
+
+    /* ── Contact form ── */
+    .form-group { margin-bottom:1.2rem; }
+    .form-group label { display:block; font-weight:500; font-size:.9rem; margin-bottom:.4rem; }
+    .form-group .req { color:var(--danger); }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width:100%; padding:.75rem 1rem; border:2px solid var(--border); border-radius:8px;
+      font-size:.95rem; outline:none; transition:border-color .2s; background:#fafafa; font-family:inherit;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color:var(--primary); background:#fff; }
+    .form-group textarea { min-height:120px; resize:vertical; }
+    .form-row-2 { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    @media(max-width:480px) { .form-row-2 { grid-template-columns:1fr; } }
+    .submit-btn { width:100%; padding:1rem; background:var(--primary); color:#fff; border:none; border-radius:8px; font-size:1rem; font-weight:600; cursor:pointer; transition:all .2s; }
+    .submit-btn:hover { background:#3a7bc8; transform:translateY(-1px); }
+    .submit-btn:disabled { background:#adb5bd; cursor:not-allowed; transform:none; }
+    .form-status { margin-top:.8rem; padding:.8rem 1rem; border-radius:8px; display:none; font-size:.9rem; }
+    .form-status.success { display:block; background:#d4edda; color:#155724; border-left:4px solid var(--success); }
+    .form-status.error { display:block; background:#f8d7da; color:#721c24; border-left:4px solid var(--danger); }
+
+    /* ── Quick links ── */
+    .quick-links { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:1rem; }
+    .quick-link { display:inline-flex; align-items:center; gap:.5rem; padding:.6rem 1rem; background:#e8f0fe; color:var(--primary); border-radius:8px; text-decoration:none; font-size:.9rem; font-weight:500; transition:all .2s; }
+    .quick-link:hover { background:var(--primary); color:#fff; }
+
+    footer { text-align:center; padding:2rem; color:var(--muted); font-size:.9rem; background:var(--card); border-top:1px solid var(--border); margin-top:2rem; }
+    footer a { color:var(--primary); text-decoration:none; }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+  <div>
+    <h1>🎓 ARTSEC College of Engineering & Technology</h1>
+    <p>Coimbatore, Tamil Nadu | Est. 2006</p>
+  </div>
+  <div class="header-links">
+    <a href="index.html">💬 Chat Support</a>
+    <a href="admission.html">📝 Apply Now</a>
+    <a href="index.html">🏠 Home</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <h2>📞 Contact Us</h2>
+  <p>We're here to help. Reach out through any of the channels below.</p>
+</div>
+
+<div class="main">
+
+  <!-- Left column: Contact details -->
+  <div>
+
+    <div class="card" style="margin-bottom:1.5rem;">
+      <h3>📍 College Address & Contact</h3>
+
+      <div class="contact-item">
+        <div class="contact-icon">🏛️</div>
+        <div class="contact-detail">
+          <strong>Address</strong>
+          <span>ARTSEC College of Engineering & Technology (ARTSEC)<br>No. 15, Avinashi Road<br>Coimbatore – 641 014, Tamil Nadu, India</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-detail">
+          <strong>Phone Numbers</strong>
+          <span>
+            Main Office: <a href="tel:+914224567890">+91-422-4567-8900</a><br>
+            Admissions: <a href="tel:+914224567891">+91-422-4567-8901</a><br>
+            Hostel Office: <a href="tel:+914224567892">+91-422-4567-8902</a><br>
+            Placement Cell: <a href="tel:+914224567893">+91-422-4567-8903</a><br>
+            Emergency (24/7): <a href="tel:+914224567899">+91-422-4567-8999</a>
+          </span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-detail">
+          <strong>Email Addresses</strong>
+          <span>
+            General: <a href="mailto:info@artsec.edu.in">info@artsec.edu.in</a><br>
+            Admissions: <a href="mailto:admissions@artsec.edu.in">admissions@artsec.edu.in</a><br>
+            Placements: <a href="mailto:placements@artsec.edu.in">placements@artsec.edu.in</a><br>
+            Scholarships: <a href="mailto:scholarship@artsec.edu.in">scholarship@artsec.edu.in</a>
+          </span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">🌐</div>
+        <div class="contact-detail">
+          <strong>Website</strong>
+          <a href="http://www.artsec.edu.in" target="_blank">www.artsec.edu.in</a><br>
+          <a href="http://portal.artsec.edu.in" target="_blank">portal.artsec.edu.in</a> (Student Portal)
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:1.5rem;">
+      <h3>🕐 Office Hours</h3>
+      <div class="hours-row"><span class="day">Monday – Saturday</span><span class="time">9:00 AM – 5:30 PM</span></div>
+      <div class="hours-row"><span class="day">Sunday</span><span class="time">Closed</span></div>
+      <div class="hours-row"><span class="day">Public Holidays</span><span class="time">Closed</span></div>
+      <div class="hours-row"><span class="day">Emergency Security</span><span class="time">24 / 7</span></div>
+    </div>
+
+    <div class="card">
+      <h3>🗺️ How to Reach</h3>
+      <div class="map-placeholder">
+        <div class="map-icon">📍</div>
+        <span>No. 15, Avinashi Road, Coimbatore – 641 014</span>
+        <a href="https://maps.google.com/?q=Avinashi+Road,Coimbatore,Tamil+Nadu" target="_blank">Open in Google Maps →</a>
+      </div>
+      <div style="font-size:.9rem; line-height:1.8; color:var(--muted);">
+        <div>🚂 <strong>Railway:</strong> Coimbatore Junction — 8 km via Avinashi Road</div>
+        <div>✈️ <strong>Airport:</strong> Coimbatore International Airport — 12 km</div>
+        <div>🚌 <strong>Bus:</strong> TNSTC / SETC buses on Avinashi Road stop at college gate</div>
+        <div>🚖 <strong>Cab:</strong> Ola and Uber available from Coimbatore city centre, Gandhipuram, RS Puram</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right column: Contact form + quick links -->
+  <div>
+
+    <div class="card" style="margin-bottom:1.5rem;">
+      <h3>💬 Send Us a Message</h3>
+
+      <div class="form-row-2">
+        <div class="form-group">
+          <label>Your Name <span class="req">*</span></label>
+          <input type="text" id="cName" placeholder="Full name">
+        </div>
+        <div class="form-group">
+          <label>Email Address <span class="req">*</span></label>
+          <input type="email" id="cEmail" placeholder="yourname@example.com">
+        </div>
+      </div>
+
+      <div class="form-row-2">
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="cPhone" placeholder="10-digit mobile (optional)">
+        </div>
+        <div class="form-group">
+          <label>Subject <span class="req">*</span></label>
+          <select id="cSubject">
+            <option value="">Select subject</option>
+            <option>Admission Enquiry</option>
+            <option>Fee Payment Query</option>
+            <option>Hostel Accommodation</option>
+            <option>Placement Information</option>
+            <option>Scholarship Query</option>
+            <option>Course Information</option>
+            <option>Examination Query</option>
+            <option>Technical Support</option>
+            <option>General Enquiry</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Message <span class="req">*</span></label>
+        <textarea id="cMessage" placeholder="Describe your query in detail..."></textarea>
+      </div>
+
+      <button class="submit-btn" id="contactBtn" onclick="sendContact()">📤 Send Message</button>
+      <div id="contactStatus" class="form-status"></div>
+    </div>
+
+    <div class="card">
+      <h3>🔗 Quick Links</h3>
+      <div class="quick-links">
+        <a href="admission.html" class="quick-link">📝 Apply for Admission</a>
+        <a href="index.html" class="quick-link">💬 AI Chat Support</a>
+        <a href="admin.html" class="quick-link">🔐 Admin Panel</a>
+        <a href="http://www.artsec.edu.in" target="_blank" class="quick-link">🌐 College Website</a>
+        <a href="mailto:admissions@artsec.edu.in" class="quick-link">📧 Email Admissions</a>
+        <a href="tel:+914224567901" class="quick-link">📞 Call Admissions</a>
+      </div>
+
+
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 ARTSEC College of Engineering & Technology | <a href="index.html">Home</a> | <a href="admission.html">Admission</a> | <a href="contact.html">Contact</a>
+</footer>
+
+<script>
+async function sendContact() {
+  const btn = document.getElementById('contactBtn');
+  const status = document.getElementById('contactStatus');
+  const name    = document.getElementById('cName').value.trim();
+  const email   = document.getElementById('cEmail').value.trim();
+  const phone   = document.getElementById('cPhone').value.trim();
+  const subject = document.getElementById('cSubject').value;
+  const message = document.getElementById('cMessage').value.trim();
+
+  status.className = 'form-status';
+  status.style.display = 'none';
+
+  if (!name) return showContactErr('Please enter your name.');
+  if (!email || !email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) return showContactErr('Please enter a valid email address.');
+  if (!subject) return showContactErr('Please select a subject.');
+  if (!message) return showContactErr('Please enter your message.');
+
+  btn.disabled = true;
+  btn.textContent = '⏳ Sending...';
+
+  try {
+    const res = await fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, phone, subject, message })
+    });
+    const data = await res.json();
+    if (res.ok) {
+      status.className = 'form-status success';
+      status.textContent = '✅ ' + data.message;
+      status.style.display = 'block';
+      ['cName','cEmail','cPhone','cSubject','cMessage'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+    } else {
+      showContactErr(data.error || 'Failed to send. Please try again.');
+    }
+  } catch (err) {
+    showContactErr('Network error. Please check your connection and try again.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '📤 Send Message';
+  }
+}
+
+function showContactErr(msg) {
+  const status = document.getElementById('contactStatus');
+  status.className = 'form-status error';
+  status.textContent = '❌ ' + msg;
+  status.style.display = 'block';
+}
+</script>
+
+</body>
+</html>

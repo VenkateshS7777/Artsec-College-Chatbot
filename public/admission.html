@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Application – ARTSEC College of Engineering &amp; Technology</title>
+  <style>
+    :root {
+      --primary: #4a90e2;
+      --success: #27ae60;
+      --danger: #e74c3c;
+      --warning: #e67e22;
+      --warn-bg: #fff3cd;
+      --warn-border: #ffc107;
+      --info-bg: #d1ecf1;
+      --info-border: #0dcaf0;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #2c3e50;
+      --muted: #6c757d;
+      --border: #dee2e6;
+      --radius: 12px;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:var(--bg); color:var(--text); }
+
+    /* ── Header ── */
+    .site-header { background:var(--primary); color:#fff; padding:1.2rem 2rem; display:flex; align-items:center; justify-content:space-between; box-shadow:0 2px 8px rgba(0,0,0,.2); }
+    .site-header h1 { font-size:1.4rem; }
+    .site-header p { font-size:.85rem; opacity:.85; }
+    .header-links a { color:#fff; text-decoration:none; font-size:.9rem; margin-left:1rem; opacity:.85; }
+    .header-links a:hover { opacity:1; text-decoration:underline; }
+
+    /* ── Progress bar ── */
+    .progress-wrap { background:#fff; padding:1.5rem 2rem; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+    .steps { display:flex; justify-content:center; gap:0; max-width:700px; margin:0 auto; }
+    .step { flex:1; text-align:center; position:relative; }
+    .step::after { content:''; position:absolute; top:16px; right:0; left:50%; height:3px; background:#dee2e6; z-index:0; }
+    .step:last-child::after { display:none; }
+    .step-dot { width:34px; height:34px; border-radius:50%; background:#dee2e6; border:3px solid #dee2e6; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:.85rem; position:relative; z-index:1; color:#6c757d; }
+    .step.active .step-dot { background:var(--primary); border-color:var(--primary); color:#fff; }
+    .step.done .step-dot { background:var(--success); border-color:var(--success); color:#fff; }
+    .step.done::after { background:var(--success); }
+    .step-label { font-size:.75rem; margin-top:.4rem; color:var(--muted); }
+    .step.active .step-label { color:var(--primary); font-weight:600; }
+    .step.done .step-label { color:var(--success); }
+
+    /* ── Main layout ── */
+    .main { max-width:780px; margin:2rem auto; padding:0 1rem 4rem; }
+
+    /* ── Panel ── */
+    .panel { background:var(--card); border-radius:var(--radius); box-shadow:0 2px 12px rgba(0,0,0,.08); padding:2rem; margin-bottom:1.5rem; display:none; }
+    .panel.active { display:block; }
+    .panel h2 { font-size:1.3rem; color:var(--primary); border-bottom:2px solid var(--primary); padding-bottom:.6rem; margin-bottom:1.5rem; }
+
+    /* ── Form elements ── */
+    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1rem; }
+    .form-row.single { grid-template-columns:1fr; }
+    .form-row.three { grid-template-columns:1fr 1fr 1fr; }
+    .form-group { display:flex; flex-direction:column; gap:.4rem; }
+    .form-group label { font-weight:500; font-size:.9rem; color:var(--text); }
+    .form-group label .req { color:var(--danger); }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width:100%; max-width:100%; box-sizing:border-box;
+      padding:.7rem 1rem; border:2px solid var(--border); border-radius:8px;
+      font-size:.95rem; outline:none; transition:border-color .2s;
+      background:#fafafa; font-family:inherit;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color:var(--primary); background:#fff; }
+    .form-group textarea { resize:vertical; min-height:80px; }
+    .form-group.radio-group { flex-direction:row; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .form-group.radio-group label:first-child { width:100%; margin-bottom:.2rem; font-weight:500; }
+    .radio-opt { display:flex; align-items:center; gap:.4rem; cursor:pointer; font-size:.95rem; }
+    .radio-opt input { width:18px; height:18px; accent-color:var(--primary); }
+    .error-tip { font-size:.8rem; color:var(--danger); display:none; }
+
+    /* ── Notice boxes ── */
+    .notice { border-radius:8px; padding:1rem 1.2rem; margin-bottom:1.2rem; font-size:.9rem; line-height:1.6; }
+    .notice.warn { background:var(--warn-bg); border-left:4px solid var(--warn-border); }
+    .notice.info { background:var(--info-bg); border-left:4px solid var(--info-border); }
+    .notice.danger { background:#f8d7da; border-left:4px solid var(--danger); }
+    .notice strong { font-weight:700; }
+
+    /* ── Fee payment ── */
+    .fee-amount { font-size:2.5rem; font-weight:800; color:var(--primary); text-align:center; margin:1rem 0 .3rem; }
+    .fee-sub { text-align:center; font-size:.85rem; color:var(--muted); margin-bottom:1.5rem; }
+    .pay-methods { display:flex; gap:1rem; margin-bottom:1.5rem; }
+    .pay-method { flex:1; padding:1rem; border:2px solid var(--border); border-radius:10px; cursor:pointer; text-align:center; transition:all .2s; }
+    .pay-method:hover { border-color:var(--primary); }
+    .pay-method.selected { border-color:var(--primary); background:#e8f0fe; }
+    .pay-method .pay-icon { font-size:1.8rem; display:block; margin-bottom:.4rem; }
+    .pay-method .pay-name { font-weight:600; font-size:.9rem; }
+    .pay-section { display:none; }
+    .pay-section.active { display:block; }
+    .card-row { display:grid; grid-template-columns:2fr 1fr 1fr; gap:1rem; }
+    .pay-btn { width:100%; padding:1rem; background:var(--primary); color:#fff; border:none; border-radius:8px; font-size:1rem; font-weight:600; cursor:pointer; transition:all .2s; margin-top:1rem; }
+    .pay-btn:hover { background:#3a7bc8; }
+    .pay-btn:disabled { background:#adb5bd; cursor:not-allowed; }
+    .payment-result { text-align:center; padding:1.5rem; border-radius:10px; margin-top:1rem; display:none; }
+    .payment-result.success { background:#d4edda; color:#155724; border:2px solid var(--success); }
+    .payment-result .ref { font-size:.85rem; margin-top:.5rem; font-family:monospace; background:#fff; padding:.3rem .8rem; border-radius:4px; display:inline-block; }
+
+    /* ── Declaration ── */
+    .declaration-item { display:flex; gap:.8rem; align-items:flex-start; margin-bottom:1rem; padding:.9rem 1rem; border-radius:8px; background:#f8f9fa; border:1px solid var(--border); }
+    .declaration-item input[type=checkbox] { width:18px; height:18px; margin-top:.1rem; accent-color:var(--primary); flex-shrink:0; cursor:pointer; }
+    .declaration-item label { font-size:.9rem; cursor:pointer; }
+
+    /* ── Nav buttons ── */
+    .btn-row { display:flex; gap:1rem; justify-content:space-between; margin-top:1.5rem; }
+    .btn { padding:.8rem 2rem; border-radius:8px; border:none; cursor:pointer; font-size:1rem; font-weight:600; transition:all .2s; }
+    .btn-primary { background:var(--primary); color:#fff; }
+    .btn-primary:hover { background:#3a7bc8; }
+    .btn-primary:disabled { background:#adb5bd; cursor:not-allowed; }
+    .btn-outline { background:transparent; border:2px solid var(--border); color:var(--text); }
+    .btn-outline:hover { border-color:var(--primary); color:var(--primary); }
+    .btn-success { background:var(--success); color:#fff; }
+    .btn-success:hover { background:#219150; }
+    .btn-success:disabled { background:#adb5bd; cursor:not-allowed; }
+
+    /* ── Success screen ── */
+    #successScreen { display:none; }
+    .success-card { background:var(--card); border-radius:var(--radius); box-shadow:0 2px 20px rgba(0,0,0,.1); padding:3rem 2rem; text-align:center; max-width:540px; margin:3rem auto; }
+    .success-icon { font-size:4rem; margin-bottom:1rem; }
+    .success-card h2 { color:var(--success); margin-bottom:.8rem; font-size:1.7rem; }
+    .success-card p { color:var(--muted); line-height:1.7; margin-bottom:.5rem; }
+    .app-id { font-size:1rem; font-family:monospace; background:#e8f0fe; color:var(--primary); padding:.5rem 1.2rem; border-radius:6px; display:inline-block; margin:1rem 0; font-weight:700; }
+    .success-card a { color:var(--primary); text-decoration:none; }
+    .success-card a:hover { text-decoration:underline; }
+
+    /* ── Responsive ── */
+    @media(max-width:600px) {
+      .form-row, .form-row.three { grid-template-columns:1fr; }
+      .card-row { grid-template-columns:1fr; }
+      .steps { gap:.2rem; }
+      .step-label { font-size:.65rem; }
+      .pay-methods { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+  <div>
+    <h1>🎓 ARTSEC College of Engineering &amp; Technology</h1>
+    <p>Admission Application Portal — Academic Year 2026–27</p>
+  </div>
+  <div class="header-links">
+    <a href="index.html">💬 Chat Support</a>
+    <a href="contact.html">📞 Contact Us</a>
+    <a href="index.html">🏠 Home</a>
+  </div>
+</header>
+
+<!-- Progress bar -->
+<div class="progress-wrap">
+  <div class="steps">
+    <div class="step active" id="s1"><div class="step-dot">1</div><div class="step-label">Personal Info</div></div>
+    <div class="step" id="s2"><div class="step-dot">2</div><div class="step-label">Academics</div></div>
+    <div class="step" id="s3"><div class="step-dot">3</div><div class="step-label">Course</div></div>
+    <div class="step" id="s4"><div class="step-dot">4</div><div class="step-label">Payment</div></div>
+    <div class="step" id="s5"><div class="step-dot">5</div><div class="step-label">Submit</div></div>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- ── STEP 1: Personal Info ── -->
+  <div class="panel active" id="panel1">
+    <h2>👤 Personal Information</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Full Name <span class="req">*</span></label>
+        <input type="text" id="fullName" placeholder="As per 10th mark sheet">
+        <span class="error-tip" id="err-fullName">Full name is required.</span>
+      </div>
+      <div class="form-group">
+        <label>Date of Birth <span class="req">*</span></label>
+        <input type="date" id="dob" max="2010-12-31">
+        <span class="error-tip" id="err-dob">Date of birth is required.</span>
+      </div>
+    </div>
+    <div class="form-row single">
+      <div class="form-group radio-group">
+        <label>Gender <span class="req">*</span></label>
+        <label class="radio-opt"><input type="radio" name="gender" value="Male"> Male</label>
+        <label class="radio-opt"><input type="radio" name="gender" value="Female"> Female</label>
+        <label class="radio-opt"><input type="radio" name="gender" value="Other"> Other</label>
+        <span class="error-tip" id="err-gender">Please select gender.</span>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Email Address <span class="req">*</span></label>
+        <input type="email" id="email" placeholder="yourname@example.com">
+        <span class="error-tip" id="err-email">Enter a valid email address.</span>
+      </div>
+      <div class="form-group">
+        <label>Mobile Number <span class="req">*</span></label>
+        <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10">
+        <span class="error-tip" id="err-phone">Enter a valid 10-digit Indian mobile number.</span>
+      </div>
+    </div>
+    <div class="form-row single">
+      <div class="form-group">
+        <label>Permanent Address <span class="req">*</span></label>
+        <textarea id="address" placeholder="Door No., Street, Area"></textarea>
+        <span class="error-tip" id="err-address">Address is required.</span>
+      </div>
+    </div>
+    <div class="form-row three">
+      <div class="form-group">
+        <label>City <span class="req">*</span></label>
+        <input type="text" id="city" placeholder="City">
+        <span class="error-tip" id="err-city">City is required.</span>
+      </div>
+      <div class="form-group">
+        <label>State <span class="req">*</span></label>
+        <select id="state">
+          <option value="">Select State</option>
+          <option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option>
+          <option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option>
+          <option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option>
+          <option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option>
+          <option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option>
+          <option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option>
+          <option>Rajasthan</option><option>Sikkim</option><option selected>Tamil Nadu</option>
+          <option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option>
+          <option>Uttarakhand</option><option>West Bengal</option>
+          <option>Delhi (NCT)</option><option>Puducherry</option>
+        </select>
+        <span class="error-tip" id="err-state">State is required.</span>
+      </div>
+      <div class="form-group">
+        <label>Pincode <span class="req">*</span></label>
+        <input type="text" id="pincode" placeholder="6-digit pincode" maxlength="6">
+        <span class="error-tip" id="err-pincode">Enter a valid 6-digit pincode.</span>
+      </div>
+    </div>
+    <div class="btn-row">
+      <span></span>
+      <button class="btn btn-primary" onclick="goTo(2)">Next: Academic Details →</button>
+    </div>
+  </div>
+
+  <!-- ── STEP 2: Academic Info ── -->
+  <div class="panel" id="panel2">
+    <h2>📚 Academic Information</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Highest Qualification <span class="req">*</span></label>
+        <select id="qualification">
+          <option value="">Select Qualification</option>
+          <option>10+2 / HSC (Class XII)</option>
+          <option>Diploma (Polytechnic)</option>
+          <option>B.E. / B.Tech</option>
+          <option>B.Sc / B.Com / B.A.</option>
+          <option>Other</option>
+        </select>
+        <span class="error-tip" id="err-qualification">Qualification is required.</span>
+      </div>
+      <div class="form-group">
+        <label>Board / University <span class="req">*</span></label>
+        <input type="text" id="boardUniv" placeholder="e.g. Tamil Nadu State Board, Anna University">
+        <span class="error-tip" id="err-boardUniv">Board / University is required.</span>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Year of Passing <span class="req">*</span></label>
+        <select id="yearPassing">
+          <option value="">Select Year</option>
+          <option>2026</option><option>2025</option><option>2024</option><option>2023</option>
+          <option>2022</option><option>2021</option><option>2020</option><option>2019</option>
+          <option>2018 or earlier</option>
+        </select>
+        <span class="error-tip" id="err-yearPassing">Year of passing is required.</span>
+      </div>
+      <div class="form-group">
+        <label>Percentage / CGPA <span class="req">*</span></label>
+        <input type="text" id="percentage" placeholder="e.g. 87.5% or 8.4 CGPA">
+        <span class="error-tip" id="err-percentage">Percentage / CGPA is required.</span>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goTo(1)">← Back</button>
+      <button class="btn btn-primary" onclick="goTo(3)">Next: Course Selection →</button>
+    </div>
+  </div>
+
+  <!-- ── STEP 3: Course Selection ── -->
+  <div class="panel" id="panel3">
+    <h2>🎓 Course Selection</h2>
+    <div class="notice info">
+      <strong>ℹ️ Seats are Limited.</strong> Course allocation is subject to eligibility criteria and availability of seats. Submitting this application does not guarantee admission.
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Program Type <span class="req">*</span></label>
+        <select id="programType" onchange="updateCourseDrop()">
+          <option value="">Select Program Type</option>
+          <option value="ug">Undergraduate (B.E. / B.Tech) — 4 Years</option>
+          <option value="pg">Postgraduate (M.E. / M.Tech) — 2 Years</option>
+          <option value="mba_mca">MBA / MCA — 2 Years</option>
+        </select>
+        <span class="error-tip" id="err-programType">Select a program type.</span>
+      </div>
+      <div class="form-group">
+        <label>Course Applied For <span class="req">*</span></label>
+        <select id="courseApplied">
+          <option value="">— Select program type first —</option>
+        </select>
+        <span class="error-tip" id="err-courseApplied">Please select a course.</span>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goTo(2)">← Back</button>
+      <button class="btn btn-primary" onclick="goTo(4)">Next: Fee Payment →</button>
+    </div>
+  </div>
+
+  <!-- ── STEP 4: Fee Payment ── -->
+  <div class="panel" id="panel4">
+    <h2>💳 Registration Fee Payment</h2>
+
+    <div class="notice danger">
+      <strong>⚠️ Non-Refundable Fee Notice:</strong> The registration fee of <strong>₹500</strong> paid during this admission application is <strong>strictly non-refundable</strong> under any circumstances, including withdrawal of application, non-eligibility, or change of mind.
+    </div>
+
+    <div class="notice warn">
+      <strong>📌 Course Change Policy:</strong> If you wish to change your enrolled course after joining the college, the existing admission registration fee of ₹500 is <strong>not applicable</strong> towards the course change request. A separate course change fee and fresh eligibility verification will be required. Contact the Admissions Office for more details.
+    </div>
+
+    <div class="fee-amount">₹500</div>
+    <div class="fee-sub">One-time, non-refundable registration fee</div>
+
+    <p style="text-align:center; font-weight:600; margin-bottom:1rem;">Select Payment Method:</p>
+    <div class="pay-methods">
+      <div class="pay-method" id="pm-upi" onclick="selectPayMethod('upi')">
+        <span class="pay-icon">📱</span>
+        <div class="pay-name">UPI</div>
+        <div style="font-size:.8rem;color:var(--muted);">GPay, PhonePe, BHIM</div>
+      </div>
+      <div class="pay-method" id="pm-card" onclick="selectPayMethod('card')">
+        <span class="pay-icon">💳</span>
+        <div class="pay-name">Credit / Debit Card</div>
+        <div style="font-size:.8rem;color:var(--muted);">Visa, Mastercard, RuPay</div>
+      </div>
+      <div class="pay-method" id="pm-nb" onclick="selectPayMethod('nb')">
+        <span class="pay-icon">🏦</span>
+        <div class="pay-name">Net Banking</div>
+        <div style="font-size:.8rem;color:var(--muted);">All major banks</div>
+      </div>
+    </div>
+
+    <!-- UPI -->
+    <div class="pay-section" id="sec-upi">
+      <div class="form-group">
+        <label>UPI ID <span class="req">*</span></label>
+        <input type="text" id="upiId" placeholder="yourname@upi or 9876543210@paytm">
+        <span class="error-tip" id="err-upiId">Enter a valid UPI ID.</span>
+      </div>
+      <button class="pay-btn" id="btn-payUpi" onclick="processPayment()">Pay ₹500 via UPI</button>
+    </div>
+
+    <!-- Card -->
+    <div class="pay-section" id="sec-card">
+      <div class="form-group">
+        <label>Cardholder Name <span class="req">*</span></label>
+        <input type="text" id="cardName" placeholder="Name as on card">
+      </div>
+      <div class="card-row">
+        <div class="form-group">
+          <label>Card Number <span class="req">*</span></label>
+          <input type="text" id="cardNum" placeholder="XXXX XXXX XXXX XXXX" maxlength="19" oninput="fmtCard(this)">
+        </div>
+        <div class="form-group">
+          <label>Expiry <span class="req">*</span></label>
+          <input type="text" id="cardExp" placeholder="MM/YY" maxlength="5" oninput="fmtExp(this)">
+        </div>
+        <div class="form-group">
+          <label>CVV <span class="req">*</span></label>
+          <input type="password" id="cardCvv" placeholder="CVV" maxlength="4">
+        </div>
+      </div>
+      <button class="pay-btn" id="btn-payCard" onclick="processPayment()">Pay ₹500 via Card</button>
+    </div>
+
+    <!-- Net Banking -->
+    <div class="pay-section" id="sec-nb">
+      <div class="form-group">
+        <label>Select Bank <span class="req">*</span></label>
+        <select id="nbBank">
+          <option value="">Choose your bank</option>
+          <option>State Bank of India (SBI)</option>
+          <option>Indian Bank</option>
+          <option>Canara Bank</option>
+          <option>HDFC Bank</option>
+          <option>ICICI Bank</option>
+          <option>Axis Bank</option>
+          <option>Kotak Mahindra Bank</option>
+          <option>Bank of Baroda</option>
+          <option>Punjab National Bank</option>
+          <option>Union Bank of India</option>
+        </select>
+      </div>
+      <button class="pay-btn" id="btn-payNb" onclick="processPayment()">Pay ₹500 via Net Banking</button>
+    </div>
+
+    <!-- Payment result -->
+    <div id="payResult" class="payment-result"></div>
+
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goTo(3)" id="backFromPay">← Back</button>
+    </div>
+  </div>
+
+  <!-- ── STEP 5: Declaration & Submit ── -->
+  <div class="panel" id="panel5">
+    <h2>📋 Declaration & Submit</h2>
+
+    <div class="notice info">
+      <strong>Application Summary:</strong><br>
+      <span id="summaryText" style="font-size:.9rem;"></span>
+    </div>
+
+    <div class="declaration-item">
+      <input type="checkbox" id="decl1" onchange="checkDecl()">
+      <label for="decl1">I confirm that the registration fee of <strong>₹500</strong> is <strong>non-refundable</strong> and I agree to this condition.</label>
+    </div>
+    <div class="declaration-item">
+      <input type="checkbox" id="decl2" onchange="checkDecl()">
+      <label for="decl2">I understand that if I wish to change my course after enrollment, the existing registration fee is <strong>not applicable</strong> for the course change process.</label>
+    </div>
+    <div class="declaration-item">
+      <input type="checkbox" id="decl3" onchange="checkDecl()">
+      <label for="decl3">I hereby declare that all information provided in this application is true and accurate to the best of my knowledge. I understand that submission of false information will result in cancellation of my admission.</label>
+    </div>
+    <div class="declaration-item">
+      <input type="checkbox" id="decl4" onchange="checkDecl()">
+      <label for="decl4">I accept the terms and conditions of admission at ARTSEC College of Engineering &amp; Technology (ARTSEC) and agree to abide by the rules and regulations of the institution.</label>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goTo(4)">← Back</button>
+      <button class="btn btn-success" id="submitBtn" disabled onclick="submitApplication()">🎓 Submit Application</button>
+    </div>
+    <p id="submitStatus" style="text-align:center;margin-top:1rem;font-size:.9rem;color:var(--muted);"></p>
+  </div>
+
+  <!-- ── Success screen ── -->
+  <div id="successScreen">
+    <div class="success-card">
+      <div class="success-icon">🎉</div>
+      <h2>Application Submitted!</h2>
+      <p>Your admission application has been received successfully.</p>
+      <div class="app-id" id="appIdDisplay"></div>
+      <p>📧 Please save your Application ID for future reference.</p>
+      <p style="margin-top:1rem;">Our admissions team will review your application and contact you at the registered email / phone within <strong>3–5 business days</strong>.</p>
+      <div style="margin-top:2rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="index.html" style="padding:.8rem 1.5rem; background:var(--primary); color:#fff; border-radius:8px; font-weight:600;">💬 Chat with Us</a>
+        <a href="contact.html" style="padding:.8rem 1.5rem; background:var(--success); color:#fff; border-radius:8px; font-weight:600;">📞 Contact Admissions</a>
+      </div>
+    </div>
+  </div>
+
+</div><!-- .main -->
+
+<script>
+const COURSES = {
+  ug: [
+    'B.E. Computer Science and Engineering (CSE)',
+    'B.E. Electronics and Communication Engineering (ECE)',
+    'B.E. Mechanical Engineering (ME)',
+    'B.E. Civil Engineering (CE)',
+    'B.E. Electrical and Electronics Engineering (EEE)',
+    'B.Tech Information Technology (IT)',
+    'B.E. Artificial Intelligence and Data Science (AIDS)',
+    'B.E. Computer Science and Business Systems (CSBS)'
+  ],
+  pg: [
+    'M.E. Computer Science and Engineering',
+    'M.E. VLSI Design',
+    'M.E. Engineering Design',
+    'M.E. Power Electronics and Drives',
+    'M.Tech Information Technology'
+  ],
+  mba_mca: [
+    'MBA (Master of Business Administration)',
+    'MCA (Master of Computer Applications)'
+  ]
+};
+
+let currentStep = 1;
+let paymentDone = false;
+let paymentRef = '';
+let paymentMethod = '';
+
+// ── Step navigation ──────────────────────────────────────────
+function goTo(step) {
+  if (step > currentStep && !validateStep(currentStep)) return;
+  if (step === 5) buildSummary();
+  document.getElementById('panel' + currentStep).classList.remove('active');
+  document.getElementById('s' + currentStep).classList.remove('active');
+  document.getElementById('s' + currentStep).classList.add('done');
+  if (step < currentStep) { // going back
+    document.getElementById('s' + currentStep).classList.remove('done');
+    document.getElementById('s' + currentStep).classList.remove('active');
+  }
+  currentStep = step;
+  document.getElementById('panel' + currentStep).classList.add('active');
+  document.getElementById('s' + currentStep).classList.add('active');
+  document.getElementById('s' + currentStep).classList.remove('done');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── Validation ───────────────────────────────────────────────
+function clearErrors() {
+  document.querySelectorAll('.error-tip').forEach(e => e.style.display = 'none');
+  document.querySelectorAll('input,select,textarea').forEach(e => e.style.borderColor = '');
+}
+function showErr(id, fieldId) {
+  const el = document.getElementById(id);
+  if (el) { el.style.display = 'block'; }
+  const fEl = document.getElementById(fieldId);
+  if (fEl) fEl.style.borderColor = 'var(--danger)';
+}
+function val(id) { return (document.getElementById(id) || {}).value || ''; }
+
+function validateStep(step) {
+  clearErrors();
+  let ok = true;
+  if (step === 1) {
+    if (!val('fullName').trim()) { showErr('err-fullName','fullName'); ok=false; }
+    if (!val('dob')) { showErr('err-dob','dob'); ok=false; }
+    if (!document.querySelector('input[name=gender]:checked')) { showErr('err-gender',''); ok=false; }
+    if (!val('email').match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) { showErr('err-email','email'); ok=false; }
+    if (!val('phone').match(/^[6-9]\d{9}$/)) { showErr('err-phone','phone'); ok=false; }
+    if (!val('address').trim()) { showErr('err-address','address'); ok=false; }
+    if (!val('city').trim()) { showErr('err-city','city'); ok=false; }
+    if (!val('state')) { showErr('err-state','state'); ok=false; }
+    if (!val('pincode').match(/^\d{6}$/)) { showErr('err-pincode','pincode'); ok=false; }
+  } else if (step === 2) {
+    if (!val('qualification')) { showErr('err-qualification','qualification'); ok=false; }
+    if (!val('boardUniv').trim()) { showErr('err-boardUniv','boardUniv'); ok=false; }
+    if (!val('yearPassing')) { showErr('err-yearPassing','yearPassing'); ok=false; }
+    if (!val('percentage').trim()) { showErr('err-percentage','percentage'); ok=false; }
+  } else if (step === 3) {
+    if (!val('programType')) { showErr('err-programType','programType'); ok=false; }
+    if (!val('courseApplied')) { showErr('err-courseApplied','courseApplied'); ok=false; }
+  } else if (step === 4) {
+    if (!paymentDone) { alert('Please complete the ₹500 payment before proceeding.'); ok=false; }
+  }
+  return ok;
+}
+
+// ── Course dropdown ──────────────────────────────────────────
+function updateCourseDrop() {
+  const type = val('programType');
+  const sel = document.getElementById('courseApplied');
+  sel.innerHTML = '<option value="">— Select a course —</option>';
+  if (COURSES[type]) {
+    COURSES[type].forEach(c => {
+      const o = document.createElement('option');
+      o.value = c; o.textContent = c;
+      sel.appendChild(o);
+    });
+  }
+}
+
+// ── Payment ──────────────────────────────────────────────────
+function selectPayMethod(m) {
+  paymentMethod = m;
+  document.querySelectorAll('.pay-method').forEach(e => e.classList.remove('selected'));
+  document.getElementById('pm-'+m).classList.add('selected');
+  document.querySelectorAll('.pay-section').forEach(e => e.classList.remove('active'));
+  document.getElementById('sec-'+m).classList.add('active');
+}
+
+function fmtCard(el) {
+  let v = el.value.replace(/\D/g,'').slice(0,16);
+  el.value = v.replace(/(.{4})/g,'$1 ').trim();
+}
+function fmtExp(el) {
+  let v = el.value.replace(/\D/g,'').slice(0,4);
+  if (v.length >= 3) v = v.slice(0,2)+'/'+v.slice(2);
+  el.value = v;
+}
+
+function processPayment() {
+  if (!paymentMethod) { alert('Please select a payment method.'); return; }
+
+  // Basic checks per method
+  if (paymentMethod === 'upi') {
+    const uid = val('upiId').trim();
+    if (!uid || !uid.includes('@')) { showErr('err-upiId','upiId'); return; }
+  } else if (paymentMethod === 'card') {
+    const n = val('cardNum').replace(/\s/g,'');
+    const e = val('cardExp');
+    const c = val('cardCvv');
+    if (!val('cardName').trim() || n.length < 12 || !e.includes('/') || c.length < 3) {
+      alert('Please fill in all card details correctly.');
+      return;
+    }
+  } else if (paymentMethod === 'nb') {
+    if (!val('nbBank')) { alert('Please select a bank.'); return; }
+  }
+
+  // Disable pay buttons
+  ['btn-payUpi','btn-payCard','btn-payNb'].forEach(id => {
+    const b = document.getElementById(id);
+    if (b) { b.disabled = true; b.textContent = 'Processing...'; }
+  });
+
+  setTimeout(() => {
+    paymentRef = 'ARTSEC' + Date.now().toString().slice(-8) + Math.floor(Math.random()*1000);
+    paymentDone = true;
+    const res = document.getElementById('payResult');
+    res.className = 'payment-result success';
+    res.style.display = 'block';
+    res.innerHTML = `✅ <strong>Payment Successful!</strong><br>
+      Amount: ₹500 | Method: ${paymentMethod.toUpperCase()}<br>
+      <span class="ref">Transaction Ref: ${paymentRef}</span>`;
+
+    // Auto-advance to step 5 after 1.5s
+    setTimeout(() => goTo(5), 1500);
+  }, 2000);
+}
+
+// ── Summary ──────────────────────────────────────────────────
+function buildSummary() {
+  const gender = document.querySelector('input[name=gender]:checked');
+  const parts = [
+    `<strong>Name:</strong> ${val('fullName')}`,
+    `<strong>Email:</strong> ${val('email')} | <strong>Phone:</strong> ${val('phone')}`,
+    `<strong>Course:</strong> ${val('courseApplied')}`,
+    `<strong>Qualification:</strong> ${val('qualification')} (${val('percentage')}, ${val('yearPassing')})`,
+    `<strong>Payment Ref:</strong> ${paymentRef}`
+  ].join('<br>');
+  document.getElementById('summaryText').innerHTML = parts;
+}
+
+// ── Declaration ──────────────────────────────────────────────
+function checkDecl() {
+  const all = ['decl1','decl2','decl3','decl4'].every(id => document.getElementById(id).checked);
+  document.getElementById('submitBtn').disabled = !all;
+}
+
+// ── Submit ───────────────────────────────────────────────────
+async function submitApplication() {
+  const btn = document.getElementById('submitBtn');
+  const status = document.getElementById('submitStatus');
+  btn.disabled = true;
+  btn.textContent = '⏳ Submitting...';
+  status.textContent = 'Please wait...';
+
+  const gender = document.querySelector('input[name=gender]:checked');
+  const payload = {
+    full_name: val('fullName'),
+    email: val('email'),
+    phone: val('phone'),
+    dob: val('dob'),
+    gender: gender ? gender.value : '',
+    address: val('address'),
+    city: val('city'),
+    state: val('state'),
+    pincode: val('pincode'),
+    qualification: val('qualification'),
+    board_university: val('boardUniv'),
+    year_of_passing: val('yearPassing'),
+    percentage: val('percentage'),
+    course_applied: val('courseApplied'),
+    payment_reference: paymentRef,
+    payment_status: 'completed'
+  };
+
+  try {
+    const res = await fetch('/api/admission', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if (res.ok) {
+      // Show success screen
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('successScreen').style.display = 'block';
+      document.getElementById('appIdDisplay').textContent = 'Application ID: ' + data.application_id;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      status.textContent = '❌ ' + (data.error || 'Submission failed. Please try again.');
+      btn.disabled = false;
+      btn.textContent = '🎓 Submit Application';
+    }
+  } catch (err) {
+    status.textContent = '❌ Network error. Please check your connection and try again.';
+    btn.disabled = false;
+    btn.textContent = '🎓 Submit Application';
+  }
+}
+</script>
+
+</body>
+</html>

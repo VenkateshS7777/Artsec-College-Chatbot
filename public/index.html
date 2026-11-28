@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARTSEC College Chat Support - AI Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎓 ARTSEC College Chat Support</h1>
+                <p>Ask me anything about ARTSEC College of Engineering & Technology!</p>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3>💡 Suggested Questions</h3>
+                    <div id="suggestedQuestions" class="suggested-questions">
+                        <div class="loading">Loading questions...</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>📝 Chat History</h3>
+                    <div class="history-actions">
+                        <button id="loadHistory" class="btn-secondary">Load History</button>
+                        <button id="clearHistory" class="btn-danger">Clear All</button>
+                    </div>
+                    <div id="historyList" class="history-list"></div>
+                </div>
+            </aside>
+
+            <!-- Chat Area -->
+            <main class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message">
+                        <div class="welcome-icon">🤖</div>
+                        <h2>Welcome to ARTSEC College Chat Support!</h2>
+                        <p>I'm here to help you with information about ARTSEC College of Engineering & Technology:</p>
+                        <ul>
+                            <li>📚 Courses and Programs</li>
+                            <li>💰 Fees and Financial Aid</li>
+                            <li>📝 Admission Procedures</li>
+                            <li>🏠 Hostel Facilities</li>
+                            <li>📅 Exam Schedules</li>
+                            <li>💼 Placement Details</li>
+                            <li>📞 Contact Information</li>
+                        </ul>
+                        <p class="welcome-note">💡 Click on suggested questions or type your own query below!</p>
+                        <div style="margin-top:1rem;display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;">
+                            <a href="admission.html" style="padding:.6rem 1.2rem;background:#4a90e2;color:#fff;border-radius:8px;text-decoration:none;font-size:.9rem;font-weight:600;">📝 Apply for Admission</a>
+                            <a href="contact.html" style="padding:.6rem 1.2rem;background:#27ae60;color:#fff;border-radius:8px;text-decoration:none;font-size:.9rem;font-weight:600;">📞 Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Input -->
+                <div class="chat-input-container">
+                    <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <form class="chat-input-form" id="chatForm">
+                        <input 
+                            type="text" 
+                            id="messageInput" 
+                            class="chat-input" 
+                            placeholder="Ask me anything about the college..."
+                            autocomplete="off"
+                            required
+                        >
+                        <button type="submit" class="send-button" id="sendButton">
+                            <span class="send-icon">📤</span>
+                        </button>
+                    </form>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 ARTSEC College of Engineering & Technology | AI-Powered Support System</p>
+            <p>
+                <a href="admission.html">📝 Apply for Admission</a> &nbsp;|
+                <a href="contact.html">📞 Contact Us</a> &nbsp;|
+                <a href="admin.html">🔐 Admin Panel</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>

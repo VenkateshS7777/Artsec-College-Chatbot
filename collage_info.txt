@@ -1,0 +1,621 @@
+ARTSEC College of Engineering & Technology (ARTSEC)
+====================================================
+
+ABOUT THE COLLEGE
+-----------------
+ARTSEC College of Engineering & Technology (ARTSEC) was established in 2006 in Coimbatore, Tamil Nadu — one of India's leading industrial and educational cities. Affiliated to Anna University, Chennai, approved by AICTE, and NAAC accredited with Grade 'A', ARTSEC stands as a premier engineering institution in Tamil Nadu recognized for academic excellence, industry partnerships, and holistic student development.
+
+Our 30-acre campus is equipped with state-of-the-art infrastructure, modern laboratories, a digital library, on-campus hostels, and vibrant student life. With over 3,500 students and 220+ faculty members, ARTSEC fosters an environment of innovation, research, and professional growth tailored to the thriving industrial ecosystem of Coimbatore and Tamil Nadu.
+
+Mission: To deliver quality technical education that empowers students to excel in industry, research, and entrepreneurship.
+Vision: To be a globally recognized institution of excellence that creates competent, ethical, and socially responsible engineers.
+
+ACCREDITATION AND RECOGNITION
+- Affiliated to Anna University, Chennai
+- Approved by All India Council for Technical Education (AICTE), New Delhi
+- NAAC Accredited — Grade 'A' (CGPA: 3.31)
+- NBA Accredited Programs: CSE, ECE, Mechanical Engineering
+- ISO 9001:2015 Certified Institution
+- Recognized under Section 2(f) and 12(B) of UGC Act
+- Recognized by the Government of Tamil Nadu, Department of Higher Education
+
+COURSES OFFERED
+---------------
+
+UNDERGRADUATE PROGRAMS (B.E. / B.Tech — 4 Years):
+- B.E. in Computer Science and Engineering (CSE) — 120 seats
+- B.E. in Electronics and Communication Engineering (ECE) — 60 seats
+- B.E. in Mechanical Engineering (ME) — 60 seats
+- B.E. in Civil Engineering (CE) — 60 seats
+- B.E. in Electrical and Electronics Engineering (EEE) — 60 seats
+- B.Tech in Information Technology (IT) — 60 seats
+- B.E. in Artificial Intelligence and Data Science (AIDS) — 60 seats
+- B.E. in Computer Science and Business Systems (CSBS) — 60 seats
+
+POSTGRADUATE PROGRAMS (M.E. / M.Tech — 2 Years):
+- M.E. in Computer Science and Engineering — 18 seats
+- M.E. in VLSI Design — 18 seats
+- M.E. in Engineering Design — 18 seats
+- M.E. in Power Electronics and Drives — 18 seats
+- M.Tech in Information Technology — 18 seats
+
+MANAGEMENT PROGRAM:
+- MBA (Master of Business Administration) — 2 Years, 60 seats
+- Specializations: Finance, Marketing, Human Resources, Operations and Supply Chain
+
+MCA PROGRAM:
+- MCA (Master of Computer Applications) — 2 Years, 30 seats
+
+LATERAL ENTRY:
+- Direct 2nd Year B.E. / B.Tech admission available for Diploma holders via TNEAOL (Tamil Nadu Engineering Admissions Online)
+- 20% of sanctioned intake reserved for lateral entry (as per Tamil Nadu norms)
+
+FEE STRUCTURE (Academic Year 2025-2026)
+----------------------------------------
+
+B.E. / B.Tech PROGRAMS:
+- Tuition Fee: Rs. 80,000 per year
+- Anna University Affiliation Fee: Rs. 5,000 per year
+- Development Fee: Rs. 8,000 per year
+- Total Annual Fee (approx.): Rs. 93,000
+- Total 4-Year Cost (approx.): Rs. 3,72,000
+
+M.E. / M.Tech PROGRAMS:
+- Tuition Fee: Rs. 65,000 per year
+- University Fee: Rs. 5,000 per year
+- Total Annual Fee (approx.): Rs. 70,000
+- Total 2-Year Cost (approx.): Rs. 1,40,000
+
+MBA PROGRAM:
+- Tuition Fee: Rs. 85,000 per year
+- University Fee: Rs. 6,000 per year
+- Total Annual Fee (approx.): Rs. 91,000
+- Total 2-Year Cost (approx.): Rs. 1,82,000
+
+MCA PROGRAM:
+- Tuition Fee: Rs. 60,000 per year
+- University Fee: Rs. 5,000 per year
+- Total Annual Fee (approx.): Rs. 65,000
+- Total 2-Year Cost (approx.): Rs. 1,30,000
+
+OTHER FEES (per year):
+- Library Fee: Rs. 2,000
+- Sports and Cultural Fee: Rs. 1,500
+- Laboratory Fee: Rs. 3,000
+- Exam Fee: Rs. 1,000 per semester
+- Caution Deposit (Refundable, one-time): Rs. 5,000
+
+PAYMENT OPTIONS:
+- Full annual payment with 1% discount
+- Semester-wise payment (2 installments per year)
+- Education Loan available through SBI, Indian Bank, and Canara Bank
+- Fee concession available for Government scholarship holders (SC/ST/BC/MBC)
+
+ADMISSION PROCEDURES
+--------------------
+
+B.E. / B.Tech ADMISSION:
+- Eligibility: HSC (10+2) or equivalent with Physics, Chemistry, and Mathematics — minimum 45% aggregate (pass marks for SC/ST/SCA as per Tamil Nadu norms)
+- Entrance Process: Tamil Nadu Engineering Admissions (TNEA) conducted by Anna University for government quota
+- Management Quota and NRI Quota seats also available via direct application
+- Application Period: April to June each year (TNEAOL portal: tneaonline.org)
+- Counseling: July (through Anna University TNEA Counseling)
+- Classes Begin: August 1
+
+M.E. / M.Tech ADMISSION:
+- Eligibility: B.E. or B.Tech in relevant discipline — minimum 50% aggregate (45% for SC/ST/SCA)
+- GATE score preferred; TANCET (Tamil Nadu Common Entrance Test) score also accepted
+- Application Period: March 1 to April 30
+- Classes Begin: August 1
+
+MBA ADMISSION:
+- Eligibility: Any Bachelor's degree — minimum 50% aggregate (45% for SC/ST/SCA)
+- Entrance Exam: TANCET, MAT, CAT, or CMAT scores accepted
+- GD and Personal Interview rounds conducted at college
+- Application Period: November to February
+- Classes Begin: July 1
+
+MCA ADMISSION:
+- Eligibility: Any Bachelor's degree with Mathematics at 10+2 or degree level — minimum 50% aggregate
+- Entrance Exam: TANCET MCA score accepted
+- Application Period: March to May
+- Classes Begin: August 1
+
+LATERAL ENTRY (Direct 2nd Year B.E. / B.Tech):
+- For Diploma holders from recognized Government Polytechnic or approved institutes affiliated to DOTE (Directorate of Technical Education), Tamil Nadu
+- Minimum 50% in Diploma (45% for SC/ST/SCA)
+- Admission through TNEAOL lateral entry counseling conducted by Anna University
+- Application: April to June
+
+REQUIRED DOCUMENTS FOR ADMISSION:
+- SSLC / 10th Marksheet and Pass Certificate
+- HSC / 12th Marksheet and Pass Certificate
+- Transfer Certificate (TC) and Conduct Certificate
+- Community Certificate (for BC/MBC/SC/ST/SCA applicants)
+- Income Certificate (for scholarship purposes)
+- TNEA / TANCET / GATE Scorecard (as applicable)
+- Passport-size photographs — 6 copies
+- Aadhar Card or any Government-issued ID Proof
+- Nativity Certificate for Tamil Nadu students applying under TNEA government quota
+- Medical Fitness Certificate
+- Gap Certificate (if applicable)
+- First Graduate Certificate (if first-generation college student — for scholarship eligibility)
+
+ADMISSION APPLICATION WORKFLOW AND ONLINE PORTAL GUIDE
+-------------------------------------------------------
+
+Q: How do I apply for admission to ARTSEC College?
+A: Follow these steps to apply for admission to ARTSEC College of Engineering & Technology:
+Step 1 — Check eligibility: Confirm you meet the minimum academic requirements for your chosen program
+Step 2 — Choose admission mode: Government Quota (via TNEA/TANCET counselling) or Management Quota (direct application)
+Step 3 — For B.E./B.Tech: Register on TNEA portal tneaonline.org (April–June) and attend Anna University TNEA Counselling in July
+Step 4 — For M.E./M.Tech: Appear for GATE or TANCET exam and apply through TANCET/TANCA counselling
+Step 5 — For Management Quota: Apply directly via our Online Admission Portal at http://localhost:5000/admission.html
+Step 6 — Complete the online application form with personal, academic, and course preference details
+Step 7 — Pay the non-refundable Rs. 500 Registration Fee via UPI, Net Banking, or Card
+Step 8 — Receive your unique Application ID — download and save the Application Acknowledgement
+Step 9 — Attend college counselling or interview on scheduled date with original documents
+Step 10 — Pay semester fee, collect I-Card, and begin classes
+KEYWORDS: how to apply for admission steps application process enrollment registration joining procedure workflow general
+
+Q: How do I fill the online admission application form at ARTSEC?
+A: To complete the online admission application form at ARTSEC College:
+- Open the Online Admission Portal at http://localhost:5000/admission.html
+- Personal Details: enter full name, date of birth, gender, nationality, category (General/OBC/SC/ST/SCA)
+- Contact Details: mobile number, email address, permanent address with PIN code
+- Academic Details: 10th marks and percentage, 12th marks and percentage, year of passing, board/university name
+- Course Preference: select desired program (B.E./B.Tech branch, M.E. specialization, MBA, or MCA)
+- Parent/Guardian Details: father's name, occupation, annual family income
+- Upload Documents: scanned copies of marksheets and Aadhar / ID proof
+- Payment: pay Rs. 500 registration fee via UPI (PhonePe/GPay/BHIM), Net Banking, or Debit/Credit Card
+- Submit and Download: save the Application Acknowledgement PDF with your unique Application ID
+KEYWORDS: fill online form application details academic personal upload payment portal website steps
+
+Q: What is the online admission portal link for ARTSEC College?
+A: The Online Admission Portal for ARTSEC College is at http://localhost:5000/admission.html
+Use this portal to fill the application form, upload documents, and pay the Rs. 500 registration fee.
+After successful payment you will instantly receive a unique Application ID to track your application status.
+KEYWORDS: online portal link website apply admission form register URL
+
+Q: What is the registration fee for ARTSEC College admission?
+A: The non-refundable application registration fee is Rs. 500.
+Payment modes accepted: UPI (PhonePe, GPay, BHIM), Net Banking, Debit Card, Credit Card.
+Payment is made through our Secure Online Admission Portal at http://localhost:5000/admission.html
+KEYWORDS: registration fee amount rs 500 payment admission
+
+Q: What is the admission process for B.E. / B.Tech (UG) at ARTSEC?
+A: B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:
+Eligibility: HSC (10+2) with Physics, Chemistry, Mathematics — minimum 45% aggregate (pass marks for SC/ST/SCA)
+Government Quota (approx. 65% of seats — via TNEA):
+- Register at tneaonline.org (Application open April to June)
+- Attend Anna University TNEA Counselling in July
+- Select ARTSEC College as your preferred institution in the counselling portal
+Management Quota (approx. 35% of seats — direct application):
+- Apply via ARTSEC Online Admission Portal: http://localhost:5000/admission.html
+- Pay Rs. 500 registration fee and fill all details
+- Attend merit-based selection / counselling at ARTSEC campus
+Classes begin: August 1 every year
+Note: TNEA is for UG B.E./B.Tech ONLY — not for M.E., MBA, or MCA programs
+KEYWORDS: BE BTech undergraduate UG TNEA admission process 10+2 HSC 12th how to join engineering government quota management quota tneaonline
+
+Q: What is the admission process for M.E. / M.Tech (PG postgraduate) at ARTSEC?
+A: M.E. and M.Tech postgraduate admission at ARTSEC College:
+Eligibility: B.E. or B.Tech in relevant discipline — minimum 50% aggregate (45% for SC/ST/SCA)
+Entrance Exam: GATE score (preferred) OR TANCET (Tamil Nadu Common Entrance Test) score accepted
+Application Period: March 1 to April 30
+Steps:
+- Appear for GATE or TANCET examination
+- Apply through TANCET / TANCA counselling conducted by Anna University
+- For management quota: apply directly via ARTSEC Online Admission Portal
+Classes begin: August 1
+IMPORTANT: TANCET for PG (M.E./M.Tech) is entirely different from TNEA for UG (B.E./B.Tech)
+KEYWORDS: ME MTech postgraduate PG TANCET GATE admission master engineering apply how to join PG program
+
+Q: What is the admission process for MBA at ARTSEC College?
+A: MBA admission at ARTSEC College of Engineering & Technology:
+Eligibility: Any Bachelor's degree with minimum 50% aggregate (45% for SC/ST/SCA)
+Entrance Exam: TANCET, MAT, CAT, or CMAT scores accepted
+Selection: Group Discussion (GD) + Personal Interview (PI) conducted at campus
+Application Period: November to February
+Classes begin: July 1
+KEYWORDS: MBA management business administration admission apply TANCET CAT MAT CMAT eligibility how to join
+
+Q: What is the admission process for MCA at ARTSEC College?
+A: MCA admission at ARTSEC College:
+Eligibility: Any Bachelor's degree with Mathematics at 10+2 or degree level — minimum 50% aggregate
+Entrance Exam: TANCET MCA score required
+Application Period: March to May
+Classes begin: August 1
+KEYWORDS: MCA master computer applications admission apply TANCET eligibility how to join
+
+Q: How do I apply for Lateral Entry (direct 2nd year B.E./B.Tech) at ARTSEC?
+A: Lateral Entry admission at ARTSEC College (direct admission to 2nd year B.E./B.Tech):
+Eligibility: Diploma from DOTE-affiliated institution in Tamil Nadu — minimum 50% (45% for SC/ST/SCA)
+Admission through TNEAOL Lateral Entry counselling by Anna University
+Application period: April to June (same window as regular TNEA)
+20% of each branch's seats are reserved for lateral entry candidates
+For management quota lateral entry: apply via ARTSEC Online Admission Portal
+KEYWORDS: lateral entry diploma second year 2nd year direct admission TNEAOL polytechnic Diploma holders
+
+Q: What is the difference between Government Quota and Management Quota at ARTSEC?
+A: Government Quota (approximately 65% of seats):
+- Admission via TNEA / TANCET / TANCA counselling by Anna University
+- Seat allotment is merit-based following state government reservation norms (SC/ST/OBC/General)
+Management Quota (approximately 35% of seats):
+- Direct admission by ARTSEC College
+- Apply via Online Admission Portal: http://localhost:5000/admission.html
+- Merit-based selection — no government counselling required
+NRI Quota: Reserved for Non-Resident Indians and foreign nationals — direct application to college
+KEYWORDS: government quota management quota NRI seats admission difference direct counselling
+
+Q: What documents do I need to carry on the day of admission at ARTSEC?
+A: Carry ALL of the following in original with one set of photocopies:
+- SSLC / 10th Marksheet and Pass Certificate
+- HSC / 12th Marksheet and Pass Certificate (Degree Marksheet for PG admissions)
+- Transfer Certificate (TC) and Conduct Certificate from last institution
+- Community Certificate (BC/MBC/SC/ST/SCA applicants)
+- Income Certificate (for scholarship eligibility)
+- TNEA / TANCET / GATE Scorecard (whichever is applicable)
+- Passport-size photographs — 6 copies
+- Aadhar Card or Government-issued Photo ID
+- Nativity Certificate (Tamil Nadu government quota students)
+- Medical Fitness Certificate
+- Gap Certificate (if applicable, for gap years after last exam)
+- First Graduate Certificate (if first-generation college student)
+- Application ID printout from the ARTSEC Online Admission Portal
+KEYWORDS: documents required admission day certificates bring carry original copies checklist marksheet
+
+Q: What are the important admission dates for ARTSEC College?
+A: Key admission dates for ARTSEC College (approximate — confirm at admissions office):
+- B.E./B.Tech (TNEA government quota): Application April–June; Counselling July; Classes August 1
+- B.E./B.Tech (Management quota direct): Applications accepted throughout the year; intake fills by August
+- M.E./M.Tech: Application March 1–April 30; Classes begin August 1
+- MBA: Application November–February; Classes begin July 1
+- MCA: Application March–May; Classes begin August 1
+- Lateral Entry: Application April–June (along with TNEA)
+Contact Admissions Office: admissions@artsec.edu.in | Phone: +91-422-4567-8901
+KEYWORDS: admission dates schedule important timeline when to apply deadline opening closing
+
+HOSTEL FACILITIES
+-----------------
+
+ACCOMMODATION:
+- Separate hostels for boys and girls located inside the campus
+- Total capacity: 900 students (550 boys + 350 girls)
+- Room types: Single occupancy, Double sharing, Triple sharing
+- Lady Warden and Male Warden available on premises
+
+HOSTEL FEES (per academic year, inclusive of mess):
+- Triple Sharing Room: Rs. 50,000
+- Double Sharing Room: Rs. 65,000
+- Single Occupancy Room: Rs. 85,000
+- Mess charges for Day Scholars: Rs. 28,000 per year
+
+FACILITIES IN HOSTELS:
+- 24/7 high-speed Wi-Fi (100 Mbps) in all rooms and common areas
+- Attached bathrooms in all rooms
+- Air-cooled common rooms with television and recreation facilities
+- Air-conditioned study rooms and reading halls
+- Laundry service available on campus
+- 24/7 CCTV surveillance and security guards at entry/exit
+- In-house resident doctor and fully equipped first-aid room
+- Gymnasium — separate for boys and girls
+- Purified RO drinking water throughout
+- 24/7 power backup (UPS and diesel generator)
+- Biometric attendance system at hostel entry
+
+MESS FACILITIES:
+- Pure vegetarian and non-vegetarian options (separate sections)
+- Traditional Tamil Nadu cuisine served daily
+- 4 meals daily: Breakfast (7–9 AM), Lunch (12–2 PM), Evening Snacks (4–6 PM), Dinner (7–9 PM)
+- Hygienic and FSSAI-compliant kitchen
+- Monthly rotating menu with student feedback incorporated
+- Special dietary and medical diet accommodations available
+- College canteen open from 7 AM to 10 PM for light snacks and beverages
+
+HOSTEL RULES:
+- Curfew: 9:00 PM on weekdays, 10:00 PM on weekends
+- Visitors allowed only in designated visitor room between 2 PM and 6 PM
+- Ragging strictly prohibited — zero tolerance policy enforced
+- Consumption of alcohol, tobacco, and drugs strictly banned
+- Biometric attendance compulsory at hostel entry and exit
+
+EXAMINATION SCHEDULE AND ACADEMIC CALENDAR
+--------------------------------------------
+
+ANNA UNIVERSITY ACADEMIC STRUCTURE:
+- B.E. / B.Tech programs follow 8 semesters over 4 years
+- Each semester has approximately 18 weeks of instruction
+- Regulation: AU Regulation 2021 (R2021) currently in effect
+
+SEMESTER ODD (August to January):
+- Classes Begin: August 1
+- Internal Assessment Test 1 (CAT-1): September (Week 5–6)
+- Internal Assessment Test 2 (CAT-2): October–November (Week 11–12)
+- Model Examination: November (Week 16–17)
+- Anna University Semester End Examination: November 20 to January 10
+- Winter Break: January 11 to January 31
+
+SEMESTER EVEN (February to July):
+- Classes Begin: February 1
+- Internal Assessment Test 1 (CAT-1): March (Week 5–6)
+- Internal Assessment Test 2 (CAT-2): April–May (Week 11–12)
+- Model Examination: May (Week 16–17)
+- Anna University Semester End Examination: May 15 to June 30
+- Summer Break: July 1 to July 31
+
+EXAMINATION PATTERN (R2021):
+- Continuous Assessment (CA): 20 marks — includes CATs, Lab Records, and Assignments
+- Semester End Examination (SEE): 80 marks — Anna University-conducted 3-hour written exam
+- Total marks per theory subject: 100
+- Minimum Passing Marks: 50 total (minimum 30 out of 80 in SEE separately)
+- Grading scale: O (91–100), A+ (81–90), A (71–80), B+ (61–70), B (56–60), C (50–55), RA (below 50 — Re-Appear)
+
+RE-EXAMINATION:
+- Anna University arrear examinations available for failed subjects
+- Conducted alongside regular semester examinations
+- Students may carry backlogs as per Anna University norms
+
+RESULT DECLARATION:
+- SEE results declared within 6–8 weeks of last exam date
+- Results published on Anna University Results portal (coe1.annauniv.edu)
+- College portal updated simultaneously with results
+
+PLACEMENT DETAILS
+-----------------
+
+PLACEMENT STATISTICS (2024-2025 BATCH):
+- Total Eligible Students: 450
+- Students Placed: 405
+- Placement Percentage: 90%
+- Highest Package: Rs. 26 LPA (Lakhs Per Annum)
+- Average Package: Rs. 6.5 LPA
+- Median Package: Rs. 5.0 LPA
+- Super Dream Offers (above Rs. 15 LPA): 20 students
+- Dream Offers (Rs. 8–15 LPA): 90 students
+
+TOP RECRUITING COMPANIES:
+- IT and Software: TCS, Infosys, Wipro, Cognizant, Accenture, HCL, Capgemini, Mphasis, Zoho
+- Product Companies: Amazon, Microsoft, Freshworks, Zoho, PayPal, Chargebee, Syncfusion
+- Core Engineering: L&T, Bosch, TVS Group, Pricol, CG Power, BHEL, ISRO, DRDO
+- Banking and Finance: HDFC Bank, Indian Bank, Axis Bank, SBI, Karur Vysya Bank
+- Consulting: Deloitte, KPMG, EY, PwC
+
+TRAINING AND PLACEMENT CELL (TPC):
+- Dedicated Training and Placement Officer (TPO) and team of 6 placement coordinators
+- Year-round training programs from 1st year to 4th year
+- Technical skills, aptitude, communication, and soft skills training
+- Mock interviews and group discussion sessions conducted regularly
+- Industry-mentored projects and company-specific preparation sessions
+- Special focus on Tamil Nadu-based MNCs and product companies (Zoho, Freshworks, etc.)
+
+PRE-PLACEMENT TRAINING TOPICS:
+- Programming: C, C++, Java, Python, Data Structures and Algorithms
+- Aptitude and Logical Reasoning (AMCAT, eLitmus, Cocubes)
+- Communication skills and English proficiency
+- Domain electives: Web Development, Cloud Computing, AI/ML, Embedded Systems, IoT
+
+INTERNSHIP OPPORTUNITIES:
+- Mandatory 8-week summer internship after completion of 6th Semester
+- 6-month industrial internship in 8th Semester (optional but highly recommended)
+- Tie-ups with 300+ companies for internship placements including Coimbatore-based industries
+- Monthly stipend: Rs. 5,000 to Rs. 22,000 depending on company and role
+- In-campus internship programs with TCS iON, Infosys, and Zoho
+
+ENTREPRENEURSHIP AND INNOVATION:
+- ARTSEC Innovation and Incubation Centre (AIIC) on campus — supported by EDII Tamil Nadu
+- Seed funding up to Rs. 5 Lakhs for approved student startups
+- Mentorship by IIT Madras and IIM Coimbatore alumni and industry veterans
+- Smart India Hackathon (SIH), Tamil Nadu Hackathon, internal Ideathon and startup events
+- 10 student startups incubated between 2022 and 2025
+
+SCHOLARSHIPS AND FINANCIAL AID
+--------------------------------
+
+GOVERNMENT SCHOLARSHIPS (for eligible Tamil Nadu students):
+- SC/ST/SCA Post-Matric Scholarship: Government of Tamil Nadu pays full tuition fee for SC/ST/SCA students
+- BC/MBC Scholarship: Tamil Nadu Adi Dravidar Housing and Development Corporation (TAHDCO) and BC Welfare Department — tuition fee reimbursement for eligible students
+- Minority Scholarship: Available through Tamil Nadu Minorities Welfare Department and National Scholarship Portal (NSP) at scholarships.gov.in
+- Central Sector Scholarship (CSS): For top 20% students in HSC with family income below Rs. 8 LPA
+- Prime Minister Scholarship Scheme (PMSS): For wards of ex-servicemen and ex-Coast Guard personnel
+- Tamil Nadu Chief Minister's Fellowship: For meritorious first-generation college students
+- Kalvi Thittam Scholarship: For students from government and government-aided schools
+
+INSTITUTION SCHOLARSHIPS:
+- ARTSEC Merit Scholarship: Top 5% students per branch — 30% tuition fee waiver
+- ARTSEC Excellence Award: Students with CGPA 9.0 or above — 50% tuition fee waiver
+- Sibling Scholarship: 10% fee concession if a sibling is currently studying at ARTSEC
+- Sports Quota Scholarship: National-level players — up to 50% fee waiver
+- Girls STEM Scholarship: 10% fee waiver for girl students enrolling in CSE, AIDS, or IT branches (in line with Tamil Nadu's initiative to encourage women in STEM)
+
+EDUCATION LOANS:
+- Available through SBI Vidya Lakshmi Portal, Indian Bank, and Canara Bank
+- Loan amount: Up to Rs. 40 Lakhs for professional courses
+- Interest subsidy during study period under Central Government scheme
+- Moratorium period: Course duration plus 6 months before repayment begins
+- College financial aid cell provides guidance on loan applications
+
+HOW TO APPLY FOR SCHOLARSHIP:
+- Government scholarships: Visit scholarships.gov.in (National Scholarship Portal)
+- Tamil Nadu-specific scholarships: Visit tamilnaduscholarships.gov.in
+- SC/ST/BC/MBC scholarships: Visit tnscholarship.gov.in
+- Submit applications by October 31 of each academic year
+- Contact: scholarship@artsec.edu.in
+- Walk-in: Scholarship Cell, Admin Block, 1st Floor — Monday to Friday, 10 AM to 4 PM
+
+CAMPUS FACILITIES
+-----------------
+
+ACADEMIC INFRASTRUCTURE:
+- 160+ classrooms equipped with smart boards and projectors
+- 65+ well-equipped laboratories (Computer, Electronics, Mechanical, Civil, Chemistry, Physics, AI/ML)
+- 12 air-conditioned seminar halls with capacity of 100 each
+- Central Digital Library: 90,000+ books, 250+ journals, IEEE, Springer, and NPTEL digital access
+- Innovation Lab: 3D printers, Arduino and Raspberry Pi kits, PCB fabrication tools, IoT kits
+- Research Centre with 6 ongoing externally funded projects (DST, TNSCST — Tamil Nadu State Council for Science and Technology)
+
+SPORTS FACILITIES:
+- Full-size cricket ground
+- Football field
+- Basketball courts — 3 outdoor and 1 indoor
+- Volleyball courts — 2
+- Kabaddi and Kho-Kho grounds (popular Tamil Nadu sports)
+- Badminton courts — 4 indoor
+- Table tennis — 6 tables
+- Chess and carrom boards
+- Gymnasium — separate sections for boys and girls
+- Yoga and meditation room
+- Annual sports meet and inter-college tournaments including South Zone inter-collegiate events
+
+OTHER CAMPUS FACILITIES:
+- Auditorium with seating capacity of 2,500
+- Food court with 5 outlets: Tamil Nadu Traditional Food, North Indian, Chinese, Fast Food, Juice and Tender Coconut Bar
+- Separate canteen for boys hostel, girls hostel, and main academic block
+- ATM machines (SBI and Indian Bank) on campus
+- Medical and Health Centre with resident doctor available Monday to Saturday, 9 AM to 5 PM; nurse available 24/7
+- Stationery shop and multiple photocopying centres
+- College bus service: 25 routes covering various areas of Coimbatore city and surrounding districts (Tiruppur, Erode, Pollachi)
+- Campus-wide Wi-Fi with 400+ access points and 1 Gbps leased line
+- Solar power panels covering 30% of campus energy requirements
+
+STUDENT CLUBS AND ACTIVITIES
+------------------------------
+
+TECHNICAL CLUBS:
+- IEEE Student Branch (Institute of Electrical and Electronics Engineers)
+- ACM Chapter (Association for Computing Machinery)
+- CSI Chapter (Computer Society of India)
+- Robotics and Automation Club
+- Competitive Coding Club (participation in CodeChef, LeetCode, and HackerRank contests)
+
+CULTURAL AND ARTS CLUBS:
+- Dance Club (Classical Bharatanatyam, Western, Folk — Karagattam, Kummi)
+- Music Club (Carnatic Vocal, Instrumental, and Western)
+- Drama and Theatre Club (Tamil and English plays)
+- Fine Arts and Photography Club
+
+LITERARY CLUBS:
+- Debate and Public Speaking Forum (Tamil and English)
+- Tamil Literary Circle — celebrating Tamil language and literature
+- English Literary Circle
+- Creative Writing Club
+
+SOCIAL SERVICE ORGANIZATIONS:
+- NSS — National Service Scheme (two units, 200+ volunteers)
+- NCC — National Cadet Corps (Army, Naval, and Air wings)
+- Rotaract Club
+- ARTSEC Green Club (Environmental Awareness — tree planting, water conservation)
+- Youth Red Cross Unit
+
+ANNUAL EVENTS:
+- TECHNOVISION (Annual Technical Symposium): November — Hackathon, paper presentations, coding contests, guest lectures
+- UTSAVAM (Annual Cultural Fest): February — Dance, music, drama, fashion show, celebrity performances, Tamil cultural programs
+- Annual Sports Meet: January
+- Pongal Celebrations: January (traditional Tamil harvest festival celebration on campus)
+- Industry Expert Guest Lecture Series: Monthly
+- National and International Conferences: 2 per academic year
+
+CONTACT INFORMATION
+--------------------
+
+MAIN CAMPUS ADDRESS:
+ARTSEC College of Engineering & Technology (ARTSEC)
+No. 15, Avinashi Road
+Coimbatore - 641 014
+Tamil Nadu, India
+
+DEPARTMENT-WISE PHONE NUMBERS:
+- Main Office: +91-422-4567-8900
+- Admissions Office: +91-422-4567-8901
+- Hostel Office: +91-422-4567-8902
+- Placement Cell (TPC): +91-422-4567-8903
+- Finance and Accounts: +91-422-4567-8904
+- Examination Cell: +91-422-4567-8905
+- Emergency Security (24/7): +91-422-4567-8999
+
+EMAIL ADDRESSES:
+- General Inquiries: info@artsec.edu.in
+- Admissions: admissions@artsec.edu.in
+- Placements: placements@artsec.edu.in
+- Hostel: hostel@artsec.edu.in
+- Scholarships: scholarship@artsec.edu.in
+- Examinations: exams@artsec.edu.in
+
+OFFICE HOURS:
+- Monday to Saturday: 9:00 AM to 5:30 PM
+- Sunday and Public Holidays: Closed
+
+WEBSITE AND ONLINE PRESENCE:
+- Website: www.artsec.edu.in
+- Student Portal: portal.artsec.edu.in
+- Online Admission Portal: http://localhost:5000/admission.html
+- Facebook: facebook.com/ARTSECCollege
+- Instagram: @artsec_college
+- LinkedIn: linkedin.com/school/artsec-college
+- YouTube: youtube.com/ARTSECCollege
+
+HOW TO REACH:
+- Nearest Railway Station: Coimbatore Junction — 8 km from college via Avinashi Road
+- Nearest Airport: Coimbatore International Airport — 12 km from college
+- TNSTC / SETC Bus Routes: Buses plying on Avinashi Road stop at college gate
+- Cab: Ola and Uber readily available from Coimbatore city centre, Gandhipuram, RS Puram
+- From Chennai: 500 km via NH-44; approximately 7–8 hours by road or 5–6 hours by train
+- From Madurai: 220 km via NH-83; approximately 4 hours by road
+- From Trichy: 210 km via NH-83; approximately 3.5 hours by road
+
+FREQUENTLY ASKED QUESTIONS (FAQs)
+-----------------------------------
+
+Q: Is ARTSEC a government or private engineering college?
+A: ARTSEC College of Engineering & Technology (ARTSEC) is a private, self-financing engineering college affiliated to Anna University, Chennai, and approved by AICTE. It is not a government college.
+
+Q: What is the minimum percentage required for B.E. / B.Tech admission?
+A: As per Anna University and Tamil Nadu norms, the minimum requirement is a pass in HSC (10+2) with Physics, Chemistry, and Mathematics. SC/ST/SCA candidates are admitted on pass marks. For management quota, a minimum of 45% is generally required.
+
+Q: Is TNEA mandatory for B.E. admission?
+A: For Tamil Nadu students applying under government quota — Yes, TNEA (Tamil Nadu Engineering Admissions) through Anna University is required. For management quota and NRI quota, direct application to the college is accepted.
+
+Q: Are girls hostel facilities available?
+A: Yes. A separate, fully-equipped girls hostel with 350-seat capacity is located inside the campus with 24/7 security and a resident Lady Warden.
+
+Q: What is the placement percentage at ARTSEC?
+A: The placement percentage for the 2024–25 batch is 90%, with an average package of Rs. 6.5 LPA and a highest package of Rs. 26 LPA.
+
+Q: Are scholarships available for meritorious students?
+A: Yes. Tamil Nadu Government scholarships (SC/ST/SCA/BC/MBC/Minority), merit-based institutional scholarships, and fee waivers are all available at ARTSEC College.
+
+Q: Can I take an education loan for studying at ARTSEC College?
+A: Yes. ARTSEC College has tie-ups with SBI, Indian Bank, and Canara Bank. Our financial aid cell assists with the loan application process.
+
+Q: Is ragging allowed on campus?
+A: Absolutely not. ARTSEC College strictly enforces a zero-tolerance anti-ragging policy as mandated by UGC and Tamil Nadu Government. Anti-ragging squads patrol the campus 24/7.
+
+Q: What is the minimum attendance requirement?
+A: As per Anna University norms, students must maintain a minimum of 75% attendance to be eligible for Semester End Examinations.
+
+Q: Is Wi-Fi available in the hostel?
+A: Yes. 24/7 high-speed Wi-Fi (100 Mbps) is available throughout the campus, including all hostel rooms and common areas.
+
+Q: Does ARTSEC College provide industry internships?
+A: Yes. An 8-week summer internship after the 6th semester is mandatory. ARTSEC College has tie-ups with 300+ companies including Coimbatore-based industries and students receive stipends ranging from Rs. 5,000 to Rs. 22,000 per month.
+
+Q: Does ARTSEC College have tie-ups with foreign universities?
+A: Yes. ARTSEC College has MoUs with Coventry University (UK) and University of Wollongong (Australia) for student exchange and dual-degree programs.
+
+Q: What is the branch change policy?
+A: Branch change is permitted after the 2nd Semester based on merit (CGPA 8.5 or above) and availability of seats in the desired branch, as per Anna University guidelines.
+
+Q: Are lateral entry admissions available for diploma holders?
+A: Yes. Diploma holders from DOTE-recognized polytechnics can apply for direct admission to the 2nd Year of B.E. / B.Tech through TNEA lateral entry counseling conducted by Anna University.
+
+Q: What documents are needed for applying to ARTSEC College?
+A: You will need your SSLC and HSC marksheets, Transfer Certificate, Community Certificate, Income Certificate, TNEA / TANCET / GATE scorecard (as applicable), Aadhar Card, and passport-size photographs.
+
+Q: What is the medium of instruction?
+A: The medium of instruction is English for all programs, in accordance with Anna University norms.
+
+Q: What extracurricular activities are offered?
+A: ARTSEC College offers a vibrant range of extracurricular activities to support holistic student development. Technical clubs include the IEEE Student Branch, ACM Chapter, CSI Chapter, Robotics and Automation Club, and Competitive Coding Club. Cultural and arts clubs cover Classical Bharatanatyam, Western and Folk Dance (Karagattam, Kummi), Carnatic and Western Music, Drama and Theatre (Tamil and English), Fine Arts, and Photography. Literary clubs include the Debate and Public Speaking Forum, Tamil Literary Circle, English Literary Circle, and Creative Writing Club. Social service organizations include NSS (National Service Scheme — 200+ volunteers), NCC (Army, Naval, and Air wings), Rotaract Club, ARTSEC Green Club, and Youth Red Cross Unit. Annual flagship events include TECHNOVISION (Annual Technical Symposium — November) and UTSAVAM (Annual Cultural Fest — February), plus an Annual Sports Meet in January. Sports facilities include cricket, football, basketball, volleyball, kabaddi, kho-kho, indoor badminton, table tennis, chess, carrom, yoga, and a fully equipped gymnasium.
+Keywords: extracurricular activities, student clubs, sports, cultural events, technical clubs, cultural clubs, IEEE, ACM, CSI, NSS, NCC, Rotaract, TECHNOVISION, UTSAVAM, dance, music, drama, theatre, debate, creative writing, sports meet, student life, clubs and societies, annual events, cultural fest
+
+Document last updated: March 2026

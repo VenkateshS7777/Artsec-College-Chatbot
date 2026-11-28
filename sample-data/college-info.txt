@@ -1,0 +1,389 @@
+COLLEGE INFORMATION SYSTEM
+==========================
+
+ABOUT THE COLLEGE
+-----------------
+Welcome to Tech Valley Institute of Technology (TVIT), established in 1985. We are a premier institution dedicated to providing quality education in engineering, technology, and management. Our campus spans 50 acres with modern infrastructure and state-of-the-art facilities.
+
+Mission: To nurture innovative minds and create future leaders through excellence in education, research, and industry collaboration.
+
+Vision: To be a globally recognized institution known for academic excellence and holistic development.
+
+
+COURSES OFFERED
+--------------
+
+UNDERGRADUATE PROGRAMS (B.Tech - 4 Years):
+1. Computer Science and Engineering
+2. Electronics and Communication Engineering
+3. Mechanical Engineering
+4. Civil Engineering
+5. Electrical Engineering
+6. Information Technology
+7. Artificial Intelligence and Data Science
+
+POSTGRADUATE PROGRAMS (M.Tech - 2 Years):
+1. Computer Science and Engineering
+2. VLSI Design
+3. Power Systems
+4. Structural Engineering
+
+MBA PROGRAM (2 Years):
+- Specializations: Finance, Marketing, HR, Operations
+
+DIPLOMA PROGRAMS (3 Years):
+1. Computer Engineering
+2. Mechanical Engineering
+3. Civil Engineering
+
+
+FEE STRUCTURE
+-------------
+
+B.TECH PROGRAMS:
+- Tuition Fee: $8,000 per year
+- Total for 4 years: $32,000
+- Admission Fee (one-time): $500
+- Caution Deposit (refundable): $200
+
+M.TECH PROGRAMS:
+- Tuition Fee: $10,000 per year
+- Total for 2 years: $20,000
+- Admission Fee (one-time): $500
+- Caution Deposit (refundable): $200
+
+MBA PROGRAM:
+- Tuition Fee: $12,000 per year
+- Total for 2 years: $24,000
+- Admission Fee (one-time): $500
+- Caution Deposit (refundable): $200
+
+DIPLOMA PROGRAMS:
+- Tuition Fee: $5,000 per year
+- Total for 3 years: $15,000
+- Admission Fee (one-time): $300
+- Caution Deposit (refundable): $150
+
+OTHER FEES:
+- Library Fee: $100 per year
+- Sports Fee: $50 per year
+- Lab Fee: $200 per year
+- Exam Fee: $150 per semester
+
+PAYMENT OPTIONS:
+- Full payment with 5% discount
+- Semester-wise payment
+- EMI options available through partnered banks
+
+
+ADMISSION PROCEDURES
+-------------------
+
+B.TECH ADMISSION:
+- Eligibility: 10+2 with Physics, Chemistry, and Mathematics (minimum 60% aggregate)
+- Entrance Exam: JEE Main or State Engineering Entrance Exam
+- Application Period: April 1 to June 15
+- Counseling: June 20 to July 10
+- Classes Start: August 1
+
+M.TECH ADMISSION:
+- Eligibility: B.Tech/B.E. degree (minimum 60% aggregate)
+- Entrance Exam: GATE score required
+- Application Period: March 1 to May 31
+- Interview: June 5 to June 15
+- Classes Start: July 15
+
+MBA ADMISSION:
+- Eligibility: Bachelor's degree in any discipline (minimum 50% aggregate)
+- Entrance Exam: CAT/MAT/XAT/CMAT scores accepted
+- Application Period: November 1 to January 31
+- Group Discussion & Personal Interview: February 10 to March 10
+- Classes Start: July 1
+
+DIPLOMA ADMISSION:
+- Eligibility: 10th pass with minimum 50% marks
+- Direct admission based on merit
+- Application Period: May 1 to July 15
+- Classes Start: August 1
+
+REQUIRED DOCUMENTS:
+1. Previous academic transcripts and certificates
+2. Transfer certificate
+3. Migration certificate (if applicable)
+4. Entrance exam scorecard
+5. ID proof (Passport/Driver's License/State ID)
+6. Passport-size photographs (6 copies)
+7. Caste certificate (if applicable for reserved category)
+8. Income certificate (for scholarship applicants)
+
+
+HOSTEL FACILITIES
+-----------------
+
+ACCOMMODATION:
+- Separate hostels for boys and girls
+- Total capacity: 2000 students
+- Room types: Single, Double, and Triple occupancy
+
+HOSTEL FEES:
+- Single Room: $1,500 per year
+- Double Room: $1,000 per year
+- Triple Room: $800 per year
+- Mess Fee: $1,200 per year (included in hostel fee)
+
+FACILITIES AVAILABLE:
+- 24/7 Wi-Fi connectivity (100 Mbps)
+- Common rooms with TV and recreational facilities
+- Reading rooms and study halls
+- Laundry service
+- 24/7 security with CCTV surveillance
+- Medical facilities with resident doctor
+- Gym and sports facilities
+- Purified drinking water
+- Power backup
+
+MESS FACILITIES:
+- Vegetarian and Non-vegetarian options
+- 4 meals per day (Breakfast, Lunch, Evening Snacks, Dinner)
+- Hygienic and nutritious food
+- Special dietary requirements accommodated
+- Monthly menu planning with student feedback
+
+HOSTEL RULES:
+- Curfew time: 10:00 PM on weekdays, 11:00 PM on weekends
+- Visitors allowed in common areas only
+- No smoking or alcohol consumption
+- Maintain cleanliness and discipline
+
+
+EXAMINATION SCHEDULES
+--------------------
+
+ACADEMIC CALENDAR:
+
+SEMESTER 1 (July to December):
+- Classes Begin: August 1
+- Mid-term Exams: September 25 to October 5
+- End-term Exams: December 1 to December 15
+- Winter Break: December 16 to December 31
+
+SEMESTER 2 (January to June):
+- Classes Begin: January 2
+- Mid-term Exams: February 25 to March 7
+- End-term Exams: May 10 to May 25
+- Summer Break: May 26 to July 31
+
+EXAMINATION PATTERN:
+- Continuous Assessment: 40% (Assignments, Quizzes, Mid-terms)
+- End Semester Exam: 60%
+- Minimum passing marks: 40%
+- Grade System: O (Outstanding), A+, A, B+, B, C, P (Pass), F (Fail)
+
+RE-EXAMINATION:
+- For failed students
+- Conducted in July/August
+- Re-exam fee: $30 per subject
+
+RESULT DECLARATION:
+- Mid-term results: Within 2 weeks of exam completion
+- End-term results: Within 3 weeks of exam completion
+- Results available on college portal
+
+
+PLACEMENT DETAILS
+-----------------
+
+PLACEMENT STATISTICS (2024):
+- Total Students Placed: 850 out of 1000
+- Placement Percentage: 85%
+- Highest Package: $120,000 per annum
+- Average Package: $65,000 per annum
+- Median Package: $55,000 per annum
+
+TOP RECRUITERS:
+- Technology: Google, Microsoft, Amazon, Apple, IBM, TCS, Infosys, Wipro, Cognizant
+- Consulting: Deloitte, Accenture, McKinsey, BCG
+- Finance: Goldman Sachs, JP Morgan, Morgan Stanley
+- Core Engineering: Siemens, L&T, Tata Motors, Bosch
+- Startups: Multiple funded startups and unicorns
+
+TRAINING PROVIDED:
+- Resume building workshops
+- Mock interviews (technical and HR)
+- Group discussion practice
+- Aptitude and reasoning training
+- Soft skills development
+- Domain-specific training
+- Coding bootcamps
+- Communication skills enhancement
+
+PLACEMENT PROCESS:
+1. Pre-placement talks by companies
+2. Online/offline aptitude tests
+3. Technical interviews (2-3 rounds)
+4. HR interviews
+5. Offer letters issued
+
+INTERNSHIP OPPORTUNITIES:
+- Summer internships after 2nd/3rd year
+- 6-month industrial training in final year
+- Tie-ups with 200+ companies
+- Stipend ranging from $500 to $2,000 per month
+
+ENTREPRENEURSHIP SUPPORT:
+- Incubation center for student startups
+- Seed funding up to $10,000
+- Mentorship from industry experts
+- Networking opportunities with investors
+
+
+SCHOLARSHIPS AND FINANCIAL AID
+------------------------------
+
+MERIT-BASED SCHOLARSHIPS:
+- Top 10% students: 50% tuition fee waiver
+- Top 25% students: 25% tuition fee waiver
+- Excellence in entrance exam: Up to 100% tuition waiver
+
+NEED-BASED SCHOLARSHIPS:
+- Based on family income
+- Up to 75% fee concession
+- Supporting documents required
+
+SPORTS SCHOLARSHIPS:
+- State-level players: 25% fee waiver
+- National-level players: 50% fee waiver
+- International-level players: 100% fee waiver
+
+GOVERNMENT SCHOLARSHIPS:
+- Available for reserved categories
+- Merit-cum-means scholarships
+- Apply through college scholarship cell
+
+EDUCATION LOANS:
+- Tie-ups with major banks
+- Interest rates: 9-12% per annum
+- Repayment starts 6 months after course completion
+
+
+CONTACT INFORMATION
+------------------
+
+MAIN CAMPUS:
+Tech Valley Institute of Technology
+123 Innovation Drive, Tech City
+State: California
+ZIP Code: 94000
+Country: USA
+
+PHONE NUMBERS:
+- Main Office: +1 (555) 123-4567
+- Admissions Office: +1 (555) 123-4568
+- Accounts Department: +1 (555) 123-4569
+- Hostel Office: +1 (555) 123-4570
+- Placement Cell: +1 (555) 123-4571
+- Library: +1 (555) 123-4572
+
+EMAIL ADDRESSES:
+- General Inquiries: info@tvit.edu
+- Admissions: admissions@tvit.edu
+- Placement: placements@tvit.edu
+- Hostel: hostel@tvit.edu
+- Accounts: accounts@tvit.edu
+
+OFFICE HOURS:
+- Monday to Friday: 9:00 AM to 5:00 PM
+- Saturday: 9:00 AM to 1:00 PM
+- Sunday and Public Holidays: Closed
+
+WEBSITE: www.tvit.edu
+SOCIAL MEDIA:
+- Facebook: facebook.com/tvit.official
+- Instagram: @tvit_official
+- LinkedIn: linkedin.com/school/tvit
+- Twitter: @tvit_edu
+
+EMERGENCY CONTACT:
+- Security: +1 (555) 123-4599 (24/7)
+- Medical: +1 (555) 123-4598 (24/7)
+
+
+CAMPUS FACILITIES
+----------------
+
+LIBRARY:
+- Central library with 100,000+ books
+- 500+ national and international journals
+- Digital library with e-books and online resources
+- Seating capacity: 500 students
+- Open 24/7 during exam periods
+
+LABORATORIES:
+- 50+ well-equipped labs
+- Latest equipment and software
+- Internet connectivity
+- Project workstations
+
+SPORTS FACILITIES:
+- Football field
+- Cricket ground
+- Basketball courts (4)
+- Volleyball courts (3)
+- Tennis courts (2)
+- Indoor badminton courts (6)
+- Table tennis
+- Gym and fitness center
+- Swimming pool
+
+OTHER FACILITIES:
+- Auditorium (capacity: 1000)
+- Seminar halls (10)
+- Food court with multiple outlets
+- ATM facilities
+- Medical center
+- Stationery shop
+- Photocopy center
+- Transportation facility (buses covering 50km radius)
+
+
+FREQUENTLY ASKED QUESTIONS
+--------------------------
+
+Q: Is the college approved by government authorities?
+A: Yes, we are approved by AICTE, accredited by NAAC with 'A' grade, and affiliated with State Technical University.
+
+Q: Are lateral entry admissions available?
+A: Yes, for diploma holders, direct admission to 2nd year B.Tech is available based on entrance exam.
+
+Q: Is ragging prohibited?
+A: Absolutely. We have zero-tolerance policy for ragging. Anti-ragging committee is active 24/7.
+
+Q: Can I change my branch after admission?
+A: Branch change is permitted after 1st year based on CGPA (above 8.5) and seat availability.
+
+Q: Are laptops mandatory?
+A: Highly recommended, especially for CS and IT branches. Computer labs are available for those who don't have personal laptops.
+
+Q: Is attendance mandatory?
+A: Yes, minimum 75% attendance is mandatory to appear in end semester exams.
+
+Q: Are foreign students accepted?
+A: Yes, we welcome international students. Additional documentation required.
+
+Q: What is the refund policy?
+A: Full refund if canceled before admission. 75% refund if canceled within 15 days of admission. No refund after that.
+
+Q: Is industry internship mandatory?
+A: Yes, summer internship after 3rd year and 6-month industrial training in final year are mandatory.
+
+Q: Are there clubs and societies?
+A: Yes, we have 30+ active clubs including technical clubs, cultural clubs, and social service clubs.
+
+Q: What extracurricular activities are offered?
+A: TVIT offers 30+ active extracurricular clubs and activities covering a wide range of interests. Technical clubs include coding clubs, robotics, IEEE, and engineering societies focused on AI, electronics, and software development. Cultural clubs cover dance (classical and western), music, drama, and fine arts. Literary clubs include debate societies and creative writing groups. Social service clubs include NSS (National Service Scheme), NCC (National Cadet Corps), and Rotaract. Sports activities available on campus include football, cricket, basketball, volleyball, tennis, indoor badminton, table tennis, gym and fitness center, and a swimming pool. Annual events include a technical symposium, cultural fest, inter-college competitions, and a sports meet.
+Keywords: extracurricular activities, student clubs, societies, sports, cultural events, student life, technical clubs, cultural clubs, social service, NSS, NCC, Rotaract, dance, music, drama, debate, creative writing, IEEE, robotics, sports facilities, annual events, clubs
+
+
+This document contains comprehensive information about Tech Valley Institute of Technology. For any additional queries, please contact our admissions office or visit our website.
+
+Last Updated: November 2025
