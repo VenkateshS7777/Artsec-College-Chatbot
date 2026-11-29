@@ -1,0 +1,1867 @@
+SQLite format 3   @    	   *                                                         	 .r¢
+ø h å¿
+Æ²
+ü
+‘
+
+Çh	Ê	ƒ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      „	33‡Wtablecontact_submissionscontact_submissionsCREATE TABLE contact_submissions (
+        id TEXT PRIMARY KEY,
+        ref_id TEXT UNIQUE NOT NULL,
+        name TEXT NOT NULL,
+        email TEXT NOT NULL,
+        phone TEXT DEFAULT '',
+        subject TEXT DEFAULT 'General',
+        message TEXT NOT NULL,
+        status TEXT DEFAULT 'pending',
+        remarks TEXT DEFAULT '',
+        resolved_by TEXT DEFAULT '',
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+        updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+      )EY3 indexsqlite_autoindex_contact_submissions_2contact_submissionsE
+Y3 indexsqlite_autoindex_contact_submissions_1contact_submissions3!!‚1tableapp_configapp_configCREATE TABLE app_config (
+        key TEXT PRIMARY KEY,
+        value TEXT NOT NULL,
+        updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+      )3G! indexsqlite_autoindex_app_config_1app_config…!!‰otableadmissionsadmissionsCREATE TABLE admissions (
+        id TEXT PRIMARY KEY,
+        full_name TEXT NOT NULL,
+        email TEXT NOT NULL,
+        phone TEXT NOT NULL,
+        dob TEXT,
+        gender TEXT,
+        address TEXT,
+        city TEXT,
+        state TEXT,
+        pincode TEXT,
+        qualification TEXT,
+        board_university TEXT,
+        year_of_passing TEXT,
+        percentage TEXT,
+        course_applied TEXT NOT NULL,
+        payment_reference TEXT,
+        payment_status TEXT DEFAULT 'completed',
+        status TEXT DEFAULT 'submitted',
+        remarks TEXT,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+      )3G! indexsqlite_autoindex_admissions_1admissionsiƒ!tabledocumentsdocumentsCREATE TABLE documents (
+        id TEXT PRIMARY KEY,
+        filename TEXT NOT NULL,
+        filepath TEXT NOT NULL,
+        content TEXT,
+        upload_date DATETIME DEFAULT CURRENT_TIMESTAMP
+      )1E indexsqlite_autoindex_documents_1documentsW%%‚qtablechat_historychat_historyCREATE TABLE chat_history (
+        id TEXT PRIMARY KEY,
+        message TEXT NOT NULL,
+        sender TEXT NOT NULL,
+        timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+      )7K% indexsqlite_autoindex_chat_history_1chat_history          â     ûöñìçâ14ÛÎŠ]0ß›W m                                                             gU‚O3d12cf38d-1499-4107-ad02-30dcb1ad9158Hi there! ðŸ‘‹ I'm the ARTSEC College assistant. How can I help you today? You can ask me about courses, fees, admission, hostel, placements, or contact details.assistant2026-03-13 13:20:35BU3b2b1b8e2-25fa-4fb8-a302-e7cf1554a65bhiuser2026-03-13 13:20:35†AUŒ37d1f428b-5bff-45e4-8286-5be5a94b6b76Contact Information:
+
+â€¢ Main Office: 044-27452200 | Admissions: 044-27452201 | Toll Free: 1800-XXX-1234
+â€¢ admissions@artsec.ac.in | info@artsec.ac.in | principal@artsec.ac.in
+â€¢ www.artsec.ac.in
+â€¢ ARTSEC College of Engineering & Technology, NH-45, Kalavakkam Post, CheWU;36b5a6497-bbac-43a1-80b7-27a120b7ee17tell me more about thisuser2026-03-15 15:05:52z
+U‚u347b2926c-6d5d-4176-8c5e-af32fa280a5dCourses Offered at Our College:
+
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.assistant2026-03-15 15:05:51Y	U?38384b425-0a46-4c9a-875c-2a1f0dcd0d12What courses are offered?user2026-03-15 15:05:51ŠmU”[34942d602-df56-4708-a3ef-ed169a154061College Information:
+
+â€¢ Dr. K. Vijayalakshmi, Ph.D (Mathematics) â€“ Controller of Examinations.
+â€¢ The Internal Quality Assurance Cell (IQAC) is headed by Dr. P. Annamalai. It monitors academic quality, institutional development, and NAAC activities.
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.
+â€¢ NRI quota seats are available. Contact admissions@artsec.ac.in for application procedure and fee structure.
+â€¢ 10+2 (HSC or equivalent) with Physics, Chemistry, and Mathematics/Computer Science as compulsory subjects. Minimum 45% aggregate (40% for reserved categories). Must have passed all three subjects.
+â€¢ All courses at ARTSEC are excellent! However, CSE, AIDS, and ECE have the highest demand and placement rates. The best course ultimately depends on your interests and career goals.
+â€¢ The medium of instruction is English for all programs, in accordance with Anna University norms.
+â€¢ ARTSEC is active on Instagram (@artsec_official), LinkedIn (ARTSEC College), YouTube (ARTSEC TV), and Facebook (ARTSEC Engineering).
+â€¢ Monday to Saturday: 9:00 AM â€“ 5:00 PM. Office is closed on Sundays and public holidays.
+â€¢ Phone: 044-27452201 | Email: admissions@artsec.ac.in | Walk-in during office hoursassistant2026-03-15 15:05:50eUW3c286d6f5-f7f2-414f-a27b-ebc5bc5b01b6What are the info do you have so far?user2026-03-15 15:05:49uU‚k31fdc75fb-6a79-4788-8697-17f2a60d840bI don't have specific information about that in the college documents. Please contact the college administration directly or upload relevant documents through the admin panel.assistant2026-03-15 15:05:19_UK37421663f-b95b-4607-96f4-bd53f7f40524when the sem was going to startuser2026-03-15 15:05:18mU‚[368595347-f75a-424e-9e7b-8553b67fb661Examination Details:
+
+â€¢ Anna University results are typically announced 45â€“60 days after the end-semester examinations. Results are available at coe1.annauniv.edu.assistant2026-03-15 15:05:03MU'3f07292e0-957a-4654-84ee-a439422522beexam scheduleuser2026-03-15 15:05:02…*U‰U3129add03-620c-4dfb-a805-8bf5435119c3Hostel Facilities:
+
+â€¢ Boys Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹28,000 + Mess â‚¹42,000 = Total â‚¹70,000 per year.
+â€¢ Boys Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹18,000 + Mess â‚¹42,000 = Total â‚¹60,000 per year.
+â€¢ Girls Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹30,000 + Mess â‚¹42,000 = Total â‚¹72,000 per year.
+â€¢ Girls Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹20,000 + Mess â‚¹42,000 = Total â‚¹62,000 per year.
+â€¢ High-speed Wi-Fi (100 Mbps dedicated) is available throughout all hostel blocks â€” in rooms, common areas, and reading halls â€” accessible 24/7.assistant2026-03-15 15:04:53VU930a0838e8-8a1f-4c62-94c7-37fb7bb495caðŸ  Hostel Fac   ;   -   !!         
+   G¢ 
+Ø(¯	p
+fŽ®
+š
+ìF
+Hô 3)×\Ö[g¹˜
+
+£{RêzÁ¤]
+á>4eÍào
+=<·
+¸
+ÃÌQ	ëËÿ
+âõö	2„	­	™†	Â	G¢
+q…Q¹ÿö—(
+\ô ó ÊÍ
+qÖ	pz¤
+áP	
+ì    (Ucf3f0e14-a8f0-4d5e-98f6-903e8c19e6ed_(Uce3c36a4-4968-4602-9efe-8cbfa2fff08b^(U67237a6e-b81c-4eae-a9bd-946b48eeabcd](U2564bb40-dd13-44bc-9861-af3dc7f0deef\(U1e330398-ae39-4270-b433-e47ba6d043ab[(Ub60e4da0-4c47-41fc-8f59-398eb7a421ddZ(U3e06bfc5-bc89-4cd1-8fc0-d9eec5b49246Y(U13ea366a-b304-4599-b8c6-38f7e6925feaX(Uaf17ab47-d245-4cca-99cc-7a5f84b71628W(U770c7cd8-4221-474d-aff8-18f57ec96823V(U34d919f0-599f-48a9-adfa-df969e9d895bU(U5c428cbb-2b06-4e8b-b674-963fdc51c554T(U86503e93-5a1a-4dde-b809-6d71a1d8de64S(U09dc7bb1-5099-4a24-9762-9557c25152daR(Ue5b93f6c-f0bd-4f61-a462-0b38519bb694Q(U0f14398d-9215-4353-b18e-c0d419afa2e2P(U64210807-783c-42a3-851f-a54c2e2ea668O(U446ef7c5-8365-478c-882e-f2feb7d52e32N(U888199c6-126b-4b36-b26c-1a6f940c5c90M(U67c41215-8d97-4f6c-bb75-afc9c86d5e42L(U35017988-daf7-4747-990d-12e79d6fa90bK(Ua1bd1e11-d009-4c98-81bf-643a9ad86fe9J(Uf3c2ede6-1d31-4fea-a26d-6d9ade9f01fcI(U337aff9a-db57-4fa3-8f8d-81c9cd1b77d6H(Uf9b5a385-bb23-4042-b509-d33d0ff28435G(Ub51a86c3-966e-4c5b-84ef-aaa3e85f32b7F(U348a9457-9f58-4757-bfaf-bd74963a6041E(U67af0e39-6cc9-49a4-8a39-93186763bb05D(U2c19c346-cccf-4c15-a28d-ec1d7cca5811C(U85a54e36-6f66-4f92-b8ba-6b12c28e0012B(U4be3d538-caf9-4a09-955a-07e6c9c3d1baA(U65234eb7-e7dd-41e3-babe-e9e45d174f37@(U638fca2a-3d12-47a0-8882-1488b2737590?(Ua6d69be3-15c4-422f-a94f-d282031dba78>(U874b9b65-eed0-4584-acc2-2ef0dc5056f4=(U74bc5a5c-a6f2-4afa-8103-d3bcde330d5b<(U204e7df4-3767-4be0-9b6b-5b5f64c20c7c;(U89bfe7bc-b0d2-413b-8576-3e5c57a71d87:(U828c128e-1b36-4788-93bd-596ba15bc67d9(Ue663ada1-46f4-411b-9d09-a2c636e8cd8f8(Ue8a2ad03-52b2-414a-8e60-a5e890813b9d7(U479c7767-63b1-4d5e-ae6e-36c010911ac06(Uea7bebb0-a047-457d-8043-92b6ef8ee7305(Uecde2aed-1600-4aac-a5e0-f557de412cb84(U47255288-11ac-4a6e-82c4-b1ef262d540a3(Ub73dd703-e13b-43a8-8cce-3839fbf21d032(U122acafd-b42c-4938-ad6b-638c9700493a1(Ua40dbfb1-203a-4342-9ca8-af439a9dfb0e0(U63da316a-2b28-41ca-b1f3-855bfd65566c/(U5c91f505-a304-4b1d-bfdd-375d4b175b41.(Ua40c6890-1221-4893-a03b-528ced73c828-(Uc8f0010b-3c1b-4dfd-a968-6065973b0128,(Uec087ad4-b5c6-4590-a0f3-63cd25249611+(Uf9a70f64-4404-4df6-b456-e9873b3f1fd0*(U13167145-3bc9-4f7d-b675-d11f2a2dc099)(Ueddaf75a-b551-4145-8b5e-0ef58cf186d4((Uf07ae4a2-7efa-4ac7-9548-4946780792ef'(Ua5aaf923-ebb8-464e-bb69-0635679f3f82&(Ub93e7089-fc9e-424b-8642-33e104e857a6%(U872c6e83-b150-4acd-a3e4-b1b5140cc74a$(U186101b5-c35e-41a0-bc0a-f9f881c73437#(U4fcabca2-3976-4b61-b817-ee7c093c4a06"(Ua0f9758b-dcaf-4005-9b16-c311e17278b0!(U6aa21678-3d58-47bb-9307-c722b20dbc0d (U4f33b0be-404f-4527-9680-550c4fb6343e(U3e48be2d-f4d1-4b74-8a06-7b0accb636d2(U44b6095e-ee1b-4706-a7fd-ec0413c77886(Ufe640e02-a5c8-4145-8125-45adf00a8740(U230bcc8b-899c-42d0-bba2-39db813f32f5(U3fc03b9a-d80b-4eed-9939-0a41782022f1(U36bfbe26-bfdf-48d0-b0f4-4b580cb05579(U3f81e849-1849-446d-989e-3dc1103f1f57(U636ac42a-eae0-4cda-a295-3a5d1c9f116c(U5d8964c4-44ec-4a2a-9c68-1cb4bd43d760(U66b04a58-f224-4bfe-b0d7-3c84768d6c6b(U7a1d3011-673d-453d-b27a-d8135cd3e76f(Uccc2d899-a3f2-4743-bfb3-5139608aaf2b(U08099354-0e22-4097-982b-e94487840954(U32f95ae3-ee22-4814-af51-bbcd668c01c7(Ufddd884b-5b8f-4dca-a7a7-acd089e90aec(U24aefdf6-c35d-4e7a-acf2-9d51de17147a(Ua35254d2-8630-4151-a6df-0037bce117f2(U2b12e28c-1521-43cb-aaf8-19b8479190b9
+(U54f04b8d-9d1e-4ff0-b17e-226fd0046740(U6b5a6497-bbac-43a1-80b7-27a120b7ee17(U47b2926c-6d5d-4176-8c5e-af32fa280a5d
+(U8384b425-0a46-4c9a-875c-2a1f0dcd0d12	(U4942d602-df56-4708-a3ef-ed169a154061(Uc286d6f5-f7f2-414f-a27b-ebc5bc5b01b6(U1fdc75fb-6a79-4788-8697-17f2a60d840b(U7421663f-b95b-4607-96f4-bd53f7f40524(U68595347-f75a-424e-9e7b-8553b67fb661(Uf07292e0-957a-4654-84ee-a439422522be(U129add03-620c-4dfb-a805-8bf5435119c3'U	0a0838e8-8a1f-4c62-94c7-37fb7bb495ca
+G  Æ  Æ
+Ï                                                                                                                                                                                          ‚ŒY	U-„—3742ec6a7-482c-4aad-90a6-53d5101c4171collage_info.txtC:\Users\irisuser\Downloads\new project\new project\collage_info.txtARTSEC College of Engineering & Technology (ARTSEC)
+====================================================
+
+ABOUT THE COLLEGE
+-----------------
+ARTSEC College of Engineering & Technology (ARTSEC) was established in 2006 in Coimbatore, Tamil Nadu â€” one of India's leading industrial and educational cities. Affiliated to Anna University, Chennai, approved by AICTE, and NAAC accredited with Grade 'A', ARTSEC stands as a premier engineering institution in Tamil Nadu recognized for academic excellence, industry partnerships, and holistic student development.
+
+Our 30-acre campus is equipped with state-of-the-art infrastructure, modern laboratories, a digital library, on-campus hostels, and vibrant student life. With over 3,500 students and 220+ faculty members, ARTSEC fosters an environment of innovation, research, and professional growth tailored to the thriving industrial ecosystem of Coimbatore and Tamil Nadu.
+
+Mission: To deliver quality technical education that empowers students to excel in industry, research, and entrepreneurship.
+Vision: To be a globally recognized institution of excellence that creates competent, ethical, and socially responsible engineers.
+
+ACCREDITATION AND RECOGNITION
+- Affiliated to Anna University, Chennai
+- Approved by All India Council for Technical Education (AICTE), New Delhi
+- NAAC Accredited â€” Grade 'A' (CGPA: 3.31)
+- NBA Accredited Programs: CSE, ECE, Mechanical Engineering
+- ISO 9001:2015 Certified Institution
+- Recognized under Section 2(f) and 12(B) of UGC Act
+- Recogn   )  ˆ	U/‚
+„ß3c45889c6-4e1b-42b3-b10c-43024afbad58google-sheet-datahttps://docs.google.com/spreadsheets/d/e/2PACX-1vSmCscoqEIJNbbLHGtxdt2eBXhFP-VHM5PHTGGLlWH2s7p-thbZUTJy-N-UOYkRFg/pub?output=csvGENERAL
+What is the name of the college?
+ARTSEC College of Engineering & Technology (ARTSEC).
+
+What does ARTSEC stand for?
+ARTSEC stands for Applied Research & Technology Sciences Engineering College.
+
+When was ARTSEC established?
+ARTSEC was established in the year 2001 by the ARTSEC Educational & Charitable Trust.
+
+Which university is ARTSEC affiliated to?
+ARTSEC is affiliated to Anna University, Chennai â€” one of India's top-ranked technical universities.
+
+Is ARTSEC approved by AICTE?
+Yes, ARTSEC is approved by the All India Council for Technical Education (AICTE), New Delhi.
+
+What is ARTSEC's accreditation status?
+ARTSEC is accredited by NAAC with Grade 'A'. Key departments hold NBA accreditation. The college is also an ISO 9001:2015 certified institution.
+
+Is ARTSEC a ranked institution?
+Yes. ARTSEC has been ranked among the Top 50 Engineering Colleges in Tamil Nadu by various education rating bodies.
+
+What type of institution is ARTSEC?
+ARTSEC is a private aided engineering college under Anna University.
+
+What is the medium of instruction?
+The medium of instruction at ARTSEC is English for all programmes.
+
+What is the total student strength?
+ARTSEC has approximately 4,800 students across UG, PG, and Ph.D programmes.
+
+How big is the ARTSEC campus?
+The ARTSEC campus is spread across 30 acres with fully developed infrastructure including hostels, sports grounds, labs, and green spaces.
+
+What is the campus environment like?
+The campus offers a discipli‚Ä	U/‚
+…„m3b897387d-ac57-4147-baa3-03fd4df31d87google-sheet-datahttps://docs.google.com/spreadsheets/d/e/2PACX-1vSmCscoqEIJNbbLHGtxdt2eBXhFP-VHM5PHTGGLlWH2s7p-thbZUTJy-N-UOYkRFg/pub?output=csvGENERAL
+Q: What is the name of the college?
+Answer: ARTSEC College of Engineering & Technology (ARTSEC).
+
+Q: What does ARTSEC stand for?
+Answer: ARTSEC stands for Applied Research & Technology Sciences Engineering College.
+
+Q: When was ARTSEC established?
+Answer: ARTSEC was established in the year 2001 by the ARTSEC Educational & Charitable Trust.
+
+Q: Which uni   
+Ø † ¯†                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          (Ub897387d-ac57-4147-baa3-03fd4df31d87(U742ec6a7-482c-4aad-90a6-53d5101c4171   (c45889c6-4e1b-42b3-b10c-43024afbad58     Model Exam (Pre-University Exam) is conducted 2â€“3 weeks before Anna University end-semester exams for practice and to ensure student readiness.
+
+Q: How to get the hall ticket?
+Answer: Hall tickets are issued through the ARTSEC student portal (portal.artsec.ac.in) 10 days before examinations, provided the student has sufficient attendance and no dues.
+
+Q: Is revaluation of answer papers available?
+Answer: Yes. Students can apply for revaluation/re-totalling of Anna University exam papers through the Anna University online portal within 15 days of result announcement.
+
+Q: When are supplementary (arrear) exams held?
+Answer: Supplementary exams for arrear papers are conducted along with the next regular semester exams, as per Anna University schedule.
+
+Q: What grading system does ARTSEC follow?
+Answer: ARTSEC follows Anna University's 10-point CGPA grading system. Grades range from O (Outstanding â€“ 91â€“100) to RA (Reappear â€“ below passing marks). A CGPA of 7.5 or above is generally required for campus placements.
+
+MISC
+Q: Is there a dress code at ARTSEC?
+Answer: Yes. Students must wear the prescribed ARTSEC uniform (department-specific colour shirts with formal trousers/churidhar) from Monday to Friday. Fridays allow semi-formal Indian wear.
+
+Q: Is an ID card mandatory?
+Answer: Yes. ID cards are mandatory and must be worn inside the campus at all times. ID cards are issued on the first day of college. Lost cards can be replaced for â‚¹100.
+
+Q: Is there an online student portal?
+Answer: Yes. The ARTSEC Student Portal (portal.artsec.ac.in) allows students to view attendance, marks, hall tickets, timetable, hostel details, fees paid, and communicate with faculty.
+
+Q: Is there a parent portal?
+Answer: Yes. Parents can register on the ARTSEC Parent Portal to track their ward's attendance, internal marks, fee status, and hostel check-in/check-out records in real time.
+
+Q: Is there an ARTSEC mobile app?
+Answer: Yes. The ARTSEC app (available on Android and iOS) provides students and parents with attendance alerts, exam schedule, bus tracking, announcements, and library notifications.
+
+Q: Does ARTSEC have an alumni network?
+Answer: Yes. ARTSEC Alumni Association has 12,000+ registered members across the globe. Annual Alumni Meet is held in December. Alumni actively support placements and mentoring.
+
+Q: When is the annual convocation?
+Answer: ARTSEC Annual Convocation is held in March/April each year. Graduates from the previous academic year receive their degrees, medals, and rank certificates.
+
+Q: Who are you?
+Answer: I am ARTSEC's official AI enquiry chatbot! I can answer all your questions about courses, fees, hostel, transport, admissions, scholarships, faculty, and more. How can I help you today?
+
+Q: Hello / Hi
+Answer: Hello! Welcome to ARTSEC. I am your virtual assistant. Please ask me anything about admissions, courses, fees, hostel, transport, or campus life!
+
+Q: Thank you
+Answer: You're most welcome! Feel free to ask if you have any more questions about ARTSEC. We're happy to help! ðŸ˜Š
+
+Q: I have a complaint.
+Answer: I'm sorry to hear that. Please contact ARTSEC's Grievance Redressal Cell at grievance@artsec.ac.in or call 044-27452200 during office hours. All complaints are addressed within 48 hours.
+
+Q: Which is the best course at ARTSEC?
+Answer: All courses at ARTSEC are excellent! However, CSE, AIDS, and ECE have the highest demand and placement rates. The best course ultimately depends on your interests and career goals.
+
+Q: Should I stay in hostel or commute daily?
+Answer: Hostel living offers focused study time, peer learning, and a complete campus experience. Commuting is suitable if you live within 60 km. Both options are great â€” it depends on your personal preference and budget!
+
+Q: Why should I choose ARTSEC over other colleges?
+Answer: ARTSEC stands out for its NAAC 'A' grade, autonomous status, industry-connected curriculum, 85%+ placements, 30-acre green campus, strong research culture, affordable fees, and 120+ company recruitment. Visit our campus for a first-hand experience!2026-03-16 10:18:10   ing stations for faculty vehicles.
+
+STUDENT LIFE
+Q: What student clubs are available?
+Answer: ARTSEC has 20+ active student clubs: Coding Club, Robotics Club, IEEE Student Branch, AI/ML Club, Photography Club, Literary Club, Debate Club, NSS, NCC, Music Band, Dance Troupe, Eco Club, and Entrepreneurship Cell.
+
+Q: Tell me about ARTSEC cultural fest.
+Answer: 'ARTSEC UTSAV' is the annual 3-day cultural festival held in February, featuring competitions in dance, drama, music, fine arts, photography, and literary events. Attracts 5,000+ participants from across Tamil Nadu.
+
+Q: Tell me about ARTSEC tech fest.
+Answer: 'TECHVISION' is the annual 2-day national-level technical symposium held in October, featuring paper presentations, project expos, coding contests, robotics, and quiz competitions. Open to all engineering college students.
+
+Q: Tell me about Sports Day.
+Answer: ARTSEC Annual Sports Day is held every January with inter-departmental competitions in athletics, cricket, football, basketball, kabaddi, and indoor games. Championship trophies are awarded to top departments.
+
+Q: Does ARTSEC have NSS?
+Answer: Yes. NSS (National Service Scheme) Unit at ARTSEC is very active with 500+ volunteers. Activities include blood donation camps, tree plantation, village adoption programmes, and literacy drives.
+
+Q: Is NCC available at ARTSEC?
+Answer: Yes. Army NCC Unit (Junior Division) is available at ARTSEC. NCC cadets receive leadership training, discipline, and certificates recognised by Central Government for job benefits.
+
+Q: Is there an IEEE Student Branch?
+Answer: Yes. ARTSEC has an active IEEE Student Branch with regular technical workshops, hackathons, guest lectures, and paper publishing opportunities for students.
+
+Q: What is ARTSEC's anti-ragging policy?
+Answer: ARTSEC has zero tolerance for ragging. An Anti-Ragging Committee is active as per UGC and AICTE norms. Ragging helpline: 044-27452260. Online complaint: antiragging@artsec.ac.in.
+
+Q: How can a student raise a grievance?
+Answer: Students can raise grievances through the ARTSEC Grievance Redressal Cell via the student portal, email (grievance@artsec.ac.in), or by dropping a written complaint in the Grievance Box outside the Principal's Office.
+
+Q: Is there a Student Council?
+Answer: Yes. ARTSEC has a democratically elected Student Council representing all departments. The council organises student events, liaises with management, and represents students in institutional committees.
+
+Q: Is psychological counselling available?
+Answer: Yes. ARTSEC has a qualified professional counsellor available every Tuesday and Thursday (10 AM â€“ 4 PM) for confidential sessions. Contact: counselling@artsec.ac.in.
+
+RESEARCH
+Q: Does ARTSEC have research centres?
+Answer: Yes. ARTSEC has 6 Anna University approved Research Centres in CSE, ECE, Mechanical, Civil, Mathematics, and Management. Faculty and external research scholars are enrolled.
+
+Q: Has ARTSEC received funded research projects?
+Answer: Yes. ARTSEC faculty have received funded projects from DST, SERB, AICTE-RPS, and industry sponsors. Total funded research value exceeds â‚¹3 Crores in the last 5 years.
+
+Q: How many research publications does ARTSEC have?
+Answer: ARTSEC faculty have published 500+ research papers in Scopus/SCI-indexed international journals and IEEE/Springer conference proceedings over the last 5 years.
+
+Q: Does ARTSEC have patents?
+Answer: Yes. ARTSEC has filed 45+ patents (Indian and International), of which 18 have been granted. The Intellectual Property Cell supports faculty and students in patent filing.
+
+Q: Can UG students participate in research?
+Answer: Yes. ARTSEC encourages UG students to participate in research through mini-projects, final-year projects with faculty research groups, and by presenting papers at national/international conferences.
+
+EXAMS
+Q: How is internal assessment done?
+Answer: Two Internal Assessment Tests (IAT-1 and IAT-2) are conducted per subject per semester. Average of two tests + assignment marks = 20 marks internal component.
+
+Q: Is there a model exam?
+Answer: Yes. A    under its autonomous status. Degrees are still awarded by Anna University.
+
+Q: What are lab timings?
+Answer: Labs are generally scheduled within class hours (9:00 AM â€“ 5:00 PM). Additional lab access is available from 5:00 PM â€“ 7:00 PM for project work.
+
+Q: When does the final year project start?
+Answer: Final-year project (single semester or full-year depending on department) begins in the 7th semester. Students are encouraged to pursue live industry projects.
+
+Q: Does ARTSEC offer value-added courses?
+Answer: Yes. ARTSEC offers industry-certified value-added courses in Python, Java, AWS, Full Stack Development, MATLAB, AutoCAD, Tally, and English Communication â€” most of which are free for enrolled students.
+
+Q: Does ARTSEC support NPTEL courses?
+Answer: Yes. ARTSEC is an NPTEL Local Chapter. Students can enrol in NPTEL MOOCs and earn university-recognised credits. ARTSEC has a dedicated NPTEL study room.
+
+INFRASTRUCTURE
+Q: What are the classroom facilities?
+Answer: ARTSEC has 100+ fully air-conditioned smart classrooms equipped with projectors, interactive whiteboards, and PA systems for effective delivery of all subjects.
+
+Q: How many labs are there?
+Answer: ARTSEC has 55+ advanced laboratories across all departments, equipped with industry-standard tools, software, and instruments.
+
+Q: Tell me about the ARTSEC library.
+Answer: The Central Library houses 90,000+ books, 250+ national and international journals, e-library access (IEEE Xplore, Springer, NPTEL, J-GATE), and a quiet digital reading hall with 80 workstations.
+
+Q: What are the library timings?
+Answer: Library is open Monday to Saturday: 8:00 AM â€“ 8:00 PM. Sunday: 10:00 AM â€“ 4:00 PM. 24-hour digital e-library access is available via the student portal.
+
+Q: Is Wi-Fi available throughout the campus?
+Answer: Yes. The ARTSEC campus has a 500 Mbps backbone Wi-Fi network covering classrooms, labs, library, canteen, hostel, and all outdoor common areas â€” accessible free of charge to all students and faculty.
+
+Q: Tell me about the auditorium.
+Answer: ARTSEC has two auditoriums: Main Auditorium (900 seats, fully air-conditioned) and Mini Auditorium (400 seats). Both are equipped with high-end AV systems, used for seminars, cultural events, and convocations.
+
+Q: Is there a language lab?
+Answer: Yes. The ARTSEC Language Lab has 60 networked workstations with advanced language learning software for improving English communication, listening, and pronunciation skills.
+
+Q: What are the Centres of Excellence?
+Answer: ARTSEC has 5 Centres of Excellence: AI & Machine Learning (with NVIDIA partnership), IoT & Embedded Systems, Cloud & DevOps (AWS Academy), VLSI Design Lab, and Green Energy Research Centre.
+
+Q: Tell me about the canteen.
+Answer: The ARTSEC Food Court has multiple counters serving South Indian, North Indian, Chinese, and snack options. Separate vegetarian and non-vegetarian sections are available. Hygienic, FSSAI-approved, and affordable.
+
+Q: Is there a medical facility on campus?
+Answer: Yes. The ARTSEC Health Centre is open 24/7, staffed by a qualified nurse. A visiting MBBS doctor conducts daily clinics. Emergency ambulance service is available. Tie-up with a nearby multispecialty hospital for referrals.
+
+Q: Is there an ATM on campus?
+Answer: Yes. SBI ATM is available within the campus premises near the administrative block, accessible from 7:00 AM to 10:00 PM.
+
+Q: Is a stationery/book shop available?
+Answer: Yes. The ARTSEC Campus Store near the library sells stationery, textbooks, lab manuals, printing/photocopying services, and branded ARTSEC merchandise.
+
+Q: What sports facilities are available?
+Answer: ARTSEC has: Cricket ground with practice nets, football field, basketball courts (2), volleyball courts (2), badminton courts (indoor â€“ 4), table tennis room, chess hall, kabaddi court, and a fully equipped gymnasium (500 sq.m).
+
+Q: Is ARTSEC an eco-friendly campus?
+Answer: Yes. ARTSEC is an ISO 14001-certified Green Campus with solar power panels (500 kW), rainwater harvesting pits, herbal garden, zero-waste plastic policy, and EV charg     Model Exam (Pre-University Exam) is conducted 2â€“3 weeks before Anna University end-semester exams for practice and to ensure student readiness.
+
+Q: How to get the hall ticket?
+Answer: Hall tickets are issued through the ARTSEC student portal (portal.artsec.ac.in) 10 days before examinations, provided the student has sufficient attendance and no dues.
+
+Q: Is revaluation of answer papers available?
+Answer: Yes. Students can apply for revaluation/re-totalling of Anna University exam papers through the Anna University online portal within 15 days of result announcement.
+
+Q: When are supplementary (arrear) exams held?
+Answer: Supplementary exams for arrear papers are conducted along with the next regular semester exams, as per Anna University schedule.
+
+Q: What grading system does ARTSEC follow?
+Answer: ARTSEC follows Anna University's 10-point CGPA grading system. Grades range from O (Outstanding â€“ 91â€“100) to RA (Reappear â€“ below passing marks). A CGPA of 7.5 or above is generally required for campus placements.
+
+MISC
+Q: Is there a dress code at ARTSEC?
+Answer: Yes. Students must wear the prescribed ARTSEC uniform (department-specific colour shirts with formal trousers/churidhar) from Monday to Friday. Fridays allow semi-formal Indian wear.
+
+Q: Is an ID card mandatory?
+Answer: Yes. ID cards are mandatory and must be worn inside the campus at all times. ID cards are issued on the first day of college. Lost cards can be replaced for â‚¹100.
+
+Q: Is there an online student portal?
+Answer: Yes. The ARTSEC Student Portal (portal.artsec.ac.in) allows students to view attendance, marks, hall tickets, timetable, hostel details, fees paid, and communicate with faculty.
+
+Q: Is there a parent portal?
+Answer: Yes. Parents can register on the ARTSEC Parent Portal to track their ward's attendance, internal marks, fee status, and hostel check-in/check-out records in real time.
+
+Q: Is there an ARTSEC mobile app?
+Answer: Yes. The ARTSEC app (available on Android and iOS) provides students and parents with attendance alerts, exam schedule, bus tracking, announcements, and library notifications.
+
+Q: Does ARTSEC have an alumni network?
+Answer: Yes. ARTSEC Alumni Association has 12,000+ registered members across the globe. Annual Alumni Meet is held in December. Alumni actively support placements and mentoring.
+
+Q: When is the annual convocation?
+Answer: ARTSEC Annual Convocation is held in March/April each year. Graduates from the previous academic year receive their degrees, medals, and rank certificates.
+
+Q: Who are you?
+Answer: I am ARTSEC's official AI enquiry chatbot! I can answer all your questions about courses, fees, hostel, transport, admissions, scholarships, faculty, and more. How can I help you today?
+
+Q: Hello / Hi
+Answer: Hello! Welcome to ARTSEC. I am your virtual assistant. Please ask me anything about admissions, courses, fees, hostel, transport, or campus life!
+
+Q: Thank you
+Answer: You're most welcome! Feel free to ask if you have any more questions about ARTSEC. We're happy to help! ðŸ˜Š
+
+Q: I have a complaint.
+Answer: I'm sorry to hear that. Please contact ARTSEC's Grievance Redressal Cell at grievance@artsec.ac.in or call 044-27452200 during office hours. All complaints are addressed within 48 hours.
+
+Q: Which is the best course at ARTSEC?
+Answer: All courses at ARTSEC are excellent! However, CSE, AIDS, and ECE have the highest demand and placement rates. The best course ultimately depends on your interests and career goals.
+
+Q: Should I stay in hostel or commute daily?
+Answer: Hostel living offers focused study time, peer learning, and a complete campus experience. Commuting is suitable if you live within 60 km. Both options are great â€” it depends on your personal preference and budget!
+
+Q: Why should I choose ARTSEC over other colleges?
+Answer: ARTSEC stands out for its NAAC 'A' grade, autonomous status, industry-connected curriculum, 85%+ placements, 30-acre green campus, strong research culture, affordable fees, and 120+ company recruitment. Visit our campus for a first-hand experience!2026-03-16 10:22:51   	ing stations for faculty vehicles.
+
+STUDENT LIFE
+Q: What student clubs are available?
+Answer: ARTSEC has 20+ active student clubs: Coding Club, Robotics Club, IEEE Student Branch, AI/ML Club, Photography Club, Literary Club, Debate Club, NSS, NCC, Music Band, Dance Troupe, Eco Club, and Entrepreneurship Cell.
+
+Q: Tell me about ARTSEC cultural fest.
+Answer: 'ARTSEC UTSAV' is the annual 3-day cultural festival held in February, featuring competitions in dance, drama, music, fine arts, photography, and literary events. Attracts 5,000+ participants from across Tamil Nadu.
+
+Q: Tell me about ARTSEC tech fest.
+Answer: 'TECHVISION' is the annual 2-day national-level technical symposium held in October, featuring paper presentations, project expos, coding contests, robotics, and quiz competitions. Open to all engineering college students.
+
+Q: Tell me about Sports Day.
+Answer: ARTSEC Annual Sports Day is held every January with inter-departmental competitions in athletics, cricket, football, basketball, kabaddi, and indoor games. Championship trophies are awarded to top departments.
+
+Q: Does ARTSEC have NSS?
+Answer: Yes. NSS (National Service Scheme) Unit at ARTSEC is very active with 500+ volunteers. Activities include blood donation camps, tree plantation, village adoption programmes, and literacy drives.
+
+Q: Is NCC available at ARTSEC?
+Answer: Yes. Army NCC Unit (Junior Division) is available at ARTSEC. NCC cadets receive leadership training, discipline, and certificates recognised by Central Government for job benefits.
+
+Q: Is there an IEEE Student Branch?
+Answer: Yes. ARTSEC has an active IEEE Student Branch with regular technical workshops, hackathons, guest lectures, and paper publishing opportunities for students.
+
+Q: What is ARTSEC's anti-ragging policy?
+Answer: ARTSEC has zero tolerance for ragging. An Anti-Ragging Committee is active as per UGC and AICTE norms. Ragging helpline: 044-27452260. Online complaint: antiragging@artsec.ac.in.
+
+Q: How can a student raise a grievance?
+Answer: Students can raise grievances through the ARTSEC Grievance Redressal Cell via the student portal, email (grievance@artsec.ac.in), or by dropping a written complaint in the Grievance Box outside the Principal's Office.
+
+Q: Is there a Student Council?
+Answer: Yes. ARTSEC has a democratically elected Student Council representing all departments. The council organises student events, liaises with management, and represents students in institutional committees.
+
+Q: Is psychological counselling available?
+Answer: Yes. ARTSEC has a qualified professional counsellor available every Tuesday and Thursday (10 AM â€“ 4 PM) for confidential sessions. Contact: counselling@artsec.ac.in.
+
+RESEARCH
+Q: Does ARTSEC have research centres?
+Answer: Yes. ARTSEC has 6 Anna University approved Research Centres in CSE, ECE, Mechanical, Civil, Mathematics, and Management. Faculty and external research scholars are enrolled.
+
+Q: Has ARTSEC received funded research projects?
+Answer: Yes. ARTSEC faculty have received funded projects from DST, SERB, AICTE-RPS, and industry sponsors. Total funded research value exceeds â‚¹3 Crores in the last 5 years.
+
+Q: How many research publications does ARTSEC have?
+Answer: ARTSEC faculty have published 500+ research papers in Scopus/SCI-indexed international journals and IEEE/Springer conference proceedings over the last 5 years.
+
+Q: Does ARTSEC have patents?
+Answer: Yes. ARTSEC has filed 45+ patents (Indian and International), of which 18 have been granted. The Intellectual Property Cell supports faculty and students in patent filing.
+
+Q: Can UG students participate in research?
+Answer: Yes. ARTSEC encourages UG students to participate in research through mini-projects, final-year projects with faculty research groups, and by presenting papers at national/international conferences.
+
+EXAMS
+Q: How is internal assessment done?
+Answer: Two Internal Assessment Tests (IAT-1 and IAT-2) are conducted per subject per semester. Average of two tests + assignment marks = 20 marks internal component.
+
+Q: Is there a model exam?
+Answer: Yes. A   
+ under its autonomous status. Degrees are still awarded by Anna University.
+
+Q: What are lab timings?
+Answer: Labs are generally scheduled within class hours (9:00 AM â€“ 5:00 PM). Additional lab access is available from 5:00 PM â€“ 7:00 PM for project work.
+
+Q: When does the final year project start?
+Answer: Final-year project (single semester or full-year depending on department) begins in the 7th semester. Students are encouraged to pursue live industry projects.
+
+Q: Does ARTSEC offer value-added courses?
+Answer: Yes. ARTSEC offers industry-certified value-added courses in Python, Java, AWS, Full Stack Development, MATLAB, AutoCAD, Tally, and English Communication â€” most of which are free for enrolled students.
+
+Q: Does ARTSEC support NPTEL courses?
+Answer: Yes. ARTSEC is an NPTEL Local Chapter. Students can enrol in NPTEL MOOCs and earn university-recognised credits. ARTSEC has a dedicated NPTEL study room.
+
+INFRASTRUCTURE
+Q: What are the classroom facilities?
+Answer: ARTSEC has 100+ fully air-conditioned smart classrooms equipped with projectors, interactive whiteboards, and PA systems for effective delivery of all subjects.
+
+Q: How many labs are there?
+Answer: ARTSEC has 55+ advanced laboratories across all departments, equipped with industry-standard tools, software, and instruments.
+
+Q: Tell me about the ARTSEC library.
+Answer: The Central Library houses 90,000+ books, 250+ national and international journals, e-library access (IEEE Xplore, Springer, NPTEL, J-GATE), and a quiet digital reading hall with 80 workstations.
+
+Q: What are the library timings?
+Answer: Library is open Monday to Saturday: 8:00 AM â€“ 8:00 PM. Sunday: 10:00 AM â€“ 4:00 PM. 24-hour digital e-library access is available via the student portal.
+
+Q: Is Wi-Fi available throughout the campus?
+Answer: Yes. The ARTSEC campus has a 500 Mbps backbone Wi-Fi network covering classrooms, labs, library, canteen, hostel, and all outdoor common areas â€” accessible free of charge to all students and faculty.
+
+Q: Tell me about the auditorium.
+Answer: ARTSEC has two auditoriums: Main Auditorium (900 seats, fully air-conditioned) and Mini Auditorium (400 seats). Both are equipped with high-end AV systems, used for seminars, cultural events, and convocations.
+
+Q: Is there a language lab?
+Answer: Yes. The ARTSEC Language Lab has 60 networked workstations with advanced language learning software for improving English communication, listening, and pronunciation skills.
+
+Q: What are the Centres of Excellence?
+Answer: ARTSEC has 5 Centres of Excellence: AI & Machine Learning (with NVIDIA partnership), IoT & Embedded Systems, Cloud & DevOps (AWS Academy), VLSI Design Lab, and Green Energy Research Centre.
+
+Q: Tell me about the canteen.
+Answer: The ARTSEC Food Court has multiple counters serving South Indian, North Indian, Chinese, and snack options. Separate vegetarian and non-vegetarian sections are available. Hygienic, FSSAI-approved, and affordable.
+
+Q: Is there a medical facility on campus?
+Answer: Yes. The ARTSEC Health Centre is open 24/7, staffed by a qualified nurse. A visiting MBBS doctor conducts daily clinics. Emergency ambulance service is available. Tie-up with a nearby multispecialty hospital for referrals.
+
+Q: Is there an ATM on campus?
+Answer: Yes. SBI ATM is available within the campus premises near the administrative block, accessible from 7:00 AM to 10:00 PM.
+
+Q: Is a stationery/book shop available?
+Answer: Yes. The ARTSEC Campus Store near the library sells stationery, textbooks, lab manuals, printing/photocopying services, and branded ARTSEC merchandise.
+
+Q: What sports facilities are available?
+Answer: ARTSEC has: Cricket ground with practice nets, football field, basketball courts (2), volleyball courts (2), badminton courts (indoor â€“ 4), table tennis room, chess hall, kabaddi court, and a fully equipped gymnasium (500 sq.m).
+
+Q: Is ARTSEC an eco-friendly campus?
+Answer: Yes. ARTSEC is an ISO 14001-certified Green Campus with solar power panels (500 kW), rainwater harvesting pits, herbal garden, zero-waste plastic policy, and EV charg   . Arunachalam, Ph.D (Computer Networks), M.Tech â€“ Head of Department, IT.
+
+Q: Who is the HoD of AIDS?
+Answer: Dr. P. Kavitha, Ph.D (AI/ML), M.Tech â€“ Head of Department, Artificial Intelligence & Data Science.
+
+Q: Who is the HoD of MBA?
+Answer: Dr. R. Murugesan, Ph.D (Management Studies), MBA â€“ Head of Department, MBA.
+
+Q: Who is the HoD of MCA?
+Answer: Dr. V. Selvarani, Ph.D (Computer Science), MCA, M.Phil â€“ Head of Department, MCA.
+
+Q: Who is the HoD of Mathematics?
+Answer: Dr. C. Thirunavukkarasu, Ph.D (Applied Mathematics), M.Sc â€“ Head of Department, Mathematics.
+
+Q: Does ARTSEC have a mentoring system?
+Answer: Yes. Every student is assigned a faculty mentor who guides them academically, personally, and professionally. Each mentor handles a group of 15â€“20 students throughout the 4-year programme.
+
+PLACEMENT
+Q: How is ARTSEC's placement record?
+Answer: ARTSEC consistently achieves 85%+ placement of eligible students. Over 120 companies visit campus annually for recruitment drives.
+
+Q: Who are the top recruiters at ARTSEC?
+Answer: Top recruiters include: TCS, Infosys, Wipro, Cognizant, HCL, Capgemini, Accenture, L&T, Zoho, Hexaware, Amazon, Flipkart, and several core engineering companies.
+
+Q: What is the highest salary package offered?
+Answer: The highest package offered in the last recruitment cycle was â‚¹18 LPA (Lakhs Per Annum) from a product-based company for CSE/AIDS graduates.
+
+Q: What is the average package?
+Answer: The average salary package across all departments is â‚¹4.2 LPA. CSE and AIDS graduates average â‚¹5.8 LPA.
+
+Q: Does ARTSEC provide placement training?
+Answer: Yes. The Training & Placement Cell runs year-round programmes including aptitude training, mock interviews, group discussions, coding contests, and soft skills development from the 2nd year onwards.
+
+Q: How is the ARTSEC Placement Cell structured?
+Answer: The Placement Cell is headed by a dedicated Placement Officer supported by department-level placement coordinators. A separate Training Wing handles skill development and industry readiness.
+
+Q: Does ARTSEC help with internships?
+Answer: Yes. ARTSEC coordinates summer and winter internships with partner companies. Students are encouraged to complete at least one industry internship during their programme.
+
+Q: Does ARTSEC support students for higher studies abroad?
+Answer: Yes. ARTSEC has a dedicated GRE/GATE/IELTS coaching cell. Faculty mentors guide students for applications to top universities in the USA, UK, Canada, Germany, and Australia.
+
+Q: Is GATE coaching provided?
+Answer: Yes. ARTSEC offers free in-campus GATE coaching for final-year and pre-final year students in all engineering disciplines conducted by experienced faculty.
+
+ACADEMIC
+Q: Does ARTSEC follow semester system?
+Answer: Yes. ARTSEC follows the semester pattern â€” two semesters per year (Odd Semester: Julyâ€“November, Even Semester: Januaryâ€“May), as mandated by Anna University.
+
+Q: What is the exam pattern at ARTSEC?
+Answer: Internal assessments (2 tests + assignments = 20 marks) + Anna University End Semester Exam (80 marks) = 100 marks per subject. Practical subjects have separate internal and university components.
+
+Q: What is the attendance requirement?
+Answer: A minimum of 75% attendance is mandatory for each subject as per Anna University regulations. Students below 75% may not be eligible to appear in university exams.
+
+Q: When are exam results announced?
+Answer: Anna University results are typically announced 45â€“60 days after the end-semester examinations. Results are available at coe1.annauniv.edu.
+
+Q: What happens if a student fails (gets arrear)?
+Answer: Students can reappear in arrear exams conducted every semester. ARTSEC also offers additional tutorials and mentoring sessions for students with arrears.
+
+Q: Is the academic calendar available?
+Answer: Yes. The academic calendar is published on the ARTSEC website (www.artsec.ac.in) at the beginning of each academic year.
+
+Q: Since ARTSEC is autonomous, who conducts exams?
+Answer: ARTSEC conducts its own internal and end-semester examinations   te (if from outside TN), Passport-size photos (6), Aadhaar Card, Income Certificate (for scholarships).
+
+Q: When does admission start?
+Answer: TNEA registration opens in April every year. Counselling occurs in Juneâ€“July. Classes commence in August. PG admissions run in Juneâ€“July after TANCET results (March).
+
+Q: Can students from outside Tamil Nadu apply?
+Answer: Yes. Students from other states can apply under Management Quota. TNEA is also open to candidates who studied in Tamil Nadu for at least 5 years.
+
+Q: Can I change my branch after joining?
+Answer: Branch change is not permitted under TNEA counselling rules. However, Management Quota students may apply for branch transfer within the first semester based on availability and marks, subject to Principal's approval.
+
+Q: Can I visit the college before admission?
+Answer: Yes. Campus tours and counselling sessions are available on all working days. Contact the Admissions Office to schedule a visit: 044-27452201.
+
+SCHOLARSHIP
+Q: What scholarships are available at ARTSEC?
+Answer: ARTSEC facilitates various Central Government, Tamil Nadu State Government, and institution-level scholarships for eligible students.
+
+Q: What scholarship is available for SC/ST students?
+Answer: Tamil Nadu Government SC/ST Scholarship provides full tuition fee exemption plus a monthly maintenance allowance for SC/ST students who pass every semester.
+
+Q: What scholarship is available for BC/MBC students?
+Answer: Tamil Nadu Government BC/MBC Scholarship provides fee assistance for students with family income below â‚¹2.5 Lakhs. Apply via SDAT online portal.
+
+Q: What is Post Matric Scholarship?
+Answer: Post Matric Scholarship by the Central Government covers tuition fee and maintenance allowance for SC, ST, OBC, EBC, and Minority students. Apply via the National Scholarship Portal (NSP).
+
+Q: Does ARTSEC offer merit scholarships?
+Answer: Yes. Top 3 rank holders in each department each year receive ARTSEC Merit Scholarship ranging from â‚¹10,000 to â‚¹25,000 per annum.
+
+Q: Is there a sports scholarship?
+Answer: Yes. Students who have represented at State or National level sports receive a full tuition fee waiver under ARTSEC's Sports Excellence Scholarship.
+
+Q: Is there a management scholarship for economically weak students?
+Answer: Yes. ARTSEC offers up to 50% tuition fee waiver for economically backward meritorious students under the Management Scholarship scheme. Apply with income certificate.
+
+Q: Is there a minority scholarship?
+Answer: Yes. The Central Government Minority Scholarship is available for students from Muslim, Christian, Sikh, Buddhist, Jain, and Zoroastrian communities via the NSP portal.
+
+Q: How to apply for scholarships?
+Answer: Visit the National Scholarship Portal (scholarships.gov.in) for central scholarships. For state scholarships, apply via tnscholarships.gov.in. For ARTSEC institutional scholarships, apply directly at the scholarships cell.
+
+FACULTY
+Q: How many faculty members does ARTSEC have?
+Answer: ARTSEC has 194 teaching staff: 28 Professors, 54 Associate Professors, and 112 Assistant Professors. 86 faculty members (45%) hold Ph.D degrees. 48 faculty are pursuing Ph.D.
+
+Q: How many faculty have Ph.D?
+Answer: 86 out of 194 teaching staff hold Ph.D degrees (approximately 45%). ARTSEC actively encourages faculty research through sponsored Ph.D and FDP programmes.
+
+Q: Who is the HoD of CSE?
+Answer: Dr. A. Priya Dharshini, Ph.D (CSE), M.E â€“ Head of Department, CSE, with 18 years of teaching and research experience.
+
+Q: Who is the HoD of ECE?
+Answer: Dr. M. Senthilkumar, Ph.D (VLSI), M.E â€“ Head of Department, ECE, with 20 years of experience.
+
+Q: Who is the HoD of EEE?
+Answer: Dr. T. Gnanasekaran, Ph.D (Power Systems), M.E â€“ Head of Department, EEE.
+
+Q: Who is the HoD of Mechanical?
+Answer: Dr. K. Balakrishnan, Ph.D (Thermal Engineering), M.E â€“ Head of Department, Mechanical Engineering.
+
+Q: Who is the HoD of Civil?
+Answer: Dr. S. Rajalakshmi, Ph.D (Structural Engineering), M.E â€“ Head of Department, Civil Engineering.
+
+Q: Who is the HoD of IT?
+Answer: Dr. N   
+.
+
+Q: How to apply for hostel?
+Answer: Hostel application can be submitted through the ARTSEC student portal or by directly contacting the Hostel Office at the time of admission. Allotment is on a first-come-first-served basis.
+
+TRANSPORT
+Q: Does ARTSEC provide transport?
+Answer: Yes. ARTSEC operates a fleet of 30 GPS-enabled buses covering major routes across Chennai, Kanchipuram, Villupuram, and surrounding districts.
+
+Q: What are the bus routes available?
+Answer: Routes cover: Tambaram, Chrompet, Guindy, Kelambakkam, Kanchipuram, Chengalpattu, Madurantakam, Villupuram, Vellore, and Pondicherry. Contact transport@artsec.ac.in for the complete route list.
+
+Q: What is the bus fee from Tambaram?
+Answer: Annual bus fee from Tambaram: â‚¹12,000.
+
+Q: What is the bus fee from Chrompet?
+Answer: Annual bus fee from Chrompet: â‚¹12,500.
+
+Q: What is the bus fee from Kanchipuram?
+Answer: Annual bus fee from Kanchipuram: â‚¹14,000.
+
+Q: What is the bus fee from Chengalpattu?
+Answer: Annual bus fee from Chengalpattu Town: â‚¹8,000 (nearest route).
+
+Q: What is the bus fee from Guindy?
+Answer: Annual bus fee from Guindy/Ashok Nagar: â‚¹14,500.
+
+Q: What is the bus fee from Villupuram?
+Answer: Annual bus fee from Villupuram: â‚¹18,000.
+
+Q: What is the bus fee from Pondicherry?
+Answer: Annual bus fee from Pondicherry: â‚¹22,000.
+
+Q: Is monthly bus fee payment available?
+Answer: Yes. Monthly payment option is available with a 5% surcharge on the annual fee divided by 10 months.
+
+Q: Are ARTSEC buses GPS tracked?
+Answer: Yes. All 30 ARTSEC buses are equipped with GPS tracking, and live bus location is available on the ARTSEC mobile app for students and parents.
+
+Q: Are ARTSEC buses safe?
+Answer: Yes. Buses are maintained regularly, driven by licensed drivers, and supervised by staff attendants on each route. All buses are insured.
+
+Q: Can a new bus route be requested?
+Answer: Yes. Students can raise a request for new routes or pick-up points through the Transport Office if there is a demand from at least 15 students on that route.
+
+ADMISSION
+Q: How to get admission to B.E/B.Tech at ARTSEC?
+Answer: UG admission is through TNEA (Tamil Nadu Engineering Admissions) conducted by Anna University. Apply at tneaonline.org. Admission is purely based on 10+2 marks. No entrance exam required.
+
+Q: Explain the TNEA process.
+Answer: TNEA is conducted annually by Anna University. Students register online, enter their 10+2 marks, and participate in web-based counselling. Seat allotment is based on merit, category, and preference. ARTSEC participates in TNEA for government and aided quota seats.
+
+Q: Is management quota available at ARTSEC?
+Answer: Yes. Management Quota seats (~35% of intake) are available. Apply directly to the ARTSEC Admissions Office with 10+2 marksheet and Transfer Certificate.
+
+Q: Is there NRI/Foreign National quota?
+Answer: Yes. NRI quota seats are available. Contact admissions@artsec.ac.in for application procedure and fee structure.
+
+Q: What is the eligibility for UG admission?
+Answer: 10+2 (HSC or equivalent) with Physics, Chemistry, and Mathematics/Computer Science as compulsory subjects. Minimum 45% aggregate (40% for reserved categories). Must have passed all three subjects.
+
+Q: Is lateral entry admission available?
+Answer: Yes. Lateral entry to 2nd year B.E/B.Tech is available for diploma holders (3-year polytechnic) through TANCA (Tamil Nadu Combined Counselling for Admissions).
+
+Q: How to apply for M.E admission?
+Answer: M.E admission is through TANCET (Tamil Nadu Common Entrance Test) score, followed by Anna University counselling. Minimum 55% in relevant B.E/B.Tech.
+
+Q: How to apply for MBA?
+Answer: MBA admission requires TANCET/CAT/MAT score. Apply through Anna University PG counselling. Minimum 50% in any UG degree.
+
+Q: How to apply for MCA?
+Answer: MCA admission requires TANCET MCA score. Minimum 50% in any UG degree with Mathematics as a subject.
+
+Q: What documents are needed for admission?
+Answer: Required: 10th Marksheet, 12th Marksheet, Transfer Certificate, Community Certificate (if applicable), Nativity Certifica             *         	   
+            
+   	            #   "   !                               gU‚O3d12cf38d-1499-4107-ad02-30dcb1ad9158Hi there! ðŸ‘‹ I'm the ARTSEC College assistant. How can I help you today? You can ask me about courses, fees, admission, hostel, placements, or contact details.assistant2026-03-13 13:20:35BU3b2b1b8e2-25fa-4fb8-a302-e7cf1554a65bhiuser2026-03-13 13:20:35†AUŒ37d1f428b-5bff-45e4-8286-5be5a94b6b76Contact Information:
+
+â€¢ Main Office: 044-27452200 | Admissions: 044-27452201 | Toll Free: 1800-XXX-1234
+â€¢ admissions@artsec.ac.in | info@artsec.ac.in | principal@artsec.ac.in
+â€¢ www.artsec.ac.in
+â€¢ ARTSEC College of Engineering & Technology, NH-45, Kalavakkam Post, Chengalpattu â€“ 603 001, Chengalpattu District, Tamil Nadu, India.
+â€¢ ARTSEC is located on NH-45 (Chennaiâ€“Trichy National Highway) at Kalavakkam, near the Madurantakam toll plaza.
+â€¢ Phone: 044-27452201 | Email: admissions@artsec.ac.in | Walk-in during office hours
+â€¢ Phone: 044-27452220 | Email: placements@artsec.ac.in
+â€¢ Phone: 044-27452230 | Email: finance@artsec.ac.in
+â€¢ Phone: 044-27452235 | Email: library@artsec.ac.in
+â€¢ Phone: 044-27452225 | Email: transport@artsec.ac.inassistant2026-03-13 13:19:55OU+31840dcb3-75e3-4436-b9c0-6a2b660a3506contact detailsuser2026-03-13 13:19:53XU‚13d7f6aadd-59d8-43e2-98cb-b9a02f8bc862Placement:
+
+â€¢ ARTSEC consistently achieves 85%+ placement of eligible students. Over 120 companies visit campus annually for recruitment drives.assistant2026-03-13 13:19:53PU-37a4d5f2e-8aac-4fd2-8f4f-d343f7dc2718placement recorduser2026-03-13 13:19:53‚*UƒU3049c565c-d89b-4b0b-8821-ecb438b49200Hostel:
+
+â€¢ Boys Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹28,000 + Mess â‚¹42,000 = Total â‚¹70,000 per year.
+â€¢ Boys Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹18,000 + Mess â‚¹42,000 = Total â‚¹60,000 per year.assistant2026-03-13 13:19:53S
+U33fd2b9a2e-15fa-44c2-a0a4-7ca926771350hostel fee for boysuser2026-03-13 13:19:53ƒU…134ec2b167-4127-4f12-8afa-32bc2c6291ecCourses:
+
+â€¢ B.E Computer Science & Engineering (CSE) is a 4-year programme with 120 intake. It covers programming, data structures, algorithms, AI, cloud computing, and software engineering. Eligibility: 10+2 with Maths, Physics, Chemistry/CS.
+â€¢ B.E CSE annual fee: Tuition â‚¹55,000 + Special Fee â‚¹8,500 = Total â‚¹63,500 per year.assistant2026-03-13 13:19:53KU#331b9ff21-4c79-469b-9bc9-3c5d2f934468fee for cseuser2026-03-13 13:19:53‚=
+Uƒ{3262db054-f99f-4558-af40-f5c0e4a04d90General:
+
+â€¢ ARTSEC is a fully co-educational institution welcoming students from all backgrounds.
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.assistant2026-03-13 13:19:53O	U+3e36e4ddd-e46f-4c02-bda1-7b42cebb288dcourses offereduser2026-03-13 13:19:530Ua3ad514762-4f54-4e42-8638-b49c99099e61I'm a chatbot assistant for ARTSEC College of Engineering & Technology. Ask me anything about the college!assistant2026-03-13 13:19:53LU%33a0f2cb9-e49b-498b-aa6e-9554c59d1bf1what are youuser2026-03-13 13:19:53lU‚Y395400668-cc99-4d32-aee8-1a660d682c37I'm the ARTSEC College virtual assistant! ðŸ¤– I can answer your questions about courses, fees, admissions, hostel, placements, and more. What would you like to know?assistant2026-03-13 13:19:52KU#32f1962c1-a29b-4183-872e-fdbe07584398who are youuser2026-03-13 13:19:52lU‚Y367a22e5a-6109-4afd-9e8d-2a8b5d93390eI'm the ARTSEC College virtual assistant! ðŸ¤– I can answer your questions about courses, fees, admissions, hostel, placements, and more. What would you like to know?assistant2026-03-13 13:19:52LU%38954ddea-4c00-486b-b430-9f004d77983dwho are you?user2026-03-13 13:19:52gU‚O334b0d931-82a8-4abc-8991-584cead0292aHi there! ðŸ‘‹ I'm the ARTSEC College assistant. How can I help you today? You can ask me about courses, fees, admission, hostel, placements, or contact details.assistant2026-03-13 13:19:45BU33f7b2a67-63fd-4757-ad79-344dcdd6c1f2hiuser2026-03-13 13:19:45
+   Û ¨û¬¼[
+c	üŒ14Û                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             WU;36b5a6497-bbac-43a1-80b7-27a120b7ee17tell me more about thisuser2026-03-15 15:05:52z
+U‚u347b2926c-6d5d-4176-8c5e-af32fa280a5dCourses Offered at Our College:
+
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.assistant2026-03-15 15:05:51Y	U?38384b425-0a46-4c9a-875c-2a1f0dcd0d12What courses are offered?user2026-03-15 15:05:51ŠmU”[34942d602-df56-4708-a3ef-ed169a154061College Information:
+
+â€¢ Dr. K. Vijayalakshmi, Ph.D (Mathematics) â€“ Controller of Examinations.
+â€¢ The Internal Quality Assurance Cell (IQAC) is headed by Dr. P. Annamalai. It monitors academic quality, institutional development, and NAAC activities.
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.
+â€¢ NRI quota seats are available. Contact admissions@artsec.ac.in for application procedure and fee structure.
+â€¢ 10+2 (HSC or equivalent) with Physics, Chemistry, and Mathematics/Computer Science as compulsory subjects. Minimum 45% aggregate (40% for reserved categories). Must have passed all three subjects.
+â€¢ All courses at ARTSEC are excellent! However, CSE, AIDS, and ECE have the highest demand and placement rates. The best course ultimately depends on your interests and career goals.
+â€¢ The medium of instruction is English for all programs, in accordance with Anna University norms.
+â€¢ ARTSEC is active on Instagram (@artsec_official), LinkedIn (ARTSEC College), YouTube (ARTSEC TV), and Facebook (ARTSEC Engineering).
+â€¢ Monday to Saturday: 9:00 AM â€“ 5:00 PM. Office is closed on Sundays and public holidays.
+â€¢ Phone: 044-27452201 | Email: admissions@artsec.ac.in | Walk-in during office hoursassistant2026-03-15 15:05:50eUW3c286d6f5-f7f2-414f-a27b-ebc5bc5b01b6What are the info do you have so far?user2026-03-15 15:05:49uU‚k31fdc75fb-6a79-4788-8697-17f2a60d840bI don't have specific information about that in the college documents. Please contact the college administration directly or upload relevant documents through the admin panel.assistant2026-03-15 15:05:19_UK37421663f-b95b-4607-96f4-bd53f7f40524when the sem was going to startuser2026-03-15 15:05:18mU‚[368595347-f75a-424e-9e7b-8553b67fb661Examination Details:
+
+â€¢ Anna University results are typically announced 45â€“60 days after the end-semester examinations. Results are available at coe1.annauniv.edu.assistant2026-03-15 15:05:03MU'3f07292e0-957a-4654-84ee-a439422522beexam scheduleuser2026-03-15 15:05:02…*U‰U3129add03-620c-4dfb-a805-8bf5435119c3Hostel Facilities:
+
+â€¢ Boys Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹28,000 + Mess â‚¹42,000 = Total â‚¹70,000 per year.
+â€¢ Boys Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹18,000 + Mess â‚¹42,000 = Total â‚¹60,000 per year.
+â€¢ Girls Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹30,000 + Mess â‚¹42,000 = Total â‚¹72,000 per year.
+â€¢ Girls Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹20,000 + Mess â‚¹42,000 = Total â‚¹62,000 per year.
+â€¢ High-speed Wi-Fi (100 Mbps dedicated) is available throughout all hostel blocks â€” in rooms, common areas, and reading halls â€” accessible 24/7.assistant2026-03-15 15:04:53VU930a0838e8-8a1f-4c62-94c7-37fb7bb495caðŸ  Hostel Facilitiesuser2026-03-15 15:04:52
+    v ËÙn¯ è v                                                                                              pUm3230bcc8b-899c-42d0-bba2-39db813f32f5What are the fee details for different programs?user2026-03-15 16:24:18‰DU’	33fc03b9a-d80b-4eed-9939-0a41782022f1Extracurricular Activities and Student Life:
+
+â€¢ ARTSEC College offers a vibrant range of extracurricular activities to support holistic student development. Technical clubs include the IEEE Student Branch, ACM Chapter, CSI Chapter, Robotics and Automation Club, and Competitive Coding Club. Cultural and arts clubs cover Classical Bharatanatyam, Western and Folk Dance (Karagattam, Kummi), Carnatic and Western Music, Drama and Theatre (Tamil and English), Fine Arts, and Photography. Literary clubs include the Debate and Public Speaking Forum, Tamil Literary Circle, English Literary Circle, and Creative Writing Club. Social service organizations include NSS (National Service Scheme â€” 200+ volunteers), NCC (Army, Naval, and Air wings), Rotaract Club, ARTSEC Green Club, and Youth Red Cross Unit. Annual flagship events include TECHNOVISION (Annual Technical Symposium â€” November) and UTSAVAM (Annual Cultural Fest â€” February), plus an Annual Sports Meet in January. Sports facilities include cricket, football, basketball, volleyball, kabaddi, kho-kho, indoor badminton, table tennis, chess, carrom, yoga, and a fully equipped gymnasium.assistant2026-03-15 15:51:43lUe336bfbe26-bfdf-48d0-b0f4-4b580cb05579What extracurricular activities are offered?user2026-03-15 15:51:42‚NU„33f81e849-1849-446d-989e-3dc1103f1f57Hostel Facilities:
+
+â€¢ High-speed Wi-Fi (100 Mbps dedicated) is available throughout all hostel blocks â€” in rooms, common areas, and reading halls â€” accessible 24/7.
+â€¢ ARTSEC has separate, fully supervised hostel blocks for boys and girls within the campus.assistant2026-03-15 15:51:37iU_3636ac42a-eae0-4cda-a295-3a5d1c9f116cWhat are the hostel facilities available?user2026-03-15 15:51:35‡oUŽ_35d8964c4-44ec-4a2a-9c68-1cb4bd43d760College Information:
+
+â€¢ ARTSEC College of Engineering & Technology (ARTSEC).
+â€¢ ARTSEC stands for Applied Research & Technology Sciences Engineering College.
+â€¢ ARTSEC was established in the year 2001 by the ARTSEC Educational & Charitable Trust.
+â€¢ ARTSEC is affiliated to Anna University, Chennai â€” one of India's top-ranked technical universities.
+â€¢ ARTSEC is approved by the All India Council for Technical Education (AICTE), New Delhi.
+â€¢ ARTSEC is accredited by NAAC with Grade 'A'. Key departments hold NBA accreditation. The college is also an ISO 9001:2015 certified institution.
+â€¢ ARTSEC has been ranked among the Top 50 Engineering Colleges in Tamil Nadu by various education rating bodies.
+â€¢ ARTSEC is a private aided engineering college under Anna University.
+â€¢ The medium of instruction at ARTSEC is English for all programmes.
+â€¢ ARTSEC has approximately 4,800 students across UG, PG, and Ph.D programmes.assistant2026-03-15 15:06:27AU366b04a58-f224-4bfe-b0d7-3c84768d6c6b.user2026-03-15 15:06:26‡oUŽ_37a1d3011-673d-453d-b27a-d8135cd3e76fCollege Information:
+
+â€¢ ARTSEC College of Engineering & Technology (ARTSEC).
+â€¢ ARTSEC stands for Applied Research & Technology Sciences Engineering College.
+â€¢ ARTSEC was established in the year 2001 by the ARTSEC Educational & Charitable Trust.
+â€¢ ARTSEC is affiliated to Anna University, Chennai â€” one of India's top-ranked technical universities.
+â€¢ ARTSEC is approved by the All India Council for Technical Education (AICTE), New Delhi.
+â€¢ ARTSEC is accredited by NAAC with Grade 'A'. Key departments hold NBA accreditation. The college is also an ISO 9001:2015 certified institution.
+â€¢ ARTSEC has been ranked among the Top 50 Engineering Colleges in Tamil Nadu by various education rating bodies.
+â€¢ ARTSEC is a private aided engineering college under Anna University.
+â€¢ The medium of instruction at ARTSEC is English for all programmes.
+â€¢ ARTSEC has approximately 4,800 students across UG, PG, and Ph.D programmes.assistant2026-03-15 15:06:20    of completing the course).
+
+Q: What is the library deposit?
+Answer: Library Deposit: â‚¹1,000 (refundable upon return of library card at graduation).
+
+Q: What is the exam fee?
+Answer: Anna University exam fee per semester: â‚¹800 to â‚¹1,200 depending on the number of theory and practical subjects.
+
+Q: How can fees be paid?
+Answer: Fees can be paid via Demand Draft, NEFT/RTGS transfer, UPI, or online through the ARTSEC student portal at portal.artsec.ac.in.
+
+Q: Is fee payment in installments available?
+Answer: Yes. Fee can be paid in two installments per semester â€” first at the time of admission, second before the mid-semester examinations.
+
+Q: Is there fee exemption for SC/ST students?
+Answer: Yes. SC/ST students are eligible for full tuition fee exemption under Tamil Nadu Government norms, plus a maintenance allowance.
+
+Q: Is there fee concession for BC/MBC students?
+Answer: Yes. BC/MBC students with family income below â‚¹2.5 Lakhs per annum are eligible for partial or full tuition fee concession under Tamil Nadu Government scholarship.
+
+Q: Can students avail education loans?
+Answer: Yes. ARTSEC has tie-ups with SBI, Indian Bank, Canara Bank, and Union Bank for education loans. The college facilitates loan documentation. Contact: finance@artsec.ac.in.
+
+Q: Does the fee increase every year?
+Answer: Fees are fixed by the Tamil Nadu Government Fee Fixation Committee and are revised periodically. Fee increases, if any, are notified well in advance.
+
+HOSTEL
+Q: Is hostel available at ARTSEC?
+Answer: Yes. ARTSEC has separate, fully supervised hostel blocks for boys and girls within the campus.
+
+Q: What is the hostel capacity?
+Answer: Boys Hostel: 600 students. Girls Hostel: 550 students. Total: 1,150 students can be accommodated.
+
+Q: What is the hostel fee for boys (AC)?
+Answer: Boys Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹28,000 + Mess â‚¹42,000 = Total â‚¹70,000 per year.
+
+Q: What is the hostel fee for boys (Non-AC)?
+Answer: Boys Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹18,000 + Mess â‚¹42,000 = Total â‚¹60,000 per year.
+
+Q: What is the hostel fee for girls (AC)?
+Answer: Girls Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹30,000 + Mess â‚¹42,000 = Total â‚¹72,000 per year.
+
+Q: What is the hostel fee for girls (Non-AC)?
+Answer: Girls Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹20,000 + Mess â‚¹42,000 = Total â‚¹62,000 per year.
+
+Q: Is Wi-Fi available in the hostel?
+Answer: Yes. High-speed Wi-Fi (100 Mbps dedicated) is available throughout all hostel blocks â€” in rooms, common areas, and reading halls â€” accessible 24/7.
+
+Q: What food is available in the hostel mess?
+Answer: The ARTSEC mess provides three meals a day (breakfast, lunch, dinner) with both vegetarian and non-vegetarian options. The mess is FSSAI certified and follows strict hygiene standards.
+
+Q: Is the hostel secure?
+Answer: Yes. Hostels have 24/7 CCTV surveillance, biometric entry, security guards at all entry/exit points, and dedicated wardens and residential tutors on each floor.
+
+Q: Who manages the hostels?
+Answer: Each hostel block is managed by a resident Warden, Deputy Warden, and a team of Residential Tutors who are available round the clock.
+
+Q: Is there medical support in the hostel?
+Answer: Yes. The campus medical centre is available 24/7 with a nurse on duty. A visiting MBBS doctor conducts daily rounds. Emergency ambulance is available on call.
+
+Q: What amenities are provided in the hostel?
+Answer: Amenities include: furnished rooms (cot, table, chair, fan/AC), RO drinking water, hot water supply, gymnasium, laundry service, indoor games (carrom, chess, table tennis), reading room, TV lounge, and a dedicated prayer hall.
+
+Q: Can hostel students go home on weekends?
+Answer: Yes. Students can apply for weekend leave (Saturday evening to Sunday night) through the hostel warden after parental consent is registered with the hostel office.
+
+Q: Are mobile phones allowed in hostel?
+Answer: Mobile phones are permitted in hostels but restricted during study hours (9 PM â€“ 10 PM). Laptops are encouraged for academic purposes
+   
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ‚‚U'!!!7o/
+375223de1-1af9-4484-be82-60f075680a13admintest@test.com99658856342010-12-17MaletestingttestTamil Nadu996584Diploma (Polytechnic)testing20238.9B.E. Electrical and Electronics Engineering (EEE)ARTSEC56142320128completedapproved2026-03-16 10:15:53uU'!!!!'O/ 3dfef989c-fa9c-4d67-ba2e-d45a13fafc85hjgfvctest@test.com99685523212010-11-29FemalesijdfisyhbsjkdfnTamil Nadu669852B.E. / B.Techshf 20249.0M.E. Power Electronics and DrivesARTSEC86313721504completedsubmitted2026-03-15 14:52:11rU''!!!'Q' 33ac0aa4d-592f-4326-997f-4202496dc066test@test.comtest@test.com99837356542010-12-08MalesafdkmrgwefTamil Nadu996325B.E. / B.TechTest20205.6B.Tech Information Technology (IT)SIT8540201222completedsubmitted2026-03-15 14:37:02sU'!!!'c)%
+3d8685a81-dc03-4a1f-996b-9e85a9492028testtest@test.com99652312022010-12-01MaletesttestTamil Nadu603258B.E. / B.Techtest20219.0B.E. Computer Science and Engineering (CSE)SIT71688779192completedunder_review2026-03-15 10:48:46{U/!!!7W)
+38ae9e66b-d766-4f6a-8102-d36d79e6939atesttesting@gmail.com66332545472010-12-14MaletestingtestTamil Nadu098765Diploma (Polytechnic)testing2023123MCA (Master of Computer Applications)SIT69804868202completedapproved2026-03-15 10:17:033
+   4 †4Ø¯]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (U75223de1-1af9-4484-be82-60f075680a13(Udfef989c-fa9c-4d67-ba2e-d45a13fafc85(U3ac0aa4d-592f-4326-997f-4202496dc066(Ud8685a81-dc03-4a1f-996b-9e85a9492028'U	8ae9e66b-d766-4f6a-8102-d36d79e6939a
+    ¾                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       (-‚
+3google_sheet_urlhttps://docs.google.com/spreadsheets/d/e/2PACX-1vSmCscoqEIJNbbLHGtxdt2eBXhFP-VHM5PHTGGLlWH2s7p-thbZUTJy-N-UOYkRFg/pub?output=csv2026-03-16 12:10:50@/=3sheet_last_synced2026-03-16T10:22:51.326Z2026-03-16 10:22:51
+   Ö Öë                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          -google_sheet_url/	sheet_last_synced   versity is ARTSEC affiliated to?
+Answer: ARTSEC is affiliated to Anna University, Chennai â€” one of India's top-ranked technical universities.
+
+Q: Is ARTSEC approved by AICTE?
+Answer: Yes, ARTSEC is approved by the All India Council for Technical Education (AICTE), New Delhi.
+
+Q: What is ARTSEC's accreditation status?
+Answer: ARTSEC is accredited by NAAC with Grade 'A'. Key departments hold NBA accreditation. The college is also an ISO 9001:2015 certified institution.
+
+Q: Is ARTSEC a ranked institution?
+Answer: Yes. ARTSEC has been ranked among the Top 50 Engineering Colleges in Tamil Nadu by various education rating bodies.
+
+Q: What type of institution is ARTSEC?
+Answer: ARTSEC is a private aided engineering college under Anna University.
+
+Q: What is the medium of instruction?
+Answer: The medium of instruction at ARTSEC is English for all programmes.
+
+Q: What is the total student strength?
+Answer: ARTSEC has approximately 4,800 students across UG, PG, and Ph.D programmes.
+
+Q: How big is the ARTSEC campus?
+Answer: The ARTSEC campus is spread across 30 acres with fully developed infrastructure including hostels, sports grounds, labs, and green spaces.
+
+Q: What is the campus environment like?
+Answer: The campus offers a disciplined yet vibrant academic environment, blending classroom learning, industry exposure, sports, and cultural activities within a green, eco-friendly setting.
+
+Q: Is ARTSEC an autonomous college?
+Answer: Yes, ARTSEC has been granted Autonomous Status by Anna University, allowing it to design its own curriculum, conduct exams, and award degrees.
+
+Q: Is ARTSEC a co-educational institution?
+Answer: Yes, ARTSEC is a fully co-educational institution welcoming students from all backgrounds.
+
+LOCATION
+Q: What is the full address of ARTSEC?
+Answer: ARTSEC College of Engineering & Technology, NH-45, Kalavakkam Post, Chengalpattu â€“ 603 001, Chengalpattu District, Tamil Nadu, India.
+
+Q: What is the nearest landmark to ARTSEC?
+Answer: ARTSEC is located on NH-45 (Chennaiâ€“Trichy National Highway) at Kalavakkam, near the Madurantakam toll plaza.
+
+Q: How far is ARTSEC from Chennai?
+Answer: ARTSEC is approximately 45 km from Chennai Central Railway Station via NH-45.
+
+Q: How far is ARTSEC from Chennai Airport?
+Answer: ARTSEC is approximately 50 km from Chennai International Airport.
+
+Q: How far is ARTSEC from Chengalpattu town?
+Answer: ARTSEC is 8 km from Chengalpattu railway station and bus stand.
+
+Q: How far is ARTSEC from Kanchipuram?
+Answer: ARTSEC is approximately 32 km from Kanchipuram city.
+
+Q: How far is ARTSEC from Mahabalipuram?
+Answer: ARTSEC is approximately 30 km from the historic Mahabalipuram shore temple.
+
+Q: How far is ARTSEC from Pondicherry?
+Answer: ARTSEC is approximately 110 km from Pondicherry via NH-45.
+
+Q: How to reach ARTSEC by train?
+Answer: Take a train to Chengalpattu Railway Station (on Chennaiâ€“Trichy main line). From there, take a local bus or auto to the college (8 km). ARTSEC buses also pick up from Tambaram and Chrompet stations.
+
+Q: How to reach ARTSEC by bus?
+Answer: MTC and TNSTC buses ply on NH-45. Board any bus towards Chengalpattu from Tambaram and alight at Kalavakkam. ARTSEC also runs its own fleet of 30 buses on multiple routes.
+
+Q: How to reach ARTSEC by car?
+Answer: From Chennai, take NH-45 towards Chengalpattu. The college is clearly signposted at Kalavakkam. Ample free parking is available on campus.
+
+Q: Where can I find ARTSEC on Google Maps?
+Answer: Search 'ARTSEC College of Engineering Kalavakkam' on Google Maps for turn-by-turn navigation.
+
+CONTACT
+Q: What is the ARTSEC phone number?
+Answer: Main Office: 044-27452200 | Admissions: 044-27452201 | Toll Free: 1800-XXX-1234
+
+Q: What is the ARTSEC email?
+Answer: admissions@artsec.ac.in | info@artsec.ac.in | principal@artsec.ac.in
+
+Q: What is the ARTSEC official website?
+Answer: www.artsec.ac.in
+
+Q: Is ARTSEC on social media?
+Answer: Yes. ARTSEC is active on Instagram (@artsec_official), LinkedIn (ARTSEC College), YouTube (ARTSEC TV), and Facebook (ARTSEC Engineering).
+
+Q: What are the college office working hours?   
+Answer: Monday to Saturday: 9:00 AM â€“ 5:00 PM. Office is closed on Sundays and public holidays.
+
+Q: How to contact the Admissions Office?
+Answer: Phone: 044-27452201 | Email: admissions@artsec.ac.in | Walk-in during office hours
+
+Q: How to contact the Placement Cell?
+Answer: Phone: 044-27452220 | Email: placements@artsec.ac.in
+
+Q: How to contact the Finance/Fees Office?
+Answer: Phone: 044-27452230 | Email: finance@artsec.ac.in
+
+Q: How to contact the Library?
+Answer: Phone: 044-27452235 | Email: library@artsec.ac.in
+
+Q: How to contact the Transport Office?
+Answer: Phone: 044-27452225 | Email: transport@artsec.ac.in
+
+LEADERSHIP
+Q: Who is the Chairman of ARTSEC?
+Answer: Dr. A. Raghunathan, Ph.D (IIT Madras), Founder & Chairman of ARTSEC with 42 years in technical education.
+
+Q: Who is the Secretary?
+Answer: Shri. M. Karthik Rajan, MBA, LLB â€“ Secretary and Correspondent of ARTSEC.
+
+Q: Who is the Principal?
+Answer: Dr. S. Meenakshisundaram, Ph.D (CSE), M.E, with 32 years of academic experience.
+
+Q: Who is the Vice Principal?
+Answer: Dr. P. Annamalai, Ph.D (ECE) â€“ Vice Principal (Academic Affairs).
+
+Q: Who is the Dean of Student Affairs?
+Answer: Dr. R. Suresh Kumar, Ph.D (Mechanical Engineering) â€“ Dean, Student Affairs.
+
+Q: Who is the Controller of Examinations?
+Answer: Dr. K. Vijayalakshmi, Ph.D (Mathematics) â€“ Controller of Examinations.
+
+Q: Does ARTSEC have an IQAC?
+Answer: Yes. The Internal Quality Assurance Cell (IQAC) is headed by Dr. P. Annamalai. It monitors academic quality, institutional development, and NAAC activities.
+
+COURSES
+Q: What UG courses are offered at ARTSEC?
+Answer: ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.
+
+Q: Tell me about the B.E â€“ CSE programme.
+Answer: B.E Computer Science & Engineering (CSE) is a 4-year programme with 120 intake. It covers programming, data structures, algorithms, AI, cloud computing, and software engineering. Eligibility: 10+2 with Maths, Physics, Chemistry/CS.
+
+Q: Tell me about the B.E â€“ ECE programme.
+Answer: B.E Electronics & Communication Engineering (ECE) is a 4-year programme with 120 intake. Covers VLSI, embedded systems, communication systems, signal processing, and IoT. Eligibility: 10+2 with Maths, Physics, Chemistry.
+
+Q: Tell me about B.E â€“ EEE.
+Answer: B.E Electrical & Electronics Engineering (EEE) is a 4-year programme with 60 intake. Covers power systems, electric drives, renewable energy, control systems, and smart grids.
+
+Q: Tell me about B.E â€“ Mechanical.
+Answer: B.E Mechanical Engineering is a 4-year programme with 120 intake. Covers thermodynamics, fluid mechanics, manufacturing, CAD/CAM, robotics, and industrial engineering.
+
+Q: Tell me about B.E â€“ Civil.
+Answer: B.E Civil Engineering is a 4-year programme with 60 intake. Covers structural analysis, geotechnical engineering, surveying, construction management, and environmental engineering.
+
+Q: Tell me about B.Tech â€“ IT.
+Answer: B.Tech Information Technology is a 4-year programme with 60 intake. Focuses on networking, databases, web technologies, cybersecurity, and cloud infrastructure.
+
+Q: Tell me about B.Tech â€“ AIDS.
+Answer: B.Tech Artificial Intelligence & Data Science (AIDS) is a 4-year programme with 60 intake. Covers machine learning, deep learning, data analytics, natural language processing, and computer vision.
+
+Q: Tell me about B.Tech â€“ Cyber Security.
+Answer: B.Tech Cyber Security is a 4-year programme with 60 intake. Covers ethical hacking, network security, digital forensics, cryptography, and information security management.
+
+Q: What is the total UG intake at ARTSEC?
+Answer: Total UG intake: 660 seats across 8 programmes (CSE 120, ECE 120, EEE 60, Mech 120, Civil 60, IT 60, AIDS 60, Cyber Security 60).
+
+Q: What PG courses are available at ARTSEC?
+Answer: ARTSEC offers M.E (CSE, VLSI, Structural, AI), MBA, and MCA. All PG courses are 2-year programmes affiliated to Anna University.
+
+Q: Tell me about M.E â€“ CSE.
+Answer: M.E Computer Science & Engineering: 2-year progr
+   A &A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     b
+U/'!/}333f72ee6b-75bc-468b-8b25-17fb78af8308CTX-20260316-8308testtest@test.com9963254874Scholarship QuerytestingresolvedThe admission query has been resolved for the MCA degreesuratha2026-03-16 10:19:582026-03-16 10:21:06W
+U/'!/o3373720c47-2947-4685-bcde-8bbd99d2b08aCTX-20260315-B08Atesttest@test.cpm9965887452Scholarship QuerytestresolvedHe asked for mca query and his query got resolvedJoseph2026-03-15 14:00:342026-03-15 14:02:15
+   ¯ ¯Ø                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   (U3f72ee6b-75bc-468b-8b25-17fb78af8308'U	73720c47-2947-4685-bcde-8bbd99d2b08a
+   Õ ëÕ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         /CTX-20260316-8308/	CTX-20260315-B08A   amme with 18 intake. Covers advanced algorithms, distributed computing, AI/ML, big data, and research methodology. Eligibility: B.E/B.Tech CSE or IT with 55%.
+
+Q: Tell me about M.E â€“ VLSI Design.
+Answer: M.E VLSI Design: 2-year programme with 18 intake. Covers CMOS design, FPGA, embedded SoC, and chip design. Eligibility: B.E/B.Tech ECE or EEE with 55%.
+
+Q: Tell me about M.E â€“ Structural Engineering.
+Answer: M.E Structural Engineering: 2-year programme with 18 intake. Covers advanced structural analysis, earthquake engineering, finite element methods. Eligibility: B.E Civil with 55%.
+
+Q: Tell me about M.Tech â€“ Artificial Intelligence.
+Answer: M.Tech AI: 2-year programme with 18 intake. Covers advanced AI, reinforcement learning, computer vision, autonomous systems. Eligibility: B.E/B.Tech CSE/IT/AIDS with 55%.
+
+Q: Tell me about the MBA programme.
+Answer: MBA: 2-year programme with 60 intake across specialisations â€“ Finance, Marketing, HR, Operations, and Business Analytics. Eligibility: Any UG degree with 50% + TANCET/CAT/MAT.
+
+Q: Tell me about the MCA programme.
+Answer: MCA (Master of Computer Applications): 2-year programme with 30 intake. Covers advanced programming, software engineering, database management, and project work. Eligibility: Any UG with Maths, 50%.
+
+Q: Does ARTSEC offer Ph.D?
+Answer: Yes. ARTSEC offers Ph.D (Full Time & Part Time) in CSE, ECE, EEE, Mechanical, Civil, Mathematics, Physics, Chemistry, English, and Management. Admission via Anna University entrance test.
+
+Q: How long is a Ph.D at ARTSEC?
+Answer: Full-Time Ph.D: 3 to 5 years. Part-Time Ph.D: 5 to 7 years, requiring a minimum of 2 years of work experience.
+
+Q: Which PG course is best suited after B.E CSE?
+Answer: After B.E CSE, M.E CSE or M.Tech Artificial Intelligence are excellent choices for deep technical specialisation. MBA is ideal if you are interested in management roles. MCA is more suitable for applications-focused careers.
+
+Q: Which PG is best after B.E ECE?
+Answer: M.E VLSI Design is the top choice for ECE graduates interested in chip design. M.Tech AI is growing rapidly in industry relevance. MBA is also a strong option for those targeting management careers.
+
+Q: What are the MBA specialisations at ARTSEC?
+Answer: Finance, Marketing, Human Resource Management, Operations Management, and Business Analytics.
+
+FEES
+Q: What is the annual fee for B.E CSE?
+Answer: B.E CSE annual fee: Tuition â‚¹55,000 + Special Fee â‚¹8,500 = Total â‚¹63,500 per year.
+
+Q: What is the annual fee for B.E ECE?
+Answer: B.E ECE annual fee: Tuition â‚¹55,000 + Special Fee â‚¹8,500 = Total â‚¹63,500 per year.
+
+Q: What is the annual fee for B.E EEE?
+Answer: B.E EEE annual fee: Tuition â‚¹50,000 + Special Fee â‚¹8,000 = Total â‚¹58,000 per year.
+
+Q: What is the annual fee for B.E Mechanical?
+Answer: B.E Mechanical annual fee: Tuition â‚¹50,000 + Special Fee â‚¹8,000 = Total â‚¹58,000 per year.
+
+Q: What is the annual fee for B.E Civil?
+Answer: B.E Civil annual fee: Tuition â‚¹48,000 + Special Fee â‚¹7,500 = Total â‚¹55,500 per year.
+
+Q: What is the annual fee for B.Tech IT?
+Answer: B.Tech IT annual fee: Tuition â‚¹55,000 + Special Fee â‚¹8,500 = Total â‚¹63,500 per year.
+
+Q: What is the annual fee for B.Tech AIDS?
+Answer: B.Tech AIDS annual fee: Tuition â‚¹58,000 + Special Fee â‚¹9,000 = Total â‚¹67,000 per year.
+
+Q: What is the annual fee for B.Tech Cyber Security?
+Answer: B.Tech Cyber Security annual fee: Tuition â‚¹58,000 + Special Fee â‚¹9,000 = Total â‚¹67,000 per year.
+
+Q: What is the fee for M.E programmes?
+Answer: M.E (all streams) annual fee: Tuition â‚¹38,000 + Special Fee â‚¹6,000 = Total â‚¹44,000 per year.
+
+Q: What is the MBA fee?
+Answer: MBA annual fee: Tuition â‚¹45,000 + Special Fee â‚¹7,000 = Total â‚¹52,000 per year.
+
+Q: What is the MCA fee?
+Answer: MCA annual fee: Tuition â‚¹35,000 + Special Fee â‚¹5,500 = Total â‚¹40,500 per year.
+
+Q: What is the admission/registration fee?
+Answer: One-time Registration Fee: â‚¹2,500 (non-refundable).
+
+Q: What is the caution deposit?
+Answer: Caution Deposit: â‚¹5,000 (fully refundable at the time
+   ¢ ®SV
+ý«\å¢                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          AU3ccc2d899-a3f2-4743-bfb3-5139608aaf2b.user2026-03-15 15:06:19†tUŒi308099354-0e22-4097-982b-e94487840954Examination Details:
+
+â€¢ ARTSEC offers Ph.D (Full Time & Part Time) in CSE, ECE, EEE, Mechanical, Civil, Mathematics, Physics, Chemistry, English, and Management. Admission via Anna University entrance test.
+â€¢ M.E admission is through TANCET (Tamil Nadu Common Entrance Test) score, followed by Anna University counselling. Minimum 55% in relevant B.E/B.Tech.
+â€¢ M.E. / M.Tech ADMISSION:
+â€¢ Eligibility: B.E. or B.Tech in relevant discipline â€” minimum 50% aggregate (45% for SC/ST/SCA)
+â€¢ GATE score preferred; TANCET (Tamil Nadu Common Entrance Test) score also accepted
+â€¢ Application Period: March 1 to April 30
+â€¢ Classes Begin: August 1
+â€¢ M.E. and M.Tech postgraduate admission at ARTSEC College:
+â€¢ Entrance Exam: GATE score (preferred) OR TANCET (Tamil Nadu Common Entrance Test) score acceptedassistant2026-03-15 15:06:09MU'332f95ae3-ee22-4814-af51-bbcd668c01c7<h1>test</h1>user2026-03-15 15:06:08†OUŒ3fddd884b-5b8f-4dca-a7a7-acd089e90aecAbout the College:
+
+â€¢ The Internal Quality Assurance Cell (IQAC) is headed by Dr. P. Annamalai. It monitors academic quality, institutional development, and NAAC activities.
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.
+â€¢ Total UG intake: 660 seats across 8 programmes (CSE 120, ECE 120, EEE 60, Mech 120, Civil 60, IT 60, AIDS 60, Cyber Security 60).
+â€¢ ARTSEC offers M.E (CSE, VLSI, Structural, AI), MBA, and MCA. All PG courses are 2-year programmes affiliated to Anna University.
+â€¢ ARTSEC offers Ph.D (Full Time & Part Time) in CSE, ECE, EEE, Mechanical, Civil, Mathematics, Physics, Chemistry, English, and Management. Admission via Anna University entrance test.assistant2026-03-15 15:06:05WU;324aefdf6-c35d-4e7a-acf2-9d51de17147atell me more about thisuser2026-03-15 15:06:04zU‚u3a35254d2-8630-4151-a6df-0037bce117f2Courses Offered at Our College:
+
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.assistant2026-03-15 15:05:57Y
+U?32b12e28c-1521-43cb-aaf8-19b8479190b9What courses are offered?user2026-03-15 15:05:56†OUŒ354f04b8d-9d1e-4ff0-b17e-226fd0046740About the College:
+
+â€¢ The Internal Quality Assurance Cell (IQAC) is headed by Dr. P. Annamalai. It monitors academic quality, institutional development, and NAAC activities.
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.
+â€¢ Total UG intake: 660 seats across 8 programmes (CSE 120, ECE 120, EEE 60, Mech 120, Civil 60, IT 60, AIDS 60, Cyber Security 60).
+â€¢ ARTSEC offers M.E (CSE, VLSI, Structural, AI), MBA, and MCA. All PG courses are 2-year programmes affiliated to Anna University.
+â€¢ ARTSEC offers Ph.D (Full Time & Part Time) in CSE, ECE, EEE, Mechanical, Civil, Mathematics, Physics, Chemistry, English, and Management. Admission via Anna University entrance test.assistant2026-03-15 15:05:54
+    ) Ÿ4
+ã
+q×í›¹rÞn ƒ )     X;U=3204e7df4-3767-4be0-9b6b-5b5f64c20c7cGive me a detailed info?user2026-03-16 10:12:10h:U‚Q389bfe7bc-b0d2-413b-8576-3e5c57a71d87Hostel Facilities:
+
+â€¢ A separate, fully-equipped girls hostel with 350-seat capacity is located inside the campus with 24/7 security and a resident Lady Warden.assistant2026-03-16 10:12:01n9Ui3828c128e-1b36-4788-93bd-596ba15bc67dAre there any hostel facilities are available?user2026-03-16 10:12:018U#3e663ada1-46f4-411b-9d09-a2c636e8cd8fHello! ðŸ˜Š Welcome to ARTSEC College support. What would you like to know?assistant2026-03-16 10:11:34E7U3e8a2ad03-52b2-414a-8e60-a5e890813b9dhellouser2026-03-16 10:11:34_6U‚?3479c7767-63b1-4d5e-ae6e-36c010911ac0About the College:
+
+â€¢ Total UG intake: 660 seats across 8 programmes (CSE 120, ECE 120, EEE 60, Mech 120, Civil 60, IT 60, AIDS 60, Cyber Security 60).assistant2026-03-16 10:11:26P5U-3ea7bebb0-a047-457d-8043-92b6ef8ee730tell me about meuser2026-03-16 10:11:26g4U‚O3ecde2aed-1600-4aac-a5e0-f557de412cb8Hi there! ðŸ‘‹ I'm the ARTSEC College assistant. How can I help you today? You can ask me about courses, fees, admission, hostel, placements, or contact details.assistant2026-03-16 10:11:21B3U347255288-11ac-4a6e-82c4-b1ef262d540aHiuser2026-03-16 10:11:21ŠS2U”'3b73dd703-e13b-43a8-8cce-3839fbf21d03Admission Process at ARTSEC College:
+
+â€¢ Follow these steps to apply for admission to ARTSEC College of Engineering & Technology:
+â€¢ Step 1 â€” Check eligibility: Confirm you meet the minimum academic requirements for your chosen program
+â€¢ Step 2 â€” Choose admission mode: Government Quota (via TNEA/TANCET counselling) or Management Quota (direct application)
+â€¢ Step 3 â€” For B.E./B.Tech: Register on TNEA portal tneaonline.org (Aprilâ€“June) and attend Anna University TNEA Counselling in July
+â€¢ Step 4 â€” For M.E./M.Tech: Appear for GATE or TANCET exam and apply through TANCET/TANCA counselling
+â€¢ Step 5 â€” For Management Quota: Apply directly via our Online Admission Portal at http://localhost:5000/admission.html
+â€¢ Step 6 â€” Complete the online application form with personal, academic, and course preference details
+â€¢ Step 7 â€” Pay the non-refundable Rs. 500 Registration Fee via UPI, Net Banking, or Card
+â€¢ Step 8 â€” Receive your unique Application ID â€” download and save the Application Acknowledgement
+â€¢ Step 9 â€” Attend college counselling or interview on scheduled date with original documents
+â€¢ Step 10 â€” Pay semester fee, collect I-Card, and begin classes
+â€¢ B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:assistant2026-03-16 10:11:15p1Um3122acafd-b42c-4938-ad6b-638c9700493aWhat are the eligibility criteria for admission?user2026-03-16 10:11:14‚N0U„3a40dbfb1-203a-4342-9ca8-af439a9dfb0eHostel Facilities:
+
+â€¢ High-speed Wi-Fi (100 Mbps dedicated) is available throughout all hostel blocks â€” in rooms, common areas, and reading halls â€” accessible 24/7.
+â€¢ ARTSEC has separate, fully supervised hostel blocks for boys and girls within the campus.assistant2026-03-16 10:11:09i/U_363da316a-2b28-41ca-b1f3-855bfd65566cWhat are the hostel facilities available?user2026-03-16 10:11:08†^.UŒ=35c91f505-a304-4b1d-bfdd-375d4b175b41Courses Offered at Our College:
+
+â€¢ B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:
+â€¢ Government Quota (approx. 65% of seats â€” via TNEA):
+â€¢ Management Quota (approx. 35% of seats â€” direct application):
+â€¢ Note: TNEA is for UG B.E./B.Tech ONLY â€” not for M.E., MBA, or MCA programs
+â€¢ M.E VLSI Design is the top choice for ECE graduates interested in chip design. M.Tech AI is growing rapidly in industry relevance. MBA is also a strong option for those targeting management careers.
+â€¢ Course Preference: select desired program (B.E./B.Tech branch, M.E. specialization, MBA, or MCA)
+â€¢ M.E. and M.Tech postgraduate admission at ARTSEC College:
+â€¢ IMPORTANT: TANCET for PG (M.E./M.Tech) is entirely different from TNEA for UG (B.E./B.Tech)assistant2026-03-16 10:11:04
+    ) 
+ª
+f	|	5¡Z½L˜ › )         p-Um3a40c6890-1221-4893-a03b-528ced73c828What are the fee details for different programs?user2026-03-16 10:11:04z,U‚u3c8f0010b-3c1b-4dfd-a968-6065973b0128Courses Offered at Our College:
+
+â€¢ ARTSEC offers 8 B.E/B.Tech programmes: CSE, ECE, EEE, Mechanical, Civil, IT, Artificial Intelligence & Data Science (AIDS), and Cyber Security.assistant2026-03-16 10:11:00h+U]3ec087ad4-b5c6-4590-a0f3-63cd25249611What courses are offered by the college?user2026-03-16 10:11:00ˆG*U3f9a70f64-4404-4df6-b456-e9873b3f1fd0College Information:
+
+â€¢ ARTSEC is approved by the All India Council for Technical Education (AICTE), New Delhi.
+â€¢ ARTSEC is accredited by NAAC with Grade 'A'. Key departments hold NBA accreditation. The college is also an ISO 9001:2015 certified institution.
+â€¢ ARTSEC has been ranked among the Top 50 Engineering Colleges in Tamil Nadu by various education rating bodies.
+â€¢ ARTSEC is a private aided engineering college under Anna University.
+â€¢ The medium of instruction at ARTSEC is English for all programmes.
+â€¢ ARTSEC has approximately 4,800 students across UG, PG, and Ph.D programmes.
+â€¢ The ARTSEC campus is spread across 30 acres with fully developed infrastructure including hostels, sports grounds, labs, and green spaces.
+â€¢ M.E (all streams) annual fee: Tuition â‚¹38,000 + Special Fee â‚¹6,000 = Total â‚¹44,000 per year.
+â€¢ MBA annual fee: Tuition â‚¹45,000 + Special Fee â‚¹7,000 = Total â‚¹52,000 per year.
+â€¢ MCA annual fee: Tuition â‚¹35,000 + Special Fee â‚¹5,500 = Total â‚¹40,500 per year.assistant2026-03-16 08:26:23o)Uk313167145-3bc9-4f7d-b675-d11f2a2dc099Give me all the information right at the momentuser2026-03-16 08:26:23ƒ(U…53eddaf75a-b551-4145-8b5e-0ef58cf186d4College Information:
+
+â€¢ MTC and TNSTC buses ply on NH-45. Board any bus towards Chengalpattu from Tambaram and alight at Kalavakkam. ARTSEC also runs its own fleet of 30 buses on multiple routes.
+â€¢ From Chennai, take NH-45 towards Chengalpattu. The college is clearly signposted at Kalavakkam. Ample free parking is available on campus.assistant2026-03-16 08:26:07E'U3f07ae4a2-7efa-4ac7-9548-4946780792efclearuser2026-03-16 08:26:07&U#3a5aaf923-ebb8-464e-bb69-0635679f3f82Hello! ðŸ˜Š Welcome to ARTSEC College support. What would you like to know?assistant2026-03-16 08:25:55E%U3b93e7089-fc9e-424b-8642-33e104e857a6hellouser2026-03-16 08:25:55g$U‚O3872c6e83-b150-4acd-a3e4-b1b5140cc74aHi there! ðŸ‘‹ I'm the ARTSEC College assistant. How can I help you today? You can ask me about courses, fees, admission, hostel, placements, or contact details.assistant2026-03-16 08:25:52B#U3186101b5-c35e-41a0-bc0a-f9f881c73437hiuser2026-03-16 08:25:52ŠS"U”'34fcabca2-3976-4b61-b817-ee7c093c4a06Admission Process at ARTSEC College:
+
+â€¢ Follow these steps to apply for admission to ARTSEC College of Engineering & Technology:
+â€¢ Step 1 â€” Check eligibility: Confirm you meet the minimum academic requirements for your chosen program
+â€¢ Step 2 â€” Choose admission mode: Government Quota (via TNEA/TANCET counselling) or Management Quota (direct application)
+â€¢ Step 3 â€” For B.E./B.Tech: Register on TNEA portal tneaonline.org (Aprilâ€“June) and attend Anna University TNEA Counselling in July
+â€¢ Step 4 â€” For M.E./M.Tech: Appear for GATE or TANCET exam and apply through TANCET/TANCA counselling
+â€¢ Step 5 â€” For Management Quota: Apply directly via our Online Admission Portal at http://localhost:5000/admission.html
+â€¢ Step 6 â€” Complete the online application form with personal, academic, and course preference details
+â€¢ Step 7 â€” Pay the non-refundable Rs. 500 Registration Fee via UPI, Net Banking, or Card
+â€¢ Step 8 â€” Receive your unique Application ID â€” download and save the Application Acknowledgement
+â€¢ Step 9 â€” Attend college counselling or interview on scheduled date with original documents
+â€¢ Step 10 â€” Pay semester fee, collect I-Card, and begin classes
+â€¢ B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:assistant2026-03-15 16:24:34
+    q 
+Ÿ
+N
+¡	Í	n€!°l‚ q                                                                                 ‰$GU‘I3f9b5a385-bb23-4042-b509-d33d0ff28435College Information:
+
+â€¢ Follow these steps to apply for admission to ARTSEC College of Engineering & Technology:
+â€¢ Step 1 â€” Check eligibility: Confirm you meet the minimum academic requirements for your chosen program
+â€¢ Step 2 â€” Choose admission mode: Government Quota (via TNEA/TANCET counselling) or Management Quota (direct application)
+â€¢ Step 3 â€” For B.E./B.Tech: Register on TNEA portal tneaonline.org (Aprilâ€“June) and attend Anna University TNEA Counselling in July
+â€¢ Step 4 â€” For M.E./M.Tech: Appear for GATE or TANCET exam and apply through TANCET/TANCA counselling
+â€¢ Step 5 â€” For Management Quota: Apply directly via our Online Admission Portal at http://localhost:5000/admission.html
+â€¢ Step 6 â€” Complete the online application form with personal, academic, and course preference details
+â€¢ Step 7 â€” Pay the non-refundable Rs. 500 Registration Fee via UPI, Net Banking, or Card
+â€¢ Step 8 â€” Receive your unique Application ID â€” download and save the Application Acknowledgement
+â€¢ Step 9 â€” Attend college counselling or interview on scheduled date with original documentsassistant2026-11-28 10:04:19hFU]3b51a86c3-966e-4c5b-84ef-aaa3e85f32b7How was the coding impletemented </html>user2026-11-28 10:04:18gEU‚O3348a9457-9f58-4757-bfaf-bd74963a6041Hi there! ðŸ‘‹ I'm the ARTSEC College assistant. How can I help you today? You can ask me about courses, fees, admission, hostel, placements, or contact details.assistant2026-11-28 10:04:02BDU367af0e39-6cc9-49a4-8a39-93186763bb05Hiuser2026-11-28 10:04:02‚nCU„]32c19c346-cccf-4c15-a28d-ec1d7cca5811Examination Details:
+
+â€¢ Supplementary exams for arrear papers are conducted along with the next regular semester exams, as per Anna University schedule.
+â€¢ ARTSEC conducts its own internal and end-semester examinations under its autonomous status. Degrees are still awarded by Anna University.assistant2026-03-16 13:04:13]BUG385a54e36-6f66-4f92-b8ba-6b12c28e0012When are the exams scheduled?user2026-03-16 13:04:13kAU‚W34be3d538-caf9-4a09-955a-07e6c9c3d1baAdmission:
+
+â€¢ M.E admission is through TANCET (Tamil Nadu Common Entrance Test) score, followed by Anna University counselling. Minimum 55% in relevant B.E/B.Tech.assistant2026-03-16 13:04:08]@UG365234eb7-e7dd-41e3-babe-e9e45d174f37How do I apply for admission?user2026-03-16 13:04:08Q?U‚'3638fca2a-3d12-47a0-8882-1488b2737590[CONTACT FORM] Ref: CTX-20260316-8308 | Name: test | Email: test@test.com | Phone: 9963254874 | Subject: Scholarship Query | Message: testingcontact2026-03-16 10:19:58…*>U‰U3a6d69be3-15c4-422f-a94f-d282031dba78Hostel Facilities:
+
+â€¢ Boys Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹28,000 + Mess â‚¹42,000 = Total â‚¹70,000 per year.
+â€¢ Boys Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹18,000 + Mess â‚¹42,000 = Total â‚¹60,000 per year.
+â€¢ Girls Hostel â€“ 3-Sharing AC Room: Accommodation â‚¹30,000 + Mess â‚¹42,000 = Total â‚¹72,000 per year.
+â€¢ Girls Hostel â€“ 4-Sharing Non-AC Room: Accommodation â‚¹20,000 + Mess â‚¹42,000 = Total â‚¹62,000 per year.
+â€¢ High-speed Wi-Fi (100 Mbps dedicated) is available throughout all hostel blocks â€” in rooms, common areas, and reading halls â€” accessible 24/7.assistant2026-03-16 10:12:20O=U+3874b9b65-eed0-4584-acc2-2ef0dc5056f4hostel facilityuser2026-03-16 10:12:20„^<Uˆ=374bc5a5c-a6f2-4afa-8103-d3bcde330d5bCollege Information:
+
+â€¢ Search 'ARTSEC College of Engineering Kalavakkam' on Google Maps for turn-by-turn navigation.
+â€¢ Main Office: 044-27452200 | Admissions: 044-27452201 | Toll Free: 1800-XXX-1234
+â€¢ admissions@artsec.ac.in | info@artsec.ac.in | principal@artsec.ac.in
+â€¢ www.artsec.ac.in
+â€¢ General Inquiries: info@artsec.edu.in
+â€¢ Admissions: admissions@artsec.edu.in
+â€¢ Placements: placements@artsec.edu.in
+â€¢ Hostel: hostel@artsec.edu.in
+â€¢ Scholarships: scholarship@artsec.edu.in
+â€¢ Examinations: exams@artsec.edu.inassistant2026-03-16 10:12:10
+    ŸB
+®
+@y                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ]!UG3a0f9758b-dcaf-4005-9b16-c311e17278b0How do I apply for admission?user2026-03-15 16:24:33‰D U’	36aa21678-3d58-47bb-9307-c722b20dbc0dExtracurricular Activities and Student Life:
+
+â€¢ ARTSEC College offers a vibrant range of extracurricular activities to support holistic student development. Technical clubs include the IEEE Student Branch, ACM Chapter, CSI Chapter, Robotics and Automation Club, and Competitive Coding Club. Cultural and arts clubs cover Classical Bharatanatyam, Western and Folk Dance (Karagattam, Kummi), Carnatic and Western Music, Drama and Theatre (Tamil and English), Fine Arts, and Photography. Literary clubs include the Debate and Public Speaking Forum, Tamil Literary Circle, English Literary Circle, and Creative Writing Club. Social service organizations include NSS (National Service Scheme â€” 200+ volunteers), NCC (Army, Naval, and Air wings), Rotaract Club, ARTSEC Green Club, and Youth Red Cross Unit. Annual flagship events include TECHNOVISION (Annual Technical Symposium â€” November) and UTSAVAM (Annual Cultural Fest â€” February), plus an Annual Sports Meet in January. Sports facilities include cricket, football, basketball, volleyball, kabaddi, kho-kho, indoor badminton, table tennis, chess, carrom, yoga, and a fully equipped gymnasium.assistant2026-03-15 16:24:27lUe34f33b0be-404f-4527-9680-550c4fb6343eWhat extracurricular activities are offered?user2026-03-15 16:24:27ƒU…#33e48be2d-f4d1-4b74-8a06-7b0accb636d2Scholarships and Financial Aid:
+
+â€¢ Tamil Nadu Government scholarships (SC/ST/SCA/BC/MBC/Minority), merit-based institutional scholarships, and fee waivers are all available at ARTSEC College.
+â€¢ ARTSEC facilitates various Central Government, Tamil Nadu State Government, and institution-level scholarships for eligible students.assistant2026-03-15 16:24:23[UC344b6095e-ee1b-4706-a7fd-ec0413c77886Are scholarships available?user2026-03-15 16:24:23†^UŒ=3fe640e02-a5c8-4145-8125-45adf00a8740Courses Offered at Our College:
+
+â€¢ B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:
+â€¢ Government Quota (approx. 65% of seats â€” via TNEA):
+â€¢ Management Quota (approx. 35% of seats â€” direct application):
+â€¢ Note: TNEA is for UG B.E./B.Tech ONLY â€” not for M.E., MBA, or MCA programs
+â€¢ M.E VLSI Design is the top choice for ECE graduates interested in chip design. M.Tech AI is growing rapidly in industry relevance. MBA is also a strong option for those targeting management careers.
+â€¢ Course Preference: select desired program (B.E./B.Tech branch, M.E. specialization, MBA, or MCA)
+â€¢ M.E. and M.Tech postgraduate admission at ARTSEC College:
+â€¢ IMPORTANT: TANCET for PG (M.E./M.Tech) is entirely different from TNEA for UG (B.E./B.Tech)assistant2026-03-15 16:24:18    with 24/7 security and a resident Lady Warden.
+
+Q: What is the placement percentage at ARTSEC?
+A: The placement percentage for the 2024â€“25 batch is 90%, with an average package of Rs. 6.5 LPA and a highest package of Rs. 26 LPA.
+
+Q: Are scholarships available for meritorious students?
+A: Yes. Tamil Nadu Government scholarships (SC/ST/SCA/BC/MBC/Minority), merit-based institutional scholarships, and fee waivers are all available at ARTSEC College.
+
+Q: Can I take an education loan for studying at ARTSEC College?
+A: Yes. ARTSEC College has tie-ups with SBI, Indian Bank, and Canara Bank. Our financial aid cell assists with the loan application process.
+
+Q: Is ragging allowed on campus?
+A: Absolutely not. ARTSEC College strictly enforces a zero-tolerance anti-ragging policy as mandated by UGC and Tamil Nadu Government. Anti-ragging squads patrol the campus 24/7.
+
+Q: What is the minimum attendance requirement?
+A: As per Anna University norms, students must maintain a minimum of 75% attendance to be eligible for Semester End Examinations.
+
+Q: Is Wi-Fi available in the hostel?
+A: Yes. 24/7 high-speed Wi-Fi (100 Mbps) is available throughout the campus, including all hostel rooms and common areas.
+
+Q: Does ARTSEC College provide industry internships?
+A: Yes. An 8-week summer internship after the 6th semester is mandatory. ARTSEC College has tie-ups with 300+ companies including Coimbatore-based industries and students receive stipends ranging from Rs. 5,000 to Rs. 22,000 per month.
+
+Q: Does ARTSEC College have tie-ups with foreign universities?
+A: Yes. ARTSEC College has MoUs with Coventry University (UK) and University of Wollongong (Australia) for student exchange and dual-degree programs.
+
+Q: What is the branch change policy?
+A: Branch change is permitted after the 2nd Semester based on merit (CGPA 8.5 or above) and availability of seats in the desired branch, as per Anna University guidelines.
+
+Q: Are lateral entry admissions available for diploma holders?
+A: Yes. Diploma holders from DOTE-recognized polytechnics can apply for direct admission to the 2nd Year of B.E. / B.Tech through TNEA lateral entry counseling conducted by Anna University.
+
+Q: What documents are needed for applying to ARTSEC College?
+A: You will need your SSLC and HSC marksheets, Transfer Certificate, Community Certificate, Income Certificate, TNEA / TANCET / GATE scorecard (as applicable), Aadhar Card, and passport-size photographs.
+
+Q: What is the medium of instruction?
+A: The medium of instruction is English for all programs, in accordance with Anna University norms.
+
+Q: What extracurricular activities are offered?
+A: ARTSEC College offers a vibrant range of extracurricular activities to support holistic student development. Technical clubs include the IEEE Student Branch, ACM Chapter, CSI Chapter, Robotics and Automation Club, and Competitive Coding Club. Cultural and arts clubs cover Classical Bharatanatyam, Western and Folk Dance (Karagattam, Kummi), Carnatic and Western Music, Drama and Theatre (Tamil and English), Fine Arts, and Photography. Literary clubs include the Debate and Public Speaking Forum, Tamil Literary Circle, English Literary Circle, and Creative Writing Club. Social service organizations include NSS (National Service Scheme â€” 200+ volunteers), NCC (Army, Naval, and Air wings), Rotaract Club, ARTSEC Green Club, and Youth Red Cross Unit. Annual flagship events include TECHNOVISION (Annual Technical Symposium â€” November) and UTSAVAM (Annual Cultural Fest â€” February), plus an Annual Sports Meet in January. Sports facilities include cricket, football, basketball, volleyball, kabaddi, kho-kho, indoor badminton, table tennis, chess, carrom, yoga, and a fully equipped gymnasium.
+Keywords: extracurricular activities, student clubs, sports, cultural events, technical clubs, cultural clubs, IEEE, ACM, CSI, NSS, NCC, Rotaract, TECHNOVISION, UTSAVAM, dance, music, drama, theatre, debate, creative writing, sports meet, student life, clubs and societies, annual events, cultural fest
+
+Document last updated: March 20262026-03-15 15:05:41   "otics and Automation Club
+- Competitive Coding Club (participation in CodeChef, LeetCode, and HackerRank contests)
+
+CULTURAL AND ARTS CLUBS:
+- Dance Club (Classical Bharatanatyam, Western, Folk â€” Karagattam, Kummi)
+- Music Club (Carnatic Vocal, Instrumental, and Western)
+- Drama and Theatre Club (Tamil and English plays)
+- Fine Arts and Photography Club
+
+LITERARY CLUBS:
+- Debate and Public Speaking Forum (Tamil and English)
+- Tamil Literary Circle â€” celebrating Tamil language and literature
+- English Literary Circle
+- Creative Writing Club
+
+SOCIAL SERVICE ORGANIZATIONS:
+- NSS â€” National Service Scheme (two units, 200+ volunteers)
+- NCC â€” National Cadet Corps (Army, Naval, and Air wings)
+- Rotaract Club
+- ARTSEC Green Club (Environmental Awareness â€” tree planting, water conservation)
+- Youth Red Cross Unit
+
+ANNUAL EVENTS:
+- TECHNOVISION (Annual Technical Symposium): November â€” Hackathon, paper presentations, coding contests, guest lectures
+- UTSAVAM (Annual Cultural Fest): February â€” Dance, music, drama, fashion show, celebrity performances, Tamil cultural programs
+- Annual Sports Meet: January
+- Pongal Celebrations: January (traditional Tamil harvest festival celebration on campus)
+- Industry Expert Guest Lecture Series: Monthly
+- National and International Conferences: 2 per academic year
+
+CONTACT INFORMATION
+--------------------
+
+MAIN CAMPUS ADDRESS:
+ARTSEC College of Engineering & Technology (ARTSEC)
+No. 15, Avinashi Road
+Coimbatore - 641 014
+Tamil Nadu, India
+
+DEPARTMENT-WISE PHONE NUMBERS:
+- Main Office: +91-422-4567-8900
+- Admissions Office: +91-422-4567-8901
+- Hostel Office: +91-422-4567-8902
+- Placement Cell (TPC): +91-422-4567-8903
+- Finance and Accounts: +91-422-4567-8904
+- Examination Cell: +91-422-4567-8905
+- Emergency Security (24/7): +91-422-4567-8999
+
+EMAIL ADDRESSES:
+- General Inquiries: info@artsec.edu.in
+- Admissions: admissions@artsec.edu.in
+- Placements: placements@artsec.edu.in
+- Hostel: hostel@artsec.edu.in
+- Scholarships: scholarship@artsec.edu.in
+- Examinations: exams@artsec.edu.in
+
+OFFICE HOURS:
+- Monday to Saturday: 9:00 AM to 5:30 PM
+- Sunday and Public Holidays: Closed
+
+WEBSITE AND ONLINE PRESENCE:
+- Website: www.artsec.edu.in
+- Student Portal: portal.artsec.edu.in
+- Online Admission Portal: http://localhost:5000/admission.html
+- Facebook: facebook.com/ARTSECCollege
+- Instagram: @artsec_college
+- LinkedIn: linkedin.com/school/artsec-college
+- YouTube: youtube.com/ARTSECCollege
+
+HOW TO REACH:
+- Nearest Railway Station: Coimbatore Junction â€” 8 km from college via Avinashi Road
+- Nearest Airport: Coimbatore International Airport â€” 12 km from college
+- TNSTC / SETC Bus Routes: Buses plying on Avinashi Road stop at college gate
+- Cab: Ola and Uber readily available from Coimbatore city centre, Gandhipuram, RS Puram
+- From Chennai: 500 km via NH-44; approximately 7â€“8 hours by road or 5â€“6 hours by train
+- From Madurai: 220 km via NH-83; approximately 4 hours by road
+- From Trichy: 210 km via NH-83; approximately 3.5 hours by road
+
+FREQUENTLY ASKED QUESTIONS (FAQs)
+-----------------------------------
+
+Q: Is ARTSEC a government or private engineering college?
+A: ARTSEC College of Engineering & Technology (ARTSEC) is a private, self-financing engineering college affiliated to Anna University, Chennai, and approved by AICTE. It is not a government college.
+
+Q: What is the minimum percentage required for B.E. / B.Tech admission?
+A: As per Anna University and Tamil Nadu norms, the minimum requirement is a pass in HSC (10+2) with Physics, Chemistry, and Mathematics. SC/ST/SCA candidates are admitted on pass marks. For management quota, a minimum of 45% is generally required.
+
+Q: Is TNEA mandatory for B.E. admission?
+A: For Tamil Nadu students applying under government quota â€” Yes, TNEA (Tamil Nadu Engineering Admissions) through Anna University is required. For management quota and NRI quota, direct application to the college is accepted.
+
+Q: Are girls hostel facilities available?
+A: Yes. A separate, fully-equipped girls hostel with 350-seat capacity is located inside the campus    #ition fee for SC/ST/SCA students
+- BC/MBC Scholarship: Tamil Nadu Adi Dravidar Housing and Development Corporation (TAHDCO) and BC Welfare Department â€” tuition fee reimbursement for eligible students
+- Minority Scholarship: Available through Tamil Nadu Minorities Welfare Department and National Scholarship Portal (NSP) at scholarships.gov.in
+- Central Sector Scholarship (CSS): For top 20% students in HSC with family income below Rs. 8 LPA
+- Prime Minister Scholarship Scheme (PMSS): For wards of ex-servicemen and ex-Coast Guard personnel
+- Tamil Nadu Chief Minister's Fellowship: For meritorious first-generation college students
+- Kalvi Thittam Scholarship: For students from government and government-aided schools
+
+INSTITUTION SCHOLARSHIPS:
+- ARTSEC Merit Scholarship: Top 5% students per branch â€” 30% tuition fee waiver
+- ARTSEC Excellence Award: Students with CGPA 9.0 or above â€” 50% tuition fee waiver
+- Sibling Scholarship: 10% fee concession if a sibling is currently studying at ARTSEC
+- Sports Quota Scholarship: National-level players â€” up to 50% fee waiver
+- Girls STEM Scholarship: 10% fee waiver for girl students enrolling in CSE, AIDS, or IT branches (in line with Tamil Nadu's initiative to encourage women in STEM)
+
+EDUCATION LOANS:
+- Available through SBI Vidya Lakshmi Portal, Indian Bank, and Canara Bank
+- Loan amount: Up to Rs. 40 Lakhs for professional courses
+- Interest subsidy during study period under Central Government scheme
+- Moratorium period: Course duration plus 6 months before repayment begins
+- College financial aid cell provides guidance on loan applications
+
+HOW TO APPLY FOR SCHOLARSHIP:
+- Government scholarships: Visit scholarships.gov.in (National Scholarship Portal)
+- Tamil Nadu-specific scholarships: Visit tamilnaduscholarships.gov.in
+- SC/ST/BC/MBC scholarships: Visit tnscholarship.gov.in
+- Submit applications by October 31 of each academic year
+- Contact: scholarship@artsec.edu.in
+- Walk-in: Scholarship Cell, Admin Block, 1st Floor â€” Monday to Friday, 10 AM to 4 PM
+
+CAMPUS FACILITIES
+-----------------
+
+ACADEMIC INFRASTRUCTURE:
+- 160+ classrooms equipped with smart boards and projectors
+- 65+ well-equipped laboratories (Computer, Electronics, Mechanical, Civil, Chemistry, Physics, AI/ML)
+- 12 air-conditioned seminar halls with capacity of 100 each
+- Central Digital Library: 90,000+ books, 250+ journals, IEEE, Springer, and NPTEL digital access
+- Innovation Lab: 3D printers, Arduino and Raspberry Pi kits, PCB fabrication tools, IoT kits
+- Research Centre with 6 ongoing externally funded projects (DST, TNSCST â€” Tamil Nadu State Council for Science and Technology)
+
+SPORTS FACILITIES:
+- Full-size cricket ground
+- Football field
+- Basketball courts â€” 3 outdoor and 1 indoor
+- Volleyball courts â€” 2
+- Kabaddi and Kho-Kho grounds (popular Tamil Nadu sports)
+- Badminton courts â€” 4 indoor
+- Table tennis â€” 6 tables
+- Chess and carrom boards
+- Gymnasium â€” separate sections for boys and girls
+- Yoga and meditation room
+- Annual sports meet and inter-college tournaments including South Zone inter-collegiate events
+
+OTHER CAMPUS FACILITIES:
+- Auditorium with seating capacity of 2,500
+- Food court with 5 outlets: Tamil Nadu Traditional Food, North Indian, Chinese, Fast Food, Juice and Tender Coconut Bar
+- Separate canteen for boys hostel, girls hostel, and main academic block
+- ATM machines (SBI and Indian Bank) on campus
+- Medical and Health Centre with resident doctor available Monday to Saturday, 9 AM to 5 PM; nurse available 24/7
+- Stationery shop and multiple photocopying centres
+- College bus service: 25 routes covering various areas of Coimbatore city and surrounding districts (Tiruppur, Erode, Pollachi)
+- Campus-wide Wi-Fi with 400+ access points and 1 Gbps leased line
+- Solar power panels covering 30% of campus energy requirements
+
+STUDENT CLUBS AND ACTIVITIES
+------------------------------
+
+TECHNICAL CLUBS:
+- IEEE Student Branch (Institute of Electrical and Electronics Engineers)
+- ACM Chapter (Association for Computing Machinery)
+- CSI Chapter (Computer Society of India)
+- Rob   $ntly in effect
+
+SEMESTER ODD (August to January):
+- Classes Begin: August 1
+- Internal Assessment Test 1 (CAT-1): September (Week 5â€“6)
+- Internal Assessment Test 2 (CAT-2): Octoberâ€“November (Week 11â€“12)
+- Model Examination: November (Week 16â€“17)
+- Anna University Semester End Examination: November 20 to January 10
+- Winter Break: January 11 to January 31
+
+SEMESTER EVEN (February to July):
+- Classes Begin: February 1
+- Internal Assessment Test 1 (CAT-1): March (Week 5â€“6)
+- Internal Assessment Test 2 (CAT-2): Aprilâ€“May (Week 11â€“12)
+- Model Examination: May (Week 16â€“17)
+- Anna University Semester End Examination: May 15 to June 30
+- Summer Break: July 1 to July 31
+
+EXAMINATION PATTERN (R2021):
+- Continuous Assessment (CA): 20 marks â€” includes CATs, Lab Records, and Assignments
+- Semester End Examination (SEE): 80 marks â€” Anna University-conducted 3-hour written exam
+- Total marks per theory subject: 100
+- Minimum Passing Marks: 50 total (minimum 30 out of 80 in SEE separately)
+- Grading scale: O (91â€“100), A+ (81â€“90), A (71â€“80), B+ (61â€“70), B (56â€“60), C (50â€“55), RA (below 50 â€” Re-Appear)
+
+RE-EXAMINATION:
+- Anna University arrear examinations available for failed subjects
+- Conducted alongside regular semester examinations
+- Students may carry backlogs as per Anna University norms
+
+RESULT DECLARATION:
+- SEE results declared within 6â€“8 weeks of last exam date
+- Results published on Anna University Results portal (coe1.annauniv.edu)
+- College portal updated simultaneously with results
+
+PLACEMENT DETAILS
+-----------------
+
+PLACEMENT STATISTICS (2024-2025 BATCH):
+- Total Eligible Students: 450
+- Students Placed: 405
+- Placement Percentage: 90%
+- Highest Package: Rs. 26 LPA (Lakhs Per Annum)
+- Average Package: Rs. 6.5 LPA
+- Median Package: Rs. 5.0 LPA
+- Super Dream Offers (above Rs. 15 LPA): 20 students
+- Dream Offers (Rs. 8â€“15 LPA): 90 students
+
+TOP RECRUITING COMPANIES:
+- IT and Software: TCS, Infosys, Wipro, Cognizant, Accenture, HCL, Capgemini, Mphasis, Zoho
+- Product Companies: Amazon, Microsoft, Freshworks, Zoho, PayPal, Chargebee, Syncfusion
+- Core Engineering: L&T, Bosch, TVS Group, Pricol, CG Power, BHEL, ISRO, DRDO
+- Banking and Finance: HDFC Bank, Indian Bank, Axis Bank, SBI, Karur Vysya Bank
+- Consulting: Deloitte, KPMG, EY, PwC
+
+TRAINING AND PLACEMENT CELL (TPC):
+- Dedicated Training and Placement Officer (TPO) and team of 6 placement coordinators
+- Year-round training programs from 1st year to 4th year
+- Technical skills, aptitude, communication, and soft skills training
+- Mock interviews and group discussion sessions conducted regularly
+- Industry-mentored projects and company-specific preparation sessions
+- Special focus on Tamil Nadu-based MNCs and product companies (Zoho, Freshworks, etc.)
+
+PRE-PLACEMENT TRAINING TOPICS:
+- Programming: C, C++, Java, Python, Data Structures and Algorithms
+- Aptitude and Logical Reasoning (AMCAT, eLitmus, Cocubes)
+- Communication skills and English proficiency
+- Domain electives: Web Development, Cloud Computing, AI/ML, Embedded Systems, IoT
+
+INTERNSHIP OPPORTUNITIES:
+- Mandatory 8-week summer internship after completion of 6th Semester
+- 6-month industrial internship in 8th Semester (optional but highly recommended)
+- Tie-ups with 300+ companies for internship placements including Coimbatore-based industries
+- Monthly stipend: Rs. 5,000 to Rs. 22,000 depending on company and role
+- In-campus internship programs with TCS iON, Infosys, and Zoho
+
+ENTREPRENEURSHIP AND INNOVATION:
+- ARTSEC Innovation and Incubation Centre (AIIC) on campus â€” supported by EDII Tamil Nadu
+- Seed funding up to Rs. 5 Lakhs for approved student startups
+- Mentorship by IIT Madras and IIM Coimbatore alumni and industry veterans
+- Smart India Hackathon (SIH), Tamil Nadu Hackathon, internal Ideathon and startup events
+- 10 student startups incubated between 2022 and 2025
+
+SCHOLARSHIPS AND FINANCIAL AID
+--------------------------------
+
+GOVERNMENT SCHOLARSHIPS (for eligible Tamil Nadu students):
+- SC/ST/SCA Post-Matric Scholarship: Government of Tamil Nadu pays full tu   %served for Non-Resident Indians and foreign nationals â€” direct application to college
+KEYWORDS: government quota management quota NRI seats admission difference direct counselling
+
+Q: What documents do I need to carry on the day of admission at ARTSEC?
+A: Carry ALL of the following in original with one set of photocopies:
+- SSLC / 10th Marksheet and Pass Certificate
+- HSC / 12th Marksheet and Pass Certificate (Degree Marksheet for PG admissions)
+- Transfer Certificate (TC) and Conduct Certificate from last institution
+- Community Certificate (BC/MBC/SC/ST/SCA applicants)
+- Income Certificate (for scholarship eligibility)
+- TNEA / TANCET / GATE Scorecard (whichever is applicable)
+- Passport-size photographs â€” 6 copies
+- Aadhar Card or Government-issued Photo ID
+- Nativity Certificate (Tamil Nadu government quota students)
+- Medical Fitness Certificate
+- Gap Certificate (if applicable, for gap years after last exam)
+- First Graduate Certificate (if first-generation college student)
+- Application ID printout from the ARTSEC Online Admission Portal
+KEYWORDS: documents required admission day certificates bring carry original copies checklist marksheet
+
+Q: What are the important admission dates for ARTSEC College?
+A: Key admission dates for ARTSEC College (approximate â€” confirm at admissions office):
+- B.E./B.Tech (TNEA government quota): Application Aprilâ€“June; Counselling July; Classes August 1
+- B.E./B.Tech (Management quota direct): Applications accepted throughout the year; intake fills by August
+- M.E./M.Tech: Application March 1â€“April 30; Classes begin August 1
+- MBA: Application Novemberâ€“February; Classes begin July 1
+- MCA: Application Marchâ€“May; Classes begin August 1
+- Lateral Entry: Application Aprilâ€“June (along with TNEA)
+Contact Admissions Office: admissions@artsec.edu.in | Phone: +91-422-4567-8901
+KEYWORDS: admission dates schedule important timeline when to apply deadline opening closing
+
+HOSTEL FACILITIES
+-----------------
+
+ACCOMMODATION:
+- Separate hostels for boys and girls located inside the campus
+- Total capacity: 900 students (550 boys + 350 girls)
+- Room types: Single occupancy, Double sharing, Triple sharing
+- Lady Warden and Male Warden available on premises
+
+HOSTEL FEES (per academic year, inclusive of mess):
+- Triple Sharing Room: Rs. 50,000
+- Double Sharing Room: Rs. 65,000
+- Single Occupancy Room: Rs. 85,000
+- Mess charges for Day Scholars: Rs. 28,000 per year
+
+FACILITIES IN HOSTELS:
+- 24/7 high-speed Wi-Fi (100 Mbps) in all rooms and common areas
+- Attached bathrooms in all rooms
+- Air-cooled common rooms with television and recreation facilities
+- Air-conditioned study rooms and reading halls
+- Laundry service available on campus
+- 24/7 CCTV surveillance and security guards at entry/exit
+- In-house resident doctor and fully equipped first-aid room
+- Gymnasium â€” separate for boys and girls
+- Purified RO drinking water throughout
+- 24/7 power backup (UPS and diesel generator)
+- Biometric attendance system at hostel entry
+
+MESS FACILITIES:
+- Pure vegetarian and non-vegetarian options (separate sections)
+- Traditional Tamil Nadu cuisine served daily
+- 4 meals daily: Breakfast (7â€“9 AM), Lunch (12â€“2 PM), Evening Snacks (4â€“6 PM), Dinner (7â€“9 PM)
+- Hygienic and FSSAI-compliant kitchen
+- Monthly rotating menu with student feedback incorporated
+- Special dietary and medical diet accommodations available
+- College canteen open from 7 AM to 10 PM for light snacks and beverages
+
+HOSTEL RULES:
+- Curfew: 9:00 PM on weekdays, 10:00 PM on weekends
+- Visitors allowed only in designated visitor room between 2 PM and 6 PM
+- Ragging strictly prohibited â€” zero tolerance policy enforced
+- Consumption of alcohol, tobacco, and drugs strictly banned
+- Biometric attendance compulsory at hostel entry and exit
+
+EXAMINATION SCHEDULE AND ACADEMIC CALENDAR
+--------------------------------------------
+
+ANNA UNIVERSITY ACADEMIC STRUCTURE:
+- B.E. / B.Tech programs follow 8 semesters over 4 years
+- Each semester has approximately 18 weeks of instruction
+- Regulation: AU Regulation 2021 (R2021) curre   &t Card, Credit Card.
+Payment is made through our Secure Online Admission Portal at http://localhost:5000/admission.html
+KEYWORDS: registration fee amount rs 500 payment admission
+
+Q: What is the admission process for B.E. / B.Tech (UG) at ARTSEC?
+A: B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:
+Eligibility: HSC (10+2) with Physics, Chemistry, Mathematics â€” minimum 45% aggregate (pass marks for SC/ST/SCA)
+Government Quota (approx. 65% of seats â€” via TNEA):
+- Register at tneaonline.org (Application open April to June)
+- Attend Anna University TNEA Counselling in July
+- Select ARTSEC College as your preferred institution in the counselling portal
+Management Quota (approx. 35% of seats â€” direct application):
+- Apply via ARTSEC Online Admission Portal: http://localhost:5000/admission.html
+- Pay Rs. 500 registration fee and fill all details
+- Attend merit-based selection / counselling at ARTSEC campus
+Classes begin: August 1 every year
+Note: TNEA is for UG B.E./B.Tech ONLY â€” not for M.E., MBA, or MCA programs
+KEYWORDS: BE BTech undergraduate UG TNEA admission process 10+2 HSC 12th how to join engineering government quota management quota tneaonline
+
+Q: What is the admission process for M.E. / M.Tech (PG postgraduate) at ARTSEC?
+A: M.E. and M.Tech postgraduate admission at ARTSEC College:
+Eligibility: B.E. or B.Tech in relevant discipline â€” minimum 50% aggregate (45% for SC/ST/SCA)
+Entrance Exam: GATE score (preferred) OR TANCET (Tamil Nadu Common Entrance Test) score accepted
+Application Period: March 1 to April 30
+Steps:
+- Appear for GATE or TANCET examination
+- Apply through TANCET / TANCA counselling conducted by Anna University
+- For management quota: apply directly via ARTSEC Online Admission Portal
+Classes begin: August 1
+IMPORTANT: TANCET for PG (M.E./M.Tech) is entirely different from TNEA for UG (B.E./B.Tech)
+KEYWORDS: ME MTech postgraduate PG TANCET GATE admission master engineering apply how to join PG program
+
+Q: What is the admission process for MBA at ARTSEC College?
+A: MBA admission at ARTSEC College of Engineering & Technology:
+Eligibility: Any Bachelor's degree with minimum 50% aggregate (45% for SC/ST/SCA)
+Entrance Exam: TANCET, MAT, CAT, or CMAT scores accepted
+Selection: Group Discussion (GD) + Personal Interview (PI) conducted at campus
+Application Period: November to February
+Classes begin: July 1
+KEYWORDS: MBA management business administration admission apply TANCET CAT MAT CMAT eligibility how to join
+
+Q: What is the admission process for MCA at ARTSEC College?
+A: MCA admission at ARTSEC College:
+Eligibility: Any Bachelor's degree with Mathematics at 10+2 or degree level â€” minimum 50% aggregate
+Entrance Exam: TANCET MCA score required
+Application Period: March to May
+Classes begin: August 1
+KEYWORDS: MCA master computer applications admission apply TANCET eligibility how to join
+
+Q: How do I apply for Lateral Entry (direct 2nd year B.E./B.Tech) at ARTSEC?
+A: Lateral Entry admission at ARTSEC College (direct admission to 2nd year B.E./B.Tech):
+Eligibility: Diploma from DOTE-affiliated institution in Tamil Nadu â€” minimum 50% (45% for SC/ST/SCA)
+Admission through TNEAOL Lateral Entry counselling by Anna University
+Application period: April to June (same window as regular TNEA)
+20% of each branch's seats are reserved for lateral entry candidates
+For management quota lateral entry: apply via ARTSEC Online Admission Portal
+KEYWORDS: lateral entry diploma second year 2nd year direct admission TNEAOL polytechnic Diploma holders
+
+Q: What is the difference between Government Quota and Management Quota at ARTSEC?
+A: Government Quota (approximately 65% of seats):
+- Admission via TNEA / TANCET / TANCA counselling by Anna University
+- Seat allotment is merit-based following state government reservation norms (SC/ST/OBC/General)
+Management Quota (approximately 35% of seats):
+- Direct admission by ARTSEC College
+- Apply via Online Admission Portal: http://localhost:5000/admission.html
+- Merit-based selection â€” no government counselling required
+NRI Quota: Re   'E. / B.Tech):
+- For Diploma holders from recognized Government Polytechnic or approved institutes affiliated to DOTE (Directorate of Technical Education), Tamil Nadu
+- Minimum 50% in Diploma (45% for SC/ST/SCA)
+- Admission through TNEAOL lateral entry counseling conducted by Anna University
+- Application: April to June
+
+REQUIRED DOCUMENTS FOR ADMISSION:
+- SSLC / 10th Marksheet and Pass Certificate
+- HSC / 12th Marksheet and Pass Certificate
+- Transfer Certificate (TC) and Conduct Certificate
+- Community Certificate (for BC/MBC/SC/ST/SCA applicants)
+- Income Certificate (for scholarship purposes)
+- TNEA / TANCET / GATE Scorecard (as applicable)
+- Passport-size photographs â€” 6 copies
+- Aadhar Card or any Government-issued ID Proof
+- Nativity Certificate for Tamil Nadu students applying under TNEA government quota
+- Medical Fitness Certificate
+- Gap Certificate (if applicable)
+- First Graduate Certificate (if first-generation college student â€” for scholarship eligibility)
+
+ADMISSION APPLICATION WORKFLOW AND ONLINE PORTAL GUIDE
+-------------------------------------------------------
+
+Q: How do I apply for admission to ARTSEC College?
+A: Follow these steps to apply for admission to ARTSEC College of Engineering & Technology:
+Step 1 â€” Check eligibility: Confirm you meet the minimum academic requirements for your chosen program
+Step 2 â€” Choose admission mode: Government Quota (via TNEA/TANCET counselling) or Management Quota (direct application)
+Step 3 â€” For B.E./B.Tech: Register on TNEA portal tneaonline.org (Aprilâ€“June) and attend Anna University TNEA Counselling in July
+Step 4 â€” For M.E./M.Tech: Appear for GATE or TANCET exam and apply through TANCET/TANCA counselling
+Step 5 â€” For Management Quota: Apply directly via our Online Admission Portal at http://localhost:5000/admission.html
+Step 6 â€” Complete the online application form with personal, academic, and course preference details
+Step 7 â€” Pay the non-refundable Rs. 500 Registration Fee via UPI, Net Banking, or Card
+Step 8 â€” Receive your unique Application ID â€” download and save the Application Acknowledgement
+Step 9 â€” Attend college counselling or interview on scheduled date with original documents
+Step 10 â€” Pay semester fee, collect I-Card, and begin classes
+KEYWORDS: how to apply for admission steps application process enrollment registration joining procedure workflow general
+
+Q: How do I fill the online admission application form at ARTSEC?
+A: To complete the online admission application form at ARTSEC College:
+- Open the Online Admission Portal at http://localhost:5000/admission.html
+- Personal Details: enter full name, date of birth, gender, nationality, category (General/OBC/SC/ST/SCA)
+- Contact Details: mobile number, email address, permanent address with PIN code
+- Academic Details: 10th marks and percentage, 12th marks and percentage, year of passing, board/university name
+- Course Preference: select desired program (B.E./B.Tech branch, M.E. specialization, MBA, or MCA)
+- Parent/Guardian Details: father's name, occupation, annual family income
+- Upload Documents: scanned copies of marksheets and Aadhar / ID proof
+- Payment: pay Rs. 500 registration fee via UPI (PhonePe/GPay/BHIM), Net Banking, or Debit/Credit Card
+- Submit and Download: save the Application Acknowledgement PDF with your unique Application ID
+KEYWORDS: fill online form application details academic personal upload payment portal website steps
+
+Q: What is the online admission portal link for ARTSEC College?
+A: The Online Admission Portal for ARTSEC College is at http://localhost:5000/admission.html
+Use this portal to fill the application form, upload documents, and pay the Rs. 500 registration fee.
+After successful payment you will instantly receive a unique Application ID to track your application status.
+KEYWORDS: online portal link website apply admission form register URL
+
+Q: What is the registration fee for ARTSEC College admission?
+A: The non-refundable application registration fee is Rs. 500.
+Payment modes accepted: UPI (PhonePe, GPay, BHIM), Net Banking, Debi   (ized by the Government of Tamil Nadu, Department of Higher Education
+
+COURSES OFFERED
+---------------
+
+UNDERGRADUATE PROGRAMS (B.E. / B.Tech â€” 4 Years):
+- B.E. in Computer Science and Engineering (CSE) â€” 120 seats
+- B.E. in Electronics and Communication Engineering (ECE) â€” 60 seats
+- B.E. in Mechanical Engineering (ME) â€” 60 seats
+- B.E. in Civil Engineering (CE) â€” 60 seats
+- B.E. in Electrical and Electronics Engineering (EEE) â€” 60 seats
+- B.Tech in Information Technology (IT) â€” 60 seats
+- B.E. in Artificial Intelligence and Data Science (AIDS) â€” 60 seats
+- B.E. in Computer Science and Business Systems (CSBS) â€” 60 seats
+
+POSTGRADUATE PROGRAMS (M.E. / M.Tech â€” 2 Years):
+- M.E. in Computer Science and Engineering â€” 18 seats
+- M.E. in VLSI Design â€” 18 seats
+- M.E. in Engineering Design â€” 18 seats
+- M.E. in Power Electronics and Drives â€” 18 seats
+- M.Tech in Information Technology â€” 18 seats
+
+MANAGEMENT PROGRAM:
+- MBA (Master of Business Administration) â€” 2 Years, 60 seats
+- Specializations: Finance, Marketing, Human Resources, Operations and Supply Chain
+
+MCA PROGRAM:
+- MCA (Master of Computer Applications) â€” 2 Years, 30 seats
+
+LATERAL ENTRY:
+- Direct 2nd Year B.E. / B.Tech admission available for Diploma holders via TNEAOL (Tamil Nadu Engineering Admissions Online)
+- 20% of sanctioned intake reserved for lateral entry (as per Tamil Nadu norms)
+
+FEE STRUCTURE (Academic Year 2025-2026)
+----------------------------------------
+
+B.E. / B.Tech PROGRAMS:
+- Tuition Fee: Rs. 80,000 per year
+- Anna University Affiliation Fee: Rs. 5,000 per year
+- Development Fee: Rs. 8,000 per year
+- Total Annual Fee (approx.): Rs. 93,000
+- Total 4-Year Cost (approx.): Rs. 3,72,000
+
+M.E. / M.Tech PROGRAMS:
+- Tuition Fee: Rs. 65,000 per year
+- University Fee: Rs. 5,000 per year
+- Total Annual Fee (approx.): Rs. 70,000
+- Total 2-Year Cost (approx.): Rs. 1,40,000
+
+MBA PROGRAM:
+- Tuition Fee: Rs. 85,000 per year
+- University Fee: Rs. 6,000 per year
+- Total Annual Fee (approx.): Rs. 91,000
+- Total 2-Year Cost (approx.): Rs. 1,82,000
+
+MCA PROGRAM:
+- Tuition Fee: Rs. 60,000 per year
+- University Fee: Rs. 5,000 per year
+- Total Annual Fee (approx.): Rs. 65,000
+- Total 2-Year Cost (approx.): Rs. 1,30,000
+
+OTHER FEES (per year):
+- Library Fee: Rs. 2,000
+- Sports and Cultural Fee: Rs. 1,500
+- Laboratory Fee: Rs. 3,000
+- Exam Fee: Rs. 1,000 per semester
+- Caution Deposit (Refundable, one-time): Rs. 5,000
+
+PAYMENT OPTIONS:
+- Full annual payment with 1% discount
+- Semester-wise payment (2 installments per year)
+- Education Loan available through SBI, Indian Bank, and Canara Bank
+- Fee concession available for Government scholarship holders (SC/ST/BC/MBC)
+
+ADMISSION PROCEDURES
+--------------------
+
+B.E. / B.Tech ADMISSION:
+- Eligibility: HSC (10+2) or equivalent with Physics, Chemistry, and Mathematics â€” minimum 45% aggregate (pass marks for SC/ST/SCA as per Tamil Nadu norms)
+- Entrance Process: Tamil Nadu Engineering Admissions (TNEA) conducted by Anna University for government quota
+- Management Quota and NRI Quota seats also available via direct application
+- Application Period: April to June each year (TNEAOL portal: tneaonline.org)
+- Counseling: July (through Anna University TNEA Counseling)
+- Classes Begin: August 1
+
+M.E. / M.Tech ADMISSION:
+- Eligibility: B.E. or B.Tech in relevant discipline â€” minimum 50% aggregate (45% for SC/ST/SCA)
+- GATE score preferred; TANCET (Tamil Nadu Common Entrance Test) score also accepted
+- Application Period: March 1 to April 30
+- Classes Begin: August 1
+
+MBA ADMISSION:
+- Eligibility: Any Bachelor's degree â€” minimum 50% aggregate (45% for SC/ST/SCA)
+- Entrance Exam: TANCET, MAT, CAT, or CMAT scores accepted
+- GD and Personal Interview rounds conducted at college
+- Application Period: November to February
+- Classes Begin: July 1
+
+MCA ADMISSION:
+- Eligibility: Any Bachelor's degree with Mathematics at 10+2 or degree level â€” minimum 50% aggregate
+- Entrance Exam: TANCET MCA score accepted
+- Application Period: March to May
+- Classes Begin: August 1
+
+LATERAL ENTRY (Direct 2nd Year B.
+   þ •þ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ‡U)330558d2e-497c-4df2-8ade-1c1d168e69d1About the College:
+
+â€¢ Total UG intake: 660 seats across 8 programmes (CSE 120, ECE 120, EEE 60, Mech 120, Civil 60, IT 60, AIDS 60, Cyber Security 60).
+â€¢ Tell me about M.Tech â€“ Artificial Intelligence.
+â€¢ M.Tech AI: 2-year programme with 18 intake. Covers advanced AI, reinforcement learning, computer vision, autonomous systems. Eligibility: B.E/B.Tech CSE/IT/AIDS with 55%.
+â€¢ ARTSEC offers M.E (CSE, VLSI, Structural, AI), MBA, and MCA. All PG courses are 2-year programmes affiliated to Anna University.
+â€¢ B.E. and B.Tech undergraduate admission at ARTSEC College of Engineering & Technology:
+â€¢ Eligibility: HSC (10+2) with Physics, Chemistry, Mathematics â€” minimum 45% aggregate (pass marks for SC/ST/SCA)
+â€¢ Government Quota (approx. 65% of seats â€” via TNEA):
+â€¢ Register at tneaonline.org (Application open April to June)assistant2026-03-15 15:03:11lUe32b3816db-226d-4034-8c94-91bb5c5ad528â€¢ Tell me about the B.E â€“ ECE programme.user2026-03-15 15:03:10‡zUŽu3835abba2-068f-43f8-94f2-ae60be1aa3b8College Information:
+
+â€¢ Tell me about the B.E â€“ CSE programme.
+â€¢ Tell me about the B.E â€“ ECE programme.
+â€¢ Tell me about B.E â€“ EEE.
+â€¢ B.E Electrical & Electronics Engineering (EEE) is a 4-year programme with 60 intake. Covers power systems, electric drives, renewable energy, control systems, and smart grids.
+â€¢ Tell me about B.E â€“ Mechanical.
+â€¢ B.E Mechanical Engineering is a 4-year programme with 120 intake. Covers thermodynamics, fluid mechanics, manufacturing, CAD/CAM, robotics, and industrial engineering.
+â€¢ Tell me about B.E â€“ Civil.
+â€¢ B.E Civil Engineering is a 4-year programme with 60 intake. Covers structural analysis, geotechnical engineering, surveying, construction management, and environmental engineering.
+â€¢ Tell me about B.Tech â€“ IT.
+â€¢ B.Tech Information Technology is a 4-year programme with 60 intake. Focuses on networking, databases, web technologies, cybersecurity, and cloud infrastructure.assistant2026-03-15 15:03:02
